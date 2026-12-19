@@ -223,16 +223,16 @@ const all=()=>S.mine.concat(K);
 let IDX=null;const byId=id=>{if(!IDX){IDX=new Map();for(const k of all())IDX.set(k.id,k)}return IDX.get(id)};
 const SER={};
 let toastT;
-const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),1800)};
+const toast=(m,ms)=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),ms||1800)};
 const vars=t=>`--c:${TH[t].c};--f:${TH[t].f}`;
 const pl=(n,w,f)=>n+' '+(n>1?(f||w+'s'):w);
 
 /* card: say clearly whether this card goes deeper into the same topic or starts a new one */
-const ARW={down:'<svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>',sub:'<svg viewBox="0 0 24 24"><path d="M6 4v8a4 4 0 0 0 4 4h9M15 12l4 4-4 4"/></svg>',spark:'<svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>'};
+const ARW={right:'<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',check:'<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',down:'<svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>',sub:'<svg viewBox="0 0 24 24"><path d="M6 4v8a4 4 0 0 0 4 4h9M15 12l4 4-4 4"/></svg>',spark:'<svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>'};
 const roleHTML=k=>k.serie&&k.n>1?`<span class="role cont">${ARW.sub}Suite · ${k.n}/${k.of}</span>`:`<span class="role new">${ARW.spark}Nouveau sujet</span>`;
 const nextHTML=k=>{if(!k.serie)return '';const g=SER[k.t+'|'+k.serie];
- if(k.n<k.of)return `<div class="nxt"><div class="up">${ARW.down}<span><b>Suite · partie ${k.n+1}/${k.of}</b>${esc(g[k.n].h)}</span></div><button class="pass" data-a="skip">Passer la série</button></div>`;
- return `<div class="nxt"><div class="up">${ARW.down}<span><b>Série terminée</b>Ensuite : un nouveau sujet</span></div></div>`};
+ if(k.n<k.of)return `<div class="nxt"><div class="up" data-a="next">${ARW.right}<span><b>Glisse → partie ${k.n+1}/${k.of}</b>${esc(g[k.n].h)}</span></div><button class="pass" data-a="skip">↓ Autre sujet</button></div>`;
+ return `<div class="nxt"><div class="up">${ARW.check}<span><b>Série terminée</b>Bravo, tu as fait le tour</span></div><button class="pass" data-a="skip">↓ Sujet suivant</button></div>`};
 const cardHTML=(k,key,d)=>{const th=TH[k.t],fol=S.follows.includes(k.t);return `<article class="card${th.dk?' dk':''}" data-id="${esc(k.id)}" data-key="${key}" style="${vars(k.t)}">
 ${k.serie?`<div class="segs" aria-hidden="true">${Array.from({length:k.of},(_,i)=>`<span${i<k.n?' class="on"':''}></span>`).join('')}</div>`:''}
 <div class="art">${ART[k.t]}</div>
@@ -260,17 +260,21 @@ const counts=m=>{const c={};for(const id in m){const k=byId(id);if(k)c[k.t]=(c[k
 const weigh=(ts,lk)=>ts.map(t=>[t,Math.min(4,Math.max(.3,1+.12*(S.aff[t]||0)+.25*(lk[t]||0)))]);
 const draw=w=>{let s=w.reduce((a,x)=>a+x[1],0)*Math.random();for(const [t,v] of w)if((s-=v)<=0)return t;return w[w.length-1][0]};
 const pick=()=>{const out=[];
- if(S.cur!=='pour-toi'){for(let i=0;i<10;i++){const u=nextUnit(S.cur);if(!u)break;out.push(...u.map(k=>({k,d:0})))}return out}
+ if(S.cur!=='pour-toi'){for(let i=0;i<10;i++){const u=nextUnit(S.cur);if(!u)break;out.push({u,d:0})}return out}
  const F=S.follows.length?S.follows:TIDS,O=TIDS.filter(t=>!F.includes(t)),p=[.06,.2,.38][S.disc],lk=counts(S.likes);
- for(let i=0;i<12;i++){const disc=O.length&&Math.random()<p,pool=disc?O:F;let w=weigh(pool,lk);if(w.length>1&&last)w=w.filter(x=>x[0]!==last);const t=draw(w);last=t;const u=nextUnit(t);if(u)out.push(...u.map(k=>({k,d:disc?1:0})))}
+ for(let i=0;i<12;i++){const disc=O.length&&Math.random()<p,pool=disc?O:F;let w=weigh(pool,lk);if(w.length>1&&last)w=w.filter(x=>x[0]!==last);const t=draw(w);last=t;const u=nextUnit(t);if(u)out.push({u,d:disc?1:0})}
  return out};
+/* one unit per screen: scroll down for another topic, swipe sideways (or tap) to go deeper in the same series */
+const unitHTML=(u,d,key)=>u.length>1?`<section class="unit"><div class="lane">${u.map(k=>cardHTML(k,key,d)).join('')}</div></section>`:`<section class="unit">${cardHTML(u[0],key,d)}</section>`;
+const arm=f=>f.querySelectorAll('.unit:not([data-o])').forEach(x=>{x.dataset.o=1;x.querySelectorAll('.card').forEach(c=>io.observe(c));const r=x.querySelector('.lane');if(r&&!x.dataset.at){const cs=[...r.children],i=cs.findIndex(c=>!S.seen[c.dataset.id]);if(i>0&&i<cs.length)r.scrollLeft=cs[i].offsetLeft}});
 const more=()=>{const f=$('v-feed');
  if(!queue.length)queue=pick();if(!queue.length)return;
- const lid=f.lastElementChild?.dataset.id;if(queue[0].k.id===lid&&queue.length>1)queue.push(queue.shift());
- f.insertAdjacentHTML('beforeend',queue.splice(0,12).map(e=>cardHTML(e.k,'q',e.d)).join(''));
- f.querySelectorAll('.card:not([data-o])').forEach(c=>{c.dataset.o=1;io.observe(c)});
- if(f.children.length>90){const cur=f.children[Math.round(f.scrollTop/f.clientHeight)];for(let i=0;i<30;i++){const c=f.firstElementChild;if(c===cur)break;io.unobserve(c);c.remove()}if(cur)f.scrollTop=cur.offsetTop}
+ const lid=f.lastElementChild?.querySelector('.card')?.dataset.id;if(queue[0].u[0].id===lid&&queue.length>1)queue.push(queue.shift());
+ f.insertAdjacentHTML('beforeend',queue.splice(0,6).map(e=>unitHTML(e.u,e.d,'q')).join(''));arm(f);
+ if(f.children.length>40){const cur=f.children[Math.round(f.scrollTop/f.clientHeight)];for(let i=0;i<15;i++){const c=f.firstElementChild;if(c===cur)break;c.querySelectorAll('.card').forEach(x=>io.unobserve(x));c.remove()}if(cur)f.scrollTop=cur.offsetTop}
 };
+const nextUnitEl=c=>{const f=$('v-feed'),u=c.closest('.unit');if(!u.nextElementSibling)more();const n=u.nextElementSibling;if(n)f.scrollTo({top:n.offsetTop,behavior:'smooth'})};
+const step=(c,dir)=>{const r=c.closest('.lane'),n=dir>0?c.nextElementSibling:c.previousElementSibling;if(r&&n){r.scrollTo({left:n.offsetLeft,behavior:'smooth'});return}if(dir>0)nextUnitEl(c)};
 /* reading signals: time spent on a card says what interests you */
 let curId=null,curT0=0;
 const leave=()=>{if(!curId)return;const k=byId(curId),dt=(Date.now()-curT0)/1000;if(k){if(dt>8)S.aff[k.t]=Math.min(60,(S.aff[k.t]||0)+1);else if(dt<1.5)S.aff[k.t]=Math.max(-30,(S.aff[k.t]||0)-.3)}curId=null};
@@ -280,10 +284,11 @@ const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)c
  if(curId!==id){leave();curId=id;curT0=Date.now()}
  if(!S.seen[id]){S.seen[id]=Date.now();const d=today();S.hist[d]=(S.hist[d]||0)+1;
   save();head()}
- const cs=$('v-feed').children;if(c===cs[cs.length-3]||c===cs[cs.length-1])more()}},{root:$('v-feed'),threshold:.6});
+ if(c.closest('.lane')&&k.n===1&&!localStorage.getItem('scio-tip')){localStorage.setItem('scio-tip','1');toast('Glisse → pour approfondir · ↓ pour changer de sujet',4200)}
+ const cs=$('v-feed').children,u=c.closest('.unit');if(u===cs[cs.length-3]||u===cs[cs.length-1])more()}},{root:$('v-feed'),threshold:.6});
 const feed=firstId=>{const f=$('v-feed');io.disconnect();f.innerHTML='';queue=[];
  const k=firstId&&byId(firstId);
- if(k){const rest=k.serie?SER[k.t+'|'+k.serie].slice(k.n-1):[k];f.innerHTML=rest.map(x=>cardHTML(x,'f',0)).join('');f.querySelectorAll('.card').forEach(c=>{c.dataset.o=1;io.observe(c)})}
+ if(k){f.innerHTML=unitHTML(k.serie?SER[k.t+'|'+k.serie]:[k],0,'f');f.firstElementChild.dataset.at=1;arm(f);const r=f.querySelector('.lane');if(r)r.scrollLeft=r.children[k.n-1].offsetLeft}
  more();f.scrollTop=0;chips();
  if(!f.children.length)f.innerHTML='<div class="empty">Aucune mica ici pour l\'instant.</div>'};
 
@@ -360,7 +365,7 @@ const imp=f=>{if(!f)return;if(f.size>5e6){toast('Fichier trop lourd');return}f.t
 
 /* events */
 document.addEventListener('click',e=>{
- const b=e.target.closest('button');if(!b)return;
+ const b=e.target.closest('button,[data-a]');if(!b)return;
  if(b.dataset.v){show(b.dataset.v);if(b.dataset.v==='feed'&&!$('v-feed').querySelector('.card'))feed();return}
  if(b.dataset.chip){goTheme(b.dataset.chip);b.scrollIntoView({inline:'center',block:'nearest'});return}
  if(b.dataset.go){goTheme(b.dataset.go);return}
@@ -380,13 +385,16 @@ document.addEventListener('click',e=>{
  if(a==='save')keep(id);
  if(a==='share'){const txt=k.h+'\n\n'+k.b+(k.s?'\n\nSource : '+k.s:'')+'\n\nLu sur Scio';if(navigator.share)navigator.share({title:k.h,text:txt}).catch(()=>{});else navigator.clipboard.writeText(txt).then(()=>toast('Texte copié')).catch(()=>toast('Copie impossible ici'))}
  if(a==='more')goTheme(k.t);
- if(a==='skip'){const f=$('v-feed'),g=k.t+'|'+k.serie,go=()=>{let n=c.nextElementSibling;while(n){const x=byId(n.dataset.id);if(!x||x.t+'|'+x.serie!==g)break;n=n.nextElementSibling}if(n){f.scrollTo({top:n.offsetTop,behavior:'smooth'});return true}return false};if(!go()){more();go()}}
+ if(a==='skip')nextUnitEl(c);
+ if(a==='next')step(c,1);
 });
 document.addEventListener('input',e=>{if(e.target.id==='q')search();if(e.target.id==='p-name'){S.name=e.target.value.slice(0,24);save();const av=document.querySelector('.av');if(av)av.textContent=(S.name.trim()[0]||'?').toUpperCase()}});
 document.addEventListener('change',e=>{if(e.target.id==='p-file'){imp(e.target.files[0]);e.target.value=''}});
 $('v-feed').addEventListener('dblclick',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button'))return;like(c.dataset.id,true);c.insertAdjacentHTML('beforeend','<svg class="burst" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg>');setTimeout(()=>c.querySelector('.burst')?.remove(),750)});
+let tapT=0,tapAt=0;$('v-feed').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button,a,.up,.kick'))return;const n=Date.now();clearTimeout(tapT);if(n-tapAt<320){tapAt=0;return}tapAt=n;if(String(getSelection())){return}tapT=setTimeout(()=>step(c,1),320)});
+$('v-feed').addEventListener('dblclick',()=>clearTimeout(tapT));
 let lastTap=0;$('v-feed').addEventListener('touchend',e=>{if(e.target.closest('button'))return;const n=Date.now();if(n-lastTap<300){e.preventDefault();e.target.dispatchEvent(new MouseEvent('dblclick',{bubbles:true}))}lastTap=n});
-document.addEventListener('keydown',e=>{if(S.view!=='feed'||!$('onb').hidden||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;const f=$('v-feed');if(['ArrowDown','j'].includes(e.key)){e.preventDefault();f.scrollBy({top:f.clientHeight,behavior:'smooth'})}if(['ArrowUp','k'].includes(e.key)){e.preventDefault();f.scrollBy({top:-f.clientHeight,behavior:'smooth'})}});
+document.addEventListener('keydown',e=>{if(S.view!=='feed'||!$('onb').hidden||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;const f=$('v-feed');if(['ArrowDown','j'].includes(e.key)){e.preventDefault();f.scrollBy({top:f.clientHeight,behavior:'smooth'})}if(['ArrowUp','k'].includes(e.key)){e.preventDefault();f.scrollBy({top:-f.clientHeight,behavior:'smooth'})}const c=f.querySelector('.card.on');if(c&&['ArrowRight','l'].includes(e.key)){e.preventDefault();step(c,1)}if(c&&['ArrowLeft','h'].includes(e.key)){e.preventDefault();step(c,-1)}});
 addEventListener('visibilitychange',()=>{if(document.hidden){leave();save()}else if(S.view==='feed'){const c=document.querySelector('#v-feed .card.on');if(c){curId=c.dataset.id;curT0=Date.now()}}});
 new ResizeObserver(()=>document.documentElement.style.setProperty('--hh',$('hdr').offsetHeight+'px')).observe($('hdr'));
 
