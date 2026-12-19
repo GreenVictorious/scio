@@ -194,102 +194,200 @@ const ART={
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const today=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+const dkey=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+const today=()=>dkey(new Date());
+const has=t=>Object.prototype.hasOwnProperty.call(TH,t);
+const TIDS=Object.keys(TH);
+ICON.check='<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>';
+ICON.plus='<svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg>';
 
-let S={likes:{},saves:{},follows:[],mine:[],seen:{},day:today(),read:0,view:'feed',cur:'pour-toi'};
-try{const r=JSON.parse(localStorage.getItem('eclats-v1'));if(r)S=Object.assign(S,r)}catch(e){}
-{const o=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{},has=t=>Object.prototype.hasOwnProperty.call(TH,t),str=(x,n)=>typeof x==='string'?x.slice(0,n):'';
- S.likes=o(S.likes);S.saves=o(S.saves);S.seen=o(S.seen);
- S.follows=Array.isArray(S.follows)?S.follows.filter(has):[];
- S.mine=Array.isArray(S.mine)?S.mine.filter(k=>k&&/^u\d+$/.test(k.id)&&has(k.t)).map(k=>({id:k.id,t:k.t,h:str(k.h,80),b:str(k.b,420),s:str(k.s,90),mine:1})):[];
- S.read=Number.isFinite(S.read)?S.read:0;S.view=['feed','explore','saved','create'].includes(S.view)?S.view:'feed';S.cur=S.cur==='pour-toi'||has(S.cur)?S.cur:'pour-toi'}
-if(S.day!==today()){S.day=today();S.read=0}
+/* state: everything stays on this device; anything read back is checked */
+const DEF=()=>({likes:{},saves:{},follows:[],mine:[],seen:{},view:'feed',cur:'pour-toi',name:'',since:today(),onb:0,disc:1,aff:{},hist:{}});
+const clean=r=>{const S=DEF();if(!r||typeof r!=='object')return S;
+ const o=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{},str=(x,n)=>typeof x==='string'?x.slice(0,n):'',num=(x,a,b)=>Number.isFinite(x)?Math.min(b,Math.max(a,x)):0,ids=x=>{const out={};for(const k in o(x))if(/^[mku]\d+$/.test(k))out[k]=num(o(x)[k],0,1e14)||1;return out};
+ S.likes=ids(r.likes);S.saves=ids(r.saves);S.seen=ids(r.seen);
+ S.follows=Array.isArray(r.follows)?[...new Set(r.follows.filter(has))]:[];
+ S.mine=Array.isArray(r.mine)?r.mine.filter(k=>k&&/^u\d+$/.test(k.id)&&has(k.t)).slice(0,500).map(k=>({id:k.id,t:k.t,h:str(k.h,80),b:str(k.b,420),s:str(k.s,90),mine:1})):[];
+ S.view=['feed','explore','saved','me','create'].includes(r.view)?r.view:'feed';
+ S.cur=r.cur==='pour-toi'||has(r.cur)?r.cur:'pour-toi';
+ S.name=str(r.name,24);S.since=/^\d{4}-\d{1,2}-\d{1,2}$/.test(r.since)?r.since:today();
+ S.onb=r.onb?1:0;S.disc=[0,1,2].includes(r.disc)?r.disc:1;
+ for(const t in o(r.aff))if(has(t))S.aff[t]=num(r.aff[t],-30,60);
+ const h=Object.entries(o(r.hist)).filter(([d,n])=>/^\d{4}-\d{1,2}-\d{1,2}$/.test(d)&&Number.isFinite(n)).slice(-120);for(const [d,n] of h)S.hist[d]=num(Math.round(n),0,1e5);
+ if(r.day===today()&&Number.isFinite(r.read)&&!S.hist[today()])S.hist[today()]=num(r.read,0,1e5);
+ return S};
+let S;try{S=clean(JSON.parse(localStorage.getItem('eclats-v1')))}catch(e){S=clean(null)}
 const save=()=>{try{localStorage.setItem('eclats-v1',JSON.stringify(S))}catch(e){}};
 
 const all=()=>S.mine.concat(K);
-const byId=id=>all().find(k=>k.id===id);
-
+let IDX=null;const byId=id=>{if(!IDX){IDX=new Map();for(const k of all())IDX.set(k.id,k)}return IDX.get(id)};
+const SER={};
 let toastT;
-const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),1600)};
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),1800)};
+const vars=t=>`--c:${TH[t].c};--f:${TH[t].f}`;
+const pl=(n,w,f)=>n+' '+(n>1?(f||w+'s'):w);
 
-const cardHTML=(k,key)=>{const th=TH[k.t];return `<article class="card${th.dk?' dk':''}" data-id="${esc(k.id)}" data-key="${key}" style="--c:${th.c};--f:${th.f}">
+/* card */
+const cardHTML=(k,key,d)=>{const th=TH[k.t],fol=S.follows.includes(k.t);return `<article class="card${th.dk?' dk':''}" data-id="${esc(k.id)}" data-key="${key}" style="${vars(k.t)}">
+${k.serie?`<div class="segs" aria-hidden="true">${Array.from({length:k.of},(_,i)=>`<span${i<k.n?' class="on"':''}></span>`).join('')}</div>`:''}
 <div class="art">${ART[k.t]}</div>
-<div class="txt"><div class="tagrow"><button class="tag" data-go="${k.t}">${th.n}</button>${k.serie?`<span class="ser" aria-label="Série ${esc(k.serie)}, partie ${k.n} sur ${k.of}"><b>${esc(k.serie)}</b><i>${Array.from({length:k.of},(_,i)=>`<u${i<k.n?' class="on"':''}></u>`).join('')}</i>${k.n}/${k.of}</span>`:''}</div><h2>${esc(k.h)}</h2><p>${esc(k.b)}</p>${k.s?`<small>${k.mine?'Par toi · ':''}Source : ${esc(k.s)}</small>`:(k.mine?'<small>Par toi</small>':'')}</div>
+<div class="txt"><div class="kick"><button class="tag" data-go="${k.t}">${th.n}</button>${d?`<span class="disc">Découverte</span>`:''}${d&&!fol?`<button class="mini" data-follow="${k.t}" aria-pressed="false">+ Suivre</button>`:''}</div>${k.serie?`<div class="ser">Série · ${esc(k.serie)} · ${k.n}/${k.of}</div>`:''}<h2>${esc(k.h)}</h2><p>${esc(k.b)}</p>${k.s?`<small>${k.mine?'Par toi · ':''}Source : ${esc(k.s)}</small>`:(k.mine?'<small>Par toi</small>':'')}</div>
 <div class="acts">
-<button class="act like" data-a="like" aria-label="J'aime" aria-pressed="${!!S.likes[k.id]}">${ICON.heart}</button>
-<button class="act" data-a="save" aria-label="Garder dans ma réserve" aria-pressed="${!!S.saves[k.id]}">${ICON.save}</button>
-<button class="act" data-a="share" aria-label="Copier le texte">${ICON.share}</button>
-<button class="act" data-a="more" aria-label="Plus de ${th.n}">${ICON.more}</button>
+<button class="act like" data-a="like" aria-pressed="${!!S.likes[k.id]}"><i>${ICON.heart}</i>J'aime</button>
+<button class="act" data-a="save" aria-pressed="${!!S.saves[k.id]}"><i>${ICON.save}</i>Garder</button>
+<button class="act" data-a="share"><i>${ICON.share}</i>Partager</button>
+<button class="act" data-a="more" aria-label="Plus de ${th.n}"><i>${ICON.more}</i>Thème</button>
 </div></article>`};
 
-/* chips */
-const chips=()=>{$('chips').innerHTML=[['pour-toi','Pour toi',null]].concat(Object.entries(TH).map(([k,v])=>[k,v.n,v.c])).map(([k,n,c])=>`<button class="chip" data-chip="${k}" aria-pressed="${S.cur===k}">${c?`<i style="background:${c}"></i>`:''}${n}</button>`).join('')};
+/* header */
+const streak=()=>{let d=new Date(),n=0;if(!S.hist[dkey(d)])d.setDate(d.getDate()-1);while(S.hist[dkey(d)]){n++;d.setDate(d.getDate()-1)}return n};
+const head=()=>{$('stk').textContent=streak()+' j';$('tdy').textContent='· '+(S.hist[today()]||0)+" aujourd'hui"};
+const chips=()=>{const f=S.follows,o=TIDS.filter(t=>!f.includes(t)),c=t=>`<button class="chip" data-chip="${t}" aria-pressed="${S.cur===t}"><i style="background:${TH[t].c}"></i>${TH[t].n}</button>`;
+ $('chips').innerHTML=`<button class="chip" data-chip="pour-toi" aria-pressed="${S.cur==='pour-toi'}">Pour toi</button>`+f.map(c).join('')+(f.length&&o.length?'<span class="sep"></span>':'')+o.map(c).join('')};
 
-/* feed */
-let queue=[],fresh=true;const SER={};
-const pick=()=>{
- const pool=all().filter(k=>S.cur==='pour-toi'||k.t===S.cur);
- const likedT={};for(const id in S.likes){const k=byId(id);if(k)likedT[k.t]=(likedT[k.t]||0)+1}
- const r=pool.map(k=>{let w=1;if(S.cur==='pour-toi'){if(S.follows.includes(k.t))w+=2;w+=Math.min(likedT[k.t]||0,4)*.4}if(k.mine&&fresh)w+=50;return [(S.seen[k.id]?0:100)+Math.random()*w,k]}).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
- fresh=false;
- const out=[],done=new Set();for(const k of r){if(!k.serie){out.push(k);continue}const g=k.t+'|'+k.serie;if(done.has(g))continue;done.add(g);out.push(...SER[g])}
- return out;
-};
+/* personalised feed: followed themes first, a dose of discovery, unseen before seen, series kept whole */
+let UNITS=null,POOL={},queue=[],last=null;
+const units=()=>{if(UNITS)return UNITS;UNITS={};for(const t of TIDS)UNITS[t]=[];const done=new Set();
+ for(const k of all()){if(!k.serie){UNITS[k.t].push([k]);continue}const g=k.t+'|'+k.serie;if(done.has(g))continue;done.add(g);UNITS[k.t].push(SER[g])}return UNITS};
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const nextUnit=t=>{if(!POOL[t]||!POOL[t].length){const u=units()[t],un=u.filter(x=>x.some(k=>!S.seen[k.id]));POOL[t]=shuffle(un).concat(shuffle(u.filter(x=>!un.includes(x))))}return POOL[t].shift()};
+const counts=m=>{const c={};for(const id in m){const k=byId(id);if(k)c[k.t]=(c[k.t]||0)+1}return c};
+const weigh=(ts,lk)=>ts.map(t=>[t,Math.min(4,Math.max(.3,1+.12*(S.aff[t]||0)+.25*(lk[t]||0)))]);
+const draw=w=>{let s=w.reduce((a,x)=>a+x[1],0)*Math.random();for(const [t,v] of w)if((s-=v)<=0)return t;return w[w.length-1][0]};
+const pick=()=>{const out=[];
+ if(S.cur!=='pour-toi'){for(let i=0;i<10;i++){const u=nextUnit(S.cur);if(!u)break;out.push(...u.map(k=>({k,d:0})))}return out}
+ const F=S.follows.length?S.follows:TIDS,O=TIDS.filter(t=>!F.includes(t)),p=[.06,.2,.38][S.disc],lk=counts(S.likes);
+ for(let i=0;i<12;i++){const disc=O.length&&Math.random()<p,pool=disc?O:F;let w=weigh(pool,lk);if(w.length>1&&last)w=w.filter(x=>x[0]!==last);const t=draw(w);last=t;const u=nextUnit(t);if(u)out.push(...u.map(k=>({k,d:disc?1:0})))}
+ return out};
 const more=()=>{const f=$('v-feed');
  if(!queue.length)queue=pick();if(!queue.length)return;
- const last=f.lastElementChild?.dataset.id;if(queue[0].id===last&&queue.length>1)queue.push(queue.shift());
- f.insertAdjacentHTML('beforeend',queue.splice(0,12).map(k=>cardHTML(k,'q')).join(''));
+ const lid=f.lastElementChild?.dataset.id;if(queue[0].k.id===lid&&queue.length>1)queue.push(queue.shift());
+ f.insertAdjacentHTML('beforeend',queue.splice(0,12).map(e=>cardHTML(e.k,'q',e.d)).join(''));
  f.querySelectorAll('.card:not([data-o])').forEach(c=>{c.dataset.o=1;io.observe(c)});
  if(f.children.length>90){const cur=f.children[Math.round(f.scrollTop/f.clientHeight)];for(let i=0;i<30;i++){const c=f.firstElementChild;if(c===cur)break;io.unobserve(c);c.remove()}if(cur)f.scrollTop=cur.offsetTop}
 };
-const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;const c=e.target,id=c.dataset.id,k=byId(id);if(!k)continue;document.documentElement.style.setProperty('--amb',TH[k.t].c);if(!S.seen[id]){S.seen[id]=1;S.read++;save();readN()}const cs=$('v-feed').children;if(c===cs[cs.length-3]||c===cs[cs.length-1])more()}},{root:$('v-feed'),threshold:.6});
-const feed=(firstId)=>{const f=$('v-feed');io.disconnect();f.innerHTML='';queue=[];
- if(firstId){const k=byId(firstId);if(k){f.innerHTML=cardHTML(k,'f')}}
+/* reading signals: time spent on a card says what interests you */
+let curId=null,curT0=0;
+const leave=()=>{if(!curId)return;const k=byId(curId),dt=(Date.now()-curT0)/1000;if(k){if(dt>8)S.aff[k.t]=Math.min(60,(S.aff[k.t]||0)+1);else if(dt<1.5)S.aff[k.t]=Math.max(-30,(S.aff[k.t]||0)-.3)}curId=null};
+const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;const c=e.target,id=c.dataset.id,k=byId(id);if(!k)continue;
+ document.querySelectorAll('#v-feed .card.on').forEach(x=>x!==c&&x.classList.remove('on'));c.classList.add('on');
+ document.documentElement.style.setProperty('--amb',TH[k.t].c);
+ if(curId!==id){leave();curId=id;curT0=Date.now()}
+ if(!S.seen[id]){S.seen[id]=Date.now();const d=today();S.hist[d]=(S.hist[d]||0)+1;
+  if(k.serie&&k.n===k.of&&SER[k.t+'|'+k.serie].every(x=>S.seen[x.id]))toast('Série terminée : '+k.serie);
+  save();head()}
+ const cs=$('v-feed').children;if(c===cs[cs.length-3]||c===cs[cs.length-1])more()}},{root:$('v-feed'),threshold:.6});
+const feed=firstId=>{const f=$('v-feed');io.disconnect();f.innerHTML='';queue=[];
+ const k=firstId&&byId(firstId);
+ if(k){const rest=k.serie?SER[k.t+'|'+k.serie].slice(k.n-1):[k];f.innerHTML=rest.map(x=>cardHTML(x,'f',0)).join('');f.querySelectorAll('.card').forEach(c=>{c.dataset.o=1;io.observe(c)})}
  more();f.scrollTop=0;chips();
  if(!f.children.length)f.innerHTML='<div class="empty">Aucune mica ici pour l\'instant.</div>'};
-const readN=()=>{$('readN').textContent=S.read+(S.read>1?' micas':' mica')+" aujourd'hui"};
 
-/* sync buttons across copies */
+/* actions */
 const sync=id=>document.querySelectorAll(`.card[data-id="${CSS.escape(id)}"]`).forEach(c=>{c.querySelector('[data-a=like]').setAttribute('aria-pressed',!!S.likes[id]);c.querySelector('[data-a=save]').setAttribute('aria-pressed',!!S.saves[id])});
-const like=(id,force)=>{if(force&&S.likes[id])return;if(S.likes[id])delete S.likes[id];else S.likes[id]=Date.now();save();sync(id)};
-const keep=id=>{if(S.saves[id]){delete S.saves[id];toast('Retiré de ta réserve')}else{S.saves[id]=Date.now();toast('Gardé dans ta réserve')}save();sync(id)};
+const bump=(id,v)=>{const k=byId(id);if(k)S.aff[k.t]=Math.max(-30,Math.min(60,(S.aff[k.t]||0)+v))};
+const like=(id,force)=>{if(force&&S.likes[id])return;if(S.likes[id]){delete S.likes[id];bump(id,-2)}else{S.likes[id]=Date.now();bump(id,2)}save();sync(id)};
+const keep=id=>{if(S.saves[id]){delete S.saves[id];bump(id,-3);toast('Retiré de ta réserve')}else{S.saves[id]=Date.now();bump(id,3);toast('Gardé dans ta réserve')}save();sync(id)};
+const follow=t=>{const i=S.follows.indexOf(t);if(i<0){S.follows.push(t);toast(TH[t].n+' rejoint tes thèmes')}else{S.follows.splice(i,1);toast(TH[t].n+' retiré de tes thèmes')}save();
+ document.querySelectorAll(`[data-follow="${t}"]`).forEach(b=>{const f=S.follows.includes(t);b.setAttribute('aria-pressed',f);if(b.classList.contains('mini'))b.textContent=f?'Suivi':'+ Suivre';if(b.classList.contains('fol')){b.innerHTML=f?ICON.check:ICON.plus;b.setAttribute('aria-label',(f?'Ne plus suivre ':'Suivre ')+TH[t].n)}});
+ if(S.view==='me')me()};
 
 /* views */
-const show=v=>{S.view=v;save();for(const x of['feed','explore','saved','create'])$('v-'+x).hidden=x!==v;document.querySelectorAll('nav button').forEach(b=>b.dataset.v===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));$('chips').hidden=v!=='feed';if(v==='explore')tiles();if(v==='saved')saved();if(v==='create')prev()};
+const VIEWS=['feed','explore','saved','me','create'];
+const show=v=>{if(S.view==='feed'&&v!=='feed')leave();S.view=v;save();for(const x of VIEWS)$('v-'+x).hidden=x!==v;
+ const nv=v==='create'?'me':v;document.querySelectorAll('nav button').forEach(b=>b.dataset.v===nv?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+ $('app').classList.toggle('fv',v==='feed');$('chips').hidden=v!=='feed';
+ if(v==='explore')themes();if(v==='saved')saved();if(v==='me')me();if(v==='create')prev()};
 const goTheme=t=>{S.cur=t;save();show('feed');feed()};
+const open=id=>{show('feed');feed(id)};
 
-const tiles=()=>{$('tiles').innerHTML=Object.entries(TH).map(([k,v])=>{const n=all().filter(x=>x.t===k).length,f=S.follows.includes(k);return `<div class="tile${v.dk?' dk':''}" style="--c:${v.c};--f:${v.f}"><button data-go="${k}" style="display:contents;text-align:left">${ART[k]}<h3>${v.n}</h3><span>${n} mica${n>1?'s':''}</span></button><button class="follow" data-follow="${k}" aria-pressed="${f}">${f?'Suivi':'Suivre'}</button></div>`}).join('')};
+const seenIn=t=>{let n=0,s=0;for(const k of all())if(k.t===t){n++;if(S.seen[k.id])s++}return [n,s]};
+const tile=t=>{const v=TH[t],[n,s]=seenIn(t),f=S.follows.includes(t);return `<div class="tile${v.dk?' dk':''}" style="${vars(t)}"><button class="go" data-go="${t}">${ART[t]}<h3>${v.n}</h3><span>${pl(n,'mica')} · ${n?Math.round(100*s/n):0} % lu</span><span class="bar"><b style="width:${n?Math.max(2,100*s/n):0}%"></b></span></button><button class="fol" data-follow="${t}" aria-pressed="${f}" aria-label="${f?'Ne plus suivre':'Suivre'} ${v.n}">${f?ICON.check:ICON.plus}</button></div>`};
+const themes=()=>{const f=S.follows,o=TIDS.filter(t=>!f.includes(t));
+ $('themes').innerHTML=(f.length?`<h2 class="sh">Tes thèmes</h2><div class="grid">${f.map(tile).join('')}</div>`:'')+`<h2 class="sh">${f.length?'À découvrir':'Tous les thèmes'}</h2><div class="grid">${o.map(tile).join('')}</div>`};
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let NX=null;
+const row=(k,x)=>`<div class="row"><button class="th" data-open="${esc(k.id)}" style="${vars(k.t)}" aria-label="Ouvrir ${esc(k.h)}">${ART[k.t]}</button><button data-open="${esc(k.id)}" style="text-align:left"><h3>${esc(k.h)}</h3><p>${TH[k.t].n}${k.serie?' · '+esc(k.serie):''} — ${esc(k.b)}</p></button>${x||''}</div>`;
+const search=()=>{const q=norm($('q').value.trim()),r=$('results');$('themes').hidden=!!q;r.hidden=!q;if(!q)return;
+ if(!NX)NX=all().map(k=>[norm(k.h+' '+(k.serie||'')+' '+k.b+' '+TH[k.t].n),k]);
+ const ws=q.split(/\s+/),hit=NX.filter(([s])=>ws.every(w=>s.includes(w))).map(x=>x[1]).sort((a,b)=>norm(b.h).includes(q)-norm(a.h).includes(q));
+ r.innerHTML=hit.length?`<p class="lead">${pl(hit.length,'résultat')}${hit.length>60?', les 60 premiers':''}</p>`+hit.slice(0,60).map(k=>row(k)).join(''):'<div class="empty"><p>Aucune mica ne correspond. Essaie un autre mot.</p></div>'};
 
 const saved=()=>{const ids=Object.keys(S.saves).sort((a,b)=>S.saves[b]-S.saves[a]).filter(byId);
- $('savedLead').textContent=ids.length?`${ids.length} mica${ids.length>1?'s':''} gardée${ids.length>1?'s':''} pour plus tard.`:'Les micas que tu gardes pour plus tard.';
- $('savedList').innerHTML=ids.length?ids.map(id=>{const k=byId(id),th=TH[k.t];return `<div class="row" style="--c:${th.c}"><i></i><div><h3>${esc(k.h)}</h3><p>${esc(k.b)}</p><div class="meta">${th.n}${k.s?' · '+esc(k.s):''}</div></div><button class="x" data-unsave="${esc(id)}" aria-label="Retirer">${ICON.x}</button></div>`}).join(''):`<div class="empty">${ICON.save.replace('<svg','<svg')}<p>Touche le marque-page sur une mica pour le retrouver ici.</p></div>`};
+ $('savedLead').textContent=ids.length?`${pl(ids.length,'mica')} ${ids.length>1?'gardées':'gardée'} pour plus tard.`:'Les micas que tu gardes pour plus tard.';
+ $('savedList').innerHTML=ids.length?ids.map(id=>row(byId(id),`<button class="x" data-unsave="${esc(id)}" aria-label="Retirer de la réserve">${ICON.x}</button>`)).join(''):`<div class="empty">${ICON.save}<p>Touche « Garder » sur une mica pour la retrouver ici.</p></div>`};
+
+/* profile */
+const score=()=>{const lk=counts(S.likes),sv=counts(S.saves),sn=counts(S.seen);return TIDS.map(t=>[t,Math.max(0,(S.follows.includes(t)?4:0)+(S.aff[t]||0)+2*(lk[t]||0)+3*(sv[t]||0)+.2*(sn[t]||0))]).sort((a,b)=>b[1]-a[1])};
+const series=()=>{const on=[],done=[];for(const g in SER){const a=SER[g],s=a.filter(k=>S.seen[k.id]).length;if(s===a.length)done.push(g);else if(s)on.push([g,a,s,Math.max(...a.map(k=>S.seen[k.id]||0))])}on.sort((a,b)=>b[3]-a[3]);return {on,done}};
+const DAYS='DLMMJVS';
+const fmtDate=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})};
+const me=()=>{const sc=score(),top=sc[0][1]>0?sc[0][0]:(S.follows[0]||'astro'),th=TH[top],{on,done}=series(),nSeen=Object.keys(S.seen).length,nLike=Object.keys(S.likes).length,st=streak();
+ const wk=[];for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);wk.push([DAYS[d.getDay()],S.hist[dkey(d)]||0,i===0])}const mx=Math.max(1,...wk.map(x=>x[1]));
+ const tops=sc.filter(x=>x[1]>0).slice(0,6),tm=tops.length?tops[0][1]:1;
+ $('v-me').innerHTML=`<div class="hero${th.dk?' dk':''}" style="${vars(top)}"><div><div class="av" aria-hidden="true">${esc((S.name.trim()[0]||'?').toUpperCase())}</div><input id="p-name" maxlength="24" placeholder="Ton pseudo" aria-label="Ton pseudo" value="${esc(S.name)}" autocomplete="nickname"><p>Curieux·se depuis le ${fmtDate(S.since)}${sc[0][1]>0?`<br>Thème phare : <b>${th.n}</b>`:''}</p></div>${ART[top]}</div>
+<div class="pad">
+<div class="stats"><div class="stat hot"><b>${st}</b><span>${st>1?'jours d\'affilée':'jour d\'affilée'}</span></div><div class="stat"><b>${nSeen}</b><span>${nSeen>1?'micas lues':'mica lue'}</span></div><div class="stat"><b>${done.length}</b><span>${done.length>1?'séries terminées':'série terminée'}</span></div><div class="stat"><b>${nLike}</b><span>${nLike>1?'micas aimées':'mica aimée'}</span></div></div>
+<h2 class="sh">Ta semaine</h2><div class="week">${wk.map(([l,n,t])=>`<div${t?' class="now"':''}><em>${n||''}</em><i style="height:${Math.round(100*n/mx)}%"></i>${l}</div>`).join('')}</div>
+<h2 class="sh">Ce qui te passionne</h2>${tops.length?tops.map(([t,v])=>`<div class="aff" style="${vars(t)}"><span>${TH[t].n}</span><div><b style="width:${Math.max(4,Math.round(100*v/tm))}%"></b></div><span>${Math.round(100*v/tm)}</span></div>`).join('')+'<p class="hint">Calculé à partir de tes thèmes, tes j\'aime, ta réserve et le temps passé sur chaque mica.</p>':'<p class="hint">Lis, aime et garde des micas : ton profil se dessinera ici.</p>'}
+<h2 class="sh">Séries en cours</h2>${on.length?on.slice(0,6).map(([g,a,s])=>{const k=a.find(x=>!S.seen[x.id]);return `<div class="ongo" style="${vars(a[0].t)}"><div><h3>${esc(a[0].serie)}</h3><small>${TH[a[0].t].n} · ${s}/${a.length}</small></div><button class="pill" data-open="${esc(k.id)}">Reprendre</button><span class="bar"><b style="width:${100*s/a.length}%"></b></span></div>`}).join(''):'<p class="hint">Quand tu commences une série, tu la retrouves ici pour la finir.</p>'}
+<h2 class="sh">Tes thèmes</h2>${S.follows.length?`<div class="tags">${S.follows.map(t=>`<span style="${vars(t)}">${TH[t].n}</span>`).join('')}</div>`:'<p class="hint">Aucun thème suivi : ton fil pioche dans tout.</p>'}<button class="ghost" id="p-themes">Modifier mes thèmes</button>
+<h2 class="sh">Découverte</h2><div class="segc" role="group" aria-label="Part de découverte dans le fil">${['Concentré','Équilibré','Curieux'].map((l,i)=>`<button data-disc="${i}" aria-pressed="${S.disc===i}">${l}</button>`).join('')}</div><p class="hint">${['Presque uniquement tes thèmes.','Environ une mica sur cinq vient d\'un thème que tu ne suis pas.','Beaucoup de surprises venues d\'autres thèmes.'][S.disc]}</p>
+<h2 class="sh">Tes micas</h2><p class="hint" style="margin:0 0 10px">${S.mine.length?pl(S.mine.length,'mica écrite','micas écrites')+' par toi.':'Partage un fait qui t\'a marqué.'}</p><button class="btn" data-v="create">Écrire une mica</button>
+<h2 class="sh">Tes données</h2><p class="hint" style="margin:0 0 10px">Tout reste sur cet appareil : rien n'est envoyé nulle part. Fais une sauvegarde pour changer de téléphone.</p><div class="acts2"><button class="ghost" id="p-exp">Sauvegarder</button><button class="ghost" id="p-imp">Restaurer</button><button class="ghost" id="p-del">Tout effacer</button></div><input type="file" id="p-file" accept="application/json,.json" hidden>
+</div>`};
+
+/* onboarding and theme picker */
+let PK=new Set(),PKmin=3;
+const picker=(first)=>{PK=new Set(S.follows);PKmin=first?3:1;$('onb-t').textContent=first?'Qu\'est-ce qui t\'intrigue ?':'Tes thèmes';$('onb-l').textContent=first?'Choisis au moins 3 thèmes pour composer ton fil. Les autres viendront parfois te surprendre.':'Ils forment le cœur de ton fil. Les autres restent à portée dans Explorer et en découverte.';$('onb-skip').textContent=first?'Passer pour l\'instant':'Annuler';
+ $('pick').innerHTML=TIDS.map(t=>`<button class="pk${TH[t].dk?' dk':''}" data-pick="${t}" aria-pressed="${PK.has(t)}" style="${vars(t)}"><b class="ck">${ICON.check}</b>${ART[t]}${TH[t].n}</button>`).join('');pkBtn();$('onb').hidden=false};
+const pkBtn=()=>{const n=PK.size,b=$('onb-go');b.disabled=n<PKmin;b.textContent=n<PKmin?(PKmin>1?`Choisis ${PKmin-n} thème${PKmin-n>1?'s':''} de plus`:'Choisis un thème'):`C'est parti · ${pl(n,'thème')}`};
 
 /* create */
-$('f-theme').innerHTML=Object.entries(TH).map(([k,v])=>`<option value="${k}">${v.n}</option>`).join('');
-const draft=()=>({id:'u'+Date.now(),t:$('f-theme').value,h:$('f-title').value.trim()||'Ton titre ici',b:$('f-body').value.trim()||'Le texte de ta mica apparaîtra ici, tel que les autres le verront dans le fil.',s:$('f-src').value.trim(),mine:1});
-const prev=()=>{$('prev').innerHTML=cardHTML(draft(),'p');$('f-cnt').textContent=$('f-body').value.length+' / 420';$('f-go').disabled=!($('f-title').value.trim()&&$('f-body').value.trim())};
+$('f-theme').innerHTML=TIDS.map(k=>`<option value="${k}">${TH[k].n}</option>`).join('');
+const draft=()=>({id:'u'+Date.now(),t:$('f-theme').value,h:$('f-title').value.trim()||'Ton titre ici',b:$('f-body').value.trim()||'Le texte de ta mica apparaîtra ici, tel qu\'il s\'affichera dans le fil.',s:$('f-src').value.trim(),mine:1});
+const prev=()=>{$('prev').innerHTML=cardHTML(draft(),'p',0);$('f-cnt').textContent=$('f-body').value.length+' / 420';$('f-go').disabled=!($('f-title').value.trim()&&$('f-body').value.trim())};
 $('form').addEventListener('input',prev);
-$('form').addEventListener('submit',e=>{e.preventDefault();const d=draft();S.mine.unshift(d);save();$('form').reset();prev();toast('Publié dans ton fil');S.cur='pour-toi';show('feed');feed(d.id)});
+$('form').addEventListener('submit',e=>{e.preventDefault();const d=draft();S.mine.unshift(d);IDX=null;UNITS=null;NX=null;POOL={};save();$('form').reset();prev();toast('Publié dans ton fil');S.cur='pour-toi';show('feed');feed(d.id)});
+
+/* data: export, import, erase */
+const exp=()=>{const b=new Blob([JSON.stringify({app:'scio',v:1,state:S})],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='scio-sauvegarde-'+today()+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);toast('Sauvegarde téléchargée')};
+const imp=f=>{if(!f)return;if(f.size>5e6){toast('Fichier trop lourd');return}f.text().then(t=>{const o=JSON.parse(t);if(!o||o.app!=='scio'||!o.state)throw 0;S=clean(o.state);S.onb=1;save();IDX=null;UNITS=null;NX=null;POOL={};head();show('me');toast('Données restaurées')}).catch(()=>toast('Ce fichier n\'est pas une sauvegarde Scio'))};
 
 /* events */
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
- if(b.dataset.v){show(b.dataset.v);if(b.dataset.v==='feed'&&!$('v-feed').children.length)feed();return}
+ if(b.dataset.v){show(b.dataset.v);if(b.dataset.v==='feed'&&!$('v-feed').querySelector('.card'))feed();return}
  if(b.dataset.chip){goTheme(b.dataset.chip);b.scrollIntoView({inline:'center',block:'nearest'});return}
  if(b.dataset.go){goTheme(b.dataset.go);return}
- if(b.dataset.follow){const t=b.dataset.follow,i=S.follows.indexOf(t);if(i<0){S.follows.push(t);toast(TH[t].n+' suivi')}else S.follows.splice(i,1);save();tiles();return}
+ if(b.dataset.follow){follow(b.dataset.follow);return}
+ if(b.dataset.open){open(b.dataset.open);return}
  if(b.dataset.unsave){keep(b.dataset.unsave);saved();return}
+ if(b.dataset.pick){const t=b.dataset.pick;PK.has(t)?PK.delete(t):PK.add(t);b.setAttribute('aria-pressed',PK.has(t));pkBtn();return}
+ if(b.dataset.disc){S.disc=+b.dataset.disc;queue=[];save();me();return}
+ if(b.id==='onb-go'){S.follows=TIDS.filter(t=>PK.has(t));const first=!S.onb;S.onb=1;save();$('onb').hidden=true;queue=[];if(first||S.view==='feed'){S.cur='pour-toi';show('feed');feed()}else me();toast(first?'Ton fil est prêt':'Thèmes mis à jour');return}
+ if(b.id==='onb-skip'){S.onb=1;save();$('onb').hidden=true;return}
+ if(b.id==='p-themes'){picker(false);return}
+ if(b.id==='p-exp'){exp();return}
+ if(b.id==='p-imp'){$('p-file').click();return}
+ if(b.id==='p-del'){if(confirm('Effacer tout ton profil, tes j\'aime, ta réserve et tes micas sur cet appareil ?')){try{localStorage.removeItem('eclats-v1')}catch(x){}location.reload()}return}
  const a=b.dataset.a,c=b.closest('.card');if(!a||!c)return;const id=c.dataset.id,k=byId(id);if(!k)return;
  if(a==='like')like(id);
  if(a==='save')keep(id);
- if(a==='share'){const txt=k.h+'\n\n'+k.b+(k.s?'\n\nSource : '+k.s:'');navigator.clipboard.writeText(txt).then(()=>toast('Texte copié')).catch(()=>toast('Copie impossible ici'))}
+ if(a==='share'){const txt=k.h+'\n\n'+k.b+(k.s?'\n\nSource : '+k.s:'')+'\n\nLu sur Scio';if(navigator.share)navigator.share({title:k.h,text:txt}).catch(()=>{});else navigator.clipboard.writeText(txt).then(()=>toast('Texte copié')).catch(()=>toast('Copie impossible ici'))}
  if(a==='more')goTheme(k.t);
 });
+document.addEventListener('input',e=>{if(e.target.id==='q')search();if(e.target.id==='p-name'){S.name=e.target.value.slice(0,24);save();const av=document.querySelector('.av');if(av)av.textContent=(S.name.trim()[0]||'?').toUpperCase()}});
+document.addEventListener('change',e=>{if(e.target.id==='p-file'){imp(e.target.files[0]);e.target.value=''}});
 $('v-feed').addEventListener('dblclick',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button'))return;like(c.dataset.id,true);c.insertAdjacentHTML('beforeend','<svg class="burst" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg>');setTimeout(()=>c.querySelector('.burst')?.remove(),750)});
 let lastTap=0;$('v-feed').addEventListener('touchend',e=>{if(e.target.closest('button'))return;const n=Date.now();if(n-lastTap<300){e.preventDefault();e.target.dispatchEvent(new MouseEvent('dblclick',{bubbles:true}))}lastTap=n});
-document.addEventListener('keydown',e=>{if(S.view!=='feed'||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;const f=$('v-feed');if(['ArrowDown','j'].includes(e.key)){e.preventDefault();f.scrollBy({top:f.clientHeight,behavior:'smooth'})}if(['ArrowUp','k'].includes(e.key)){e.preventDefault();f.scrollBy({top:-f.clientHeight,behavior:'smooth'})}});
+document.addEventListener('keydown',e=>{if(S.view!=='feed'||!$('onb').hidden||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;const f=$('v-feed');if(['ArrowDown','j'].includes(e.key)){e.preventDefault();f.scrollBy({top:f.clientHeight,behavior:'smooth'})}if(['ArrowUp','k'].includes(e.key)){e.preventDefault();f.scrollBy({top:-f.clientHeight,behavior:'smooth'})}});
+addEventListener('visibilitychange',()=>{if(document.hidden){leave();save()}else if(S.view==='feed'){const c=document.querySelector('#v-feed .card.on');if(c){curId=c.dataset.id;curT0=Date.now()}}});
+new ResizeObserver(()=>document.documentElement.style.setProperty('--hh',$('hdr').offsetHeight+'px')).observe($('hdr'));
 
-readN();chips();feed();show(S.view==='create'?'feed':S.view);
-fetch('micas.json').then(r=>r.json()).then(a=>{a.forEach((r,i)=>{if(!Array.isArray(r)||!Object.prototype.hasOwnProperty.call(TH,r[0]))return;const k={id:'m'+i,t:r[0],h:r[1],b:r[2],s:r[3]};if(r[4]){k.serie=r[4];const g=k.t+'|'+k.serie;(SER[g]=SER[g]||[]).push(k);k.n=SER[g].length}K.push(k)});for(const g in SER)SER[g].forEach(k=>k.of=SER[g].length);queue=[];if($('v-feed').querySelector('.empty'))feed();if(S.view==='explore')tiles();if(S.view==='saved')saved()}).catch(()=>{});
+head();chips();show(S.view==='create'?'me':S.view);feed();if(!S.onb)picker(true);
+fetch('micas.json').then(r=>r.json()).then(a=>{a.forEach((r,i)=>{if(!Array.isArray(r)||!has(r[0])||typeof r[1]!=='string'||typeof r[2]!=='string')return;const k={id:'m'+i,t:r[0],h:r[1],b:r[2],s:typeof r[3]==='string'?r[3]:''};if(typeof r[4]==='string'&&r[4]){k.serie=r[4];const g=k.t+'|'+k.serie;(SER[g]=SER[g]||[]).push(k);k.n=SER[g].length}K.push(k)});for(const g in SER)SER[g].forEach(k=>k.of=SER[g].length);IDX=null;UNITS=null;NX=null;POOL={};queue=[];
+ if(S.view==='feed'){const f=$('v-feed'),c=f.querySelector('.card.on')||f.firstElementChild;if(!c||c.classList.contains('empty')||f.children.length<4)feed()}
+ if(S.view==='explore')themes();if(S.view==='saved')saved();if(S.view==='me')me()}).catch(()=>{});
 }
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
