@@ -60,7 +60,7 @@ header{grid-row:1}main{position:relative;min-height:0;grid-row:2}nav{grid-row:3}
 .segs{position:absolute;top:calc(var(--hh) + 2px);left:16px;right:16px;display:flex;gap:4px}
 .segs span{flex:1;height:3px;border-radius:3px;background:var(--m2)}
 .segs .on{background:var(--m1)}
-.art{grid-column:1/3;display:grid;place-items:center;padding:10px 16px 0;position:relative}
+.art{grid-column:1/3;display:grid;place-items:center;padding:10px 16px 0;position:relative;pointer-events:none}
 .art::after{content:"";position:absolute;bottom:0;left:32%;right:32%;height:14px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.26),transparent)}
 .art svg{height:100%;max-height:250px;width:auto;max-width:100%;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
 .txt{padding:12px 6px 24px 20px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;scrollbar-width:none}
@@ -89,7 +89,7 @@ header{grid-row:1}main{position:relative;min-height:0;grid-row:2}nav{grid-row:3}
 .card h2{font-size:clamp(26px,7.2vw,34px);text-wrap:balance}
 .card p{margin:0;font-size:17.5px;line-height:1.55;max-width:60ch}
 .card small{font-size:13.5px;opacity:.78}
-.acts{display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:0 10px 26px 4px}
+.acts{display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:0 10px 26px 4px;position:relative;z-index:2}
 .act{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:13px;font-weight:600}
 .act i{width:50px;height:50px;display:grid;place-items:center;border-radius:50%;background:var(--m3);transition:transform .15s}
 .act:active i{transform:scale(.9)}

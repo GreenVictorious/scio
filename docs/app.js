@@ -229,20 +229,21 @@ const pl=(n,w,f)=>n+' '+(n>1?(f||w+'s'):w);
 
 /* card: say clearly whether this card goes deeper into the same topic or starts a new one */
 const ARW={right:'<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',check:'<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',down:'<svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>',sub:'<svg viewBox="0 0 24 24"><path d="M6 4v8a4 4 0 0 0 4 4h9M15 12l4 4-4 4"/></svg>',spark:'<svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>'};
-const roleHTML=k=>k.serie&&k.n>1?`<span class="role cont">${ARW.sub}Suite · ${k.n}/${k.of}</span>`:`<span class="role new">${ARW.spark}Nouveau sujet</span>`;
-const nextHTML=k=>{if(!k.serie)return '';const g=SER[k.t+'|'+k.serie];
- if(k.n<k.of)return `<div class="nxt"><div class="up" data-a="next">${ARW.right}<span><b>Glisse → partie ${k.n+1}/${k.of}</b>${esc(g[k.n].h)}</span></div><button class="pass" data-a="skip">↓ Autre sujet</button></div>`;
- return `<div class="nxt"><div class="up">${ARW.check}<span><b>Série terminée</b>Bravo, tu as fait le tour</span></div><button class="pass" data-a="skip">↓ Sujet suivant</button></div>`};
-const cardHTML=(k,key,d)=>{const th=TH[k.t],fol=S.follows.includes(k.t);return `<article class="card${th.dk?' dk':''}" data-id="${esc(k.id)}" data-key="${key}" style="${vars(k.t)}">
-${k.serie?`<div class="segs" aria-hidden="true">${Array.from({length:k.of},(_,i)=>`<span${i<k.n?' class="on"':''}></span>`).join('')}</div>`:''}
+const ctxOf=k=>k.serie?{i:k.n,n:k.of,next:SER[k.t+'|'+k.serie][k.n]?.h}:null;
+const roleHTML=c=>c&&c.i>1?`<span class="role cont">${ARW.sub}${c.rel?'En lien':'Suite'} · ${c.i}/${c.n}</span>`:`<span class="role new">${ARW.spark}Nouveau sujet</span>`;
+const nextHTML=c=>{if(!c)return '';
+ if(c.i<c.n)return `<div class="nxt"><div class="up" data-a="next">${ARW.right}<span><b>Glisse → ${c.rel?'en lien':'partie '+(c.i+1)+'/'+c.n}</b>${esc(c.next||'')}</span></div><button class="pass" data-a="skip">↓ Autre sujet</button></div>`;
+ return `<div class="nxt"><div class="up">${ARW.check}<span><b>${c.rel?'Fin des micas en lien':'Série terminée'}</b>Bravo, tu as fait le tour</span></div><button class="pass" data-a="skip">↓ Sujet suivant</button></div>`};
+const cardHTML=(k,key,d,cx)=>{const th=TH[k.t],fol=S.follows.includes(k.t),c=cx===undefined?ctxOf(k):cx;return `<article class="card${th.dk?' dk':''}" data-id="${esc(k.id)}" data-key="${key}" style="${vars(k.t)}">
+${c?`<div class="segs" aria-hidden="true">${Array.from({length:c.n},(_,i)=>`<span${i<c.i?' class="on"':''}></span>`).join('')}</div>`:''}
 <div class="art">${ART[k.t]}</div>
-<div class="txt"><div class="kick">${roleHTML(k)}<button class="tag" data-go="${k.t}">${th.n}</button>${d?`<span class="disc">Découverte</span>`:''}${d&&!fol?`<button class="mini" data-follow="${k.t}" aria-pressed="false">+ Suivre</button>`:''}</div>${k.serie?`<div class="ser">Série en ${k.of} parties · ${esc(k.serie)}</div>`:''}<h2>${esc(k.h)}</h2><p>${esc(k.b)}</p>${k.s?`<small>${k.mine?'Par toi · ':''}Source : ${esc(k.s)}</small>`:(k.mine?'<small>Par toi</small>':'')}</div>
+<div class="txt"><div class="kick">${roleHTML(c)}<button class="tag" data-go="${k.t}">${th.n}</button>${d?`<span class="disc">Découverte</span>`:''}${d&&!fol?`<button class="mini" data-follow="${k.t}" aria-pressed="false">+ Suivre</button>`:''}</div>${k.serie?`<div class="ser">Série en ${k.of} parties · ${esc(k.serie)}</div>`:c&&c.rel&&c.i===1?`<div class="ser">+ ${c.n-1} micas en lien, glisse →</div>`:''}<h2>${esc(k.h)}</h2><p>${esc(k.b)}</p>${k.s?`<small>${k.mine?'Par toi · ':''}Source : ${esc(k.s)}</small>`:(k.mine?'<small>Par toi</small>':'')}</div>
 <div class="acts">
 <button class="act like" data-a="like" aria-pressed="${!!S.likes[k.id]}"><i>${ICON.heart}</i>J'aime</button>
 <button class="act" data-a="save" aria-pressed="${!!S.saves[k.id]}"><i>${ICON.save}</i>Garder</button>
 <button class="act" data-a="share"><i>${ICON.share}</i>Partager</button>
 <button class="act" data-a="more" aria-label="Plus de ${th.n}"><i>${ICON.more}</i>Thème</button>
-</div>${nextHTML(k)}</article>`};
+</div>${nextHTML(c)}</article>`};
 
 /* header */
 const streak=()=>{let d=new Date(),n=0;if(!S.hist[dkey(d)])d.setDate(d.getDate()-1);while(S.hist[dkey(d)]){n++;d.setDate(d.getDate()-1)}return n};
@@ -265,8 +266,11 @@ const pick=()=>{const out=[];
  for(let i=0;i<12;i++){const disc=O.length&&Math.random()<p,pool=disc?O:F;let w=weigh(pool,lk);if(w.length>1&&last)w=w.filter(x=>x[0]!==last);const t=draw(w);last=t;const u=nextUnit(t);if(u)out.push({u,d:disc?1:0})}
  return out};
 /* one unit per screen: scroll down for another topic, swipe sideways (or tap) to go deeper in the same series */
-const unitHTML=(u,d,key)=>u.length>1?`<section class="unit"><div class="lane">${u.map(k=>cardHTML(k,key,d)).join('')}</div></section>`:`<section class="unit">${cardHTML(u[0],key,d)}</section>`;
-const arm=f=>f.querySelectorAll('.unit:not([data-o])').forEach(x=>{x.dataset.o=1;x.querySelectorAll('.card').forEach(c=>io.observe(c));const r=x.querySelector('.lane');if(r&&!x.dataset.at){const cs=[...r.children],i=cs.findIndex(c=>!S.seen[c.dataset.id]);if(i>0&&i<cs.length)r.scrollLeft=cs[i].offsetLeft}});
+const WS=new Map(),words=k=>{let w=WS.get(k.id);if(!w){w=new Set((k.h+' '+k.b).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').match(/[a-z]{5,}/g)||[]);WS.set(k.id,w)}return w};
+const related=(k,n)=>{const w=words(k);return all().filter(x=>x.t===k.t&&x.id!==k.id&&!x.serie).map(x=>{let o=0;for(const v of words(x))if(w.has(v))o++;return [x,o+(S.seen[x.id]?-.6:0)+Math.random()*.5]}).sort((a,b)=>b[1]-a[1]).slice(0,n).map(a=>a[0])};
+const unitHTML=(u,d,key)=>{if(u.length===1&&!u[0].mine){const l=[u[0],...related(u[0],4)];if(l.length>1)return `<section class="unit"><div class="lane">${l.map((k,i)=>cardHTML(k,key,d,{i:i+1,n:l.length,next:l[i+1]?.h,rel:1})).join('')}</div></section>`}
+ return u.length>1?`<section class="unit"><div class="lane">${u.map(k=>cardHTML(k,key,d)).join('')}</div></section>`:`<section class="unit">${cardHTML(u[0],key,d)}</section>`};
+const arm=f=>f.querySelectorAll('.unit:not([data-o])').forEach(x=>{x.dataset.o=1;x.querySelectorAll('.card').forEach(c=>io.observe(c));const r=x.querySelector('.lane');if(r&&!x.dataset.at&&r.querySelector('.ser')?.textContent.startsWith('Série')){const cs=[...r.children],i=cs.findIndex(c=>!S.seen[c.dataset.id]);if(i>0&&i<cs.length)r.scrollLeft=cs[i].offsetLeft}});
 const more=()=>{const f=$('v-feed');
  if(!queue.length)queue=pick();if(!queue.length)return;
  const lid=f.lastElementChild?.querySelector('.card')?.dataset.id;if(queue[0].u[0].id===lid&&queue.length>1)queue.push(queue.shift());
@@ -284,11 +288,11 @@ const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)c
  if(curId!==id){leave();curId=id;curT0=Date.now()}
  if(!S.seen[id]){S.seen[id]=Date.now();const d=today();S.hist[d]=(S.hist[d]||0)+1;
   save();head()}
- if(c.closest('.lane')&&k.n===1&&!localStorage.getItem('scio-tip')){localStorage.setItem('scio-tip','1');toast('Glisse → pour approfondir · ↓ pour changer de sujet',4200)}
+ if(c.closest('.lane')&&!c.previousElementSibling&&!localStorage.getItem('scio-tip')){localStorage.setItem('scio-tip','1');toast('Glisse → pour approfondir · ↓ pour changer de sujet',4200)}
  const cs=$('v-feed').children,u=c.closest('.unit');if(u===cs[cs.length-3]||u===cs[cs.length-1])more()}},{root:$('v-feed'),threshold:.6});
 const feed=firstId=>{const f=$('v-feed');io.disconnect();f.innerHTML='';queue=[];
  const k=firstId&&byId(firstId);
- if(k){f.innerHTML=unitHTML(k.serie?SER[k.t+'|'+k.serie]:[k],0,'f');f.firstElementChild.dataset.at=1;arm(f);const r=f.querySelector('.lane');if(r)r.scrollLeft=r.children[k.n-1].offsetLeft}
+ if(k){f.innerHTML=unitHTML(k.serie?SER[k.t+'|'+k.serie]:[k],0,'f');f.firstElementChild.dataset.at=1;arm(f);const r=f.querySelector('.lane');if(r&&k.serie)r.scrollLeft=r.children[k.n-1].offsetLeft}
  more();f.scrollTop=0;chips();
  if(!f.children.length)f.innerHTML='<div class="empty">Aucune mica ici pour l\'instant.</div>'};
 
@@ -355,7 +359,7 @@ const pkBtn=()=>{const n=PK.size,b=$('onb-go');b.disabled=n<PKmin;b.textContent=
 /* create */
 $('f-theme').innerHTML=TIDS.map(k=>`<option value="${k}">${TH[k].n}</option>`).join('');
 const draft=()=>({id:'u'+Date.now(),t:$('f-theme').value,h:$('f-title').value.trim()||'Ton titre ici',b:$('f-body').value.trim()||'Le texte de ta mica apparaîtra ici, tel qu\'il s\'affichera dans le fil.',s:$('f-src').value.trim(),mine:1});
-const prev=()=>{$('prev').innerHTML=cardHTML(draft(),'p',0);$('f-cnt').textContent=$('f-body').value.length+' / 420';$('f-go').disabled=!($('f-title').value.trim()&&$('f-body').value.trim())};
+const prev=()=>{$('prev').innerHTML=cardHTML(draft(),'p',0,null);$('f-cnt').textContent=$('f-body').value.length+' / 420';$('f-go').disabled=!($('f-title').value.trim()&&$('f-body').value.trim())};
 $('form').addEventListener('input',prev);
 $('form').addEventListener('submit',e=>{e.preventDefault();const d=draft();S.mine.unshift(d);IDX=null;UNITS=null;NX=null;POOL={};save();$('form').reset();prev();toast('Publié dans ton fil');S.cur='pour-toi';show('feed');feed(d.id)});
 
@@ -391,7 +395,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('input',e=>{if(e.target.id==='q')search();if(e.target.id==='p-name'){S.name=e.target.value.slice(0,24);save();const av=document.querySelector('.av');if(av)av.textContent=(S.name.trim()[0]||'?').toUpperCase()}});
 document.addEventListener('change',e=>{if(e.target.id==='p-file'){imp(e.target.files[0]);e.target.value=''}});
 $('v-feed').addEventListener('dblclick',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button'))return;like(c.dataset.id,true);c.insertAdjacentHTML('beforeend','<svg class="burst" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg>');setTimeout(()=>c.querySelector('.burst')?.remove(),750)});
-let tapT=0,tapAt=0;$('v-feed').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button,a,.up,.kick'))return;const n=Date.now();clearTimeout(tapT);if(n-tapAt<320){tapAt=0;return}tapAt=n;if(String(getSelection())){return}tapT=setTimeout(()=>step(c,1),320)});
+let tapT=0,tapAt=0;$('v-feed').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button,a,.up,.kick'))return;const n=Date.now();clearTimeout(tapT);if(n-tapAt<300){tapAt=0;return}tapAt=n;if(String(getSelection())){return}tapT=setTimeout(()=>step(c,1),260)});
 $('v-feed').addEventListener('dblclick',()=>clearTimeout(tapT));
 let lastTap=0;$('v-feed').addEventListener('touchend',e=>{if(e.target.closest('button'))return;const n=Date.now();if(n-lastTap<300){e.preventDefault();e.target.dispatchEvent(new MouseEvent('dblclick',{bubbles:true}))}lastTap=n});
 document.addEventListener('keydown',e=>{if(S.view!=='feed'||!$('onb').hidden||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;const f=$('v-feed');if(['ArrowDown','j'].includes(e.key)){e.preventDefault();f.scrollBy({top:f.clientHeight,behavior:'smooth'})}if(['ArrowUp','k'].includes(e.key)){e.preventDefault();f.scrollBy({top:-f.clientHeight,behavior:'smooth'})}const c=f.querySelector('.card.on');if(c&&['ArrowRight','l'].includes(e.key)){e.preventDefault();step(c,1)}if(c&&['ArrowLeft','h'].includes(e.key)){e.preventDefault();step(c,-1)}});
@@ -403,4 +407,4 @@ fetch('micas.json').then(r=>r.json()).then(a=>{a.forEach((r,i)=>{if(!Array.isArr
  if(S.view==='feed'){const f=$('v-feed'),c=f.querySelector('.card.on')||f.firstElementChild;if(!c||c.classList.contains('empty')||f.children.length<4)feed()}
  if(S.view==='explore')themes();if(S.view==='saved')saved();if(S.view==='me')me()}).catch(()=>{});
 }
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;let rl=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!rl){rl=1;location.reload()}});addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{r.update();document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update()})}).catch(()=>{}))}
