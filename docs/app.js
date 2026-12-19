@@ -227,17 +227,22 @@ const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTi
 const vars=t=>`--c:${TH[t].c};--f:${TH[t].f}`;
 const pl=(n,w,f)=>n+' '+(n>1?(f||w+'s'):w);
 
-/* card */
+/* card: say clearly whether this card goes deeper into the same topic or starts a new one */
+const ARW={down:'<svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>',sub:'<svg viewBox="0 0 24 24"><path d="M6 4v8a4 4 0 0 0 4 4h9M15 12l4 4-4 4"/></svg>',spark:'<svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>'};
+const roleHTML=k=>k.serie&&k.n>1?`<span class="role cont">${ARW.sub}Suite · ${k.n}/${k.of}</span>`:`<span class="role new">${ARW.spark}Nouveau sujet</span>`;
+const nextHTML=k=>{if(!k.serie)return '';const g=SER[k.t+'|'+k.serie];
+ if(k.n<k.of)return `<div class="nxt"><div class="up">${ARW.down}<span><b>Suite · partie ${k.n+1}/${k.of}</b>${esc(g[k.n].h)}</span></div><button class="pass" data-a="skip">Passer la série</button></div>`;
+ return `<div class="nxt"><div class="up">${ARW.down}<span><b>Série terminée</b>Ensuite : un nouveau sujet</span></div></div>`};
 const cardHTML=(k,key,d)=>{const th=TH[k.t],fol=S.follows.includes(k.t);return `<article class="card${th.dk?' dk':''}" data-id="${esc(k.id)}" data-key="${key}" style="${vars(k.t)}">
 ${k.serie?`<div class="segs" aria-hidden="true">${Array.from({length:k.of},(_,i)=>`<span${i<k.n?' class="on"':''}></span>`).join('')}</div>`:''}
 <div class="art">${ART[k.t]}</div>
-<div class="txt"><div class="kick"><button class="tag" data-go="${k.t}">${th.n}</button>${d?`<span class="disc">Découverte</span>`:''}${d&&!fol?`<button class="mini" data-follow="${k.t}" aria-pressed="false">+ Suivre</button>`:''}</div>${k.serie?`<div class="ser">Série · ${esc(k.serie)} · ${k.n}/${k.of}</div>`:''}<h2>${esc(k.h)}</h2><p>${esc(k.b)}</p>${k.s?`<small>${k.mine?'Par toi · ':''}Source : ${esc(k.s)}</small>`:(k.mine?'<small>Par toi</small>':'')}</div>
+<div class="txt"><div class="kick">${roleHTML(k)}<button class="tag" data-go="${k.t}">${th.n}</button>${d?`<span class="disc">Découverte</span>`:''}${d&&!fol?`<button class="mini" data-follow="${k.t}" aria-pressed="false">+ Suivre</button>`:''}</div>${k.serie?`<div class="ser">Série en ${k.of} parties · ${esc(k.serie)}</div>`:''}<h2>${esc(k.h)}</h2><p>${esc(k.b)}</p>${k.s?`<small>${k.mine?'Par toi · ':''}Source : ${esc(k.s)}</small>`:(k.mine?'<small>Par toi</small>':'')}</div>
 <div class="acts">
 <button class="act like" data-a="like" aria-pressed="${!!S.likes[k.id]}"><i>${ICON.heart}</i>J'aime</button>
 <button class="act" data-a="save" aria-pressed="${!!S.saves[k.id]}"><i>${ICON.save}</i>Garder</button>
 <button class="act" data-a="share"><i>${ICON.share}</i>Partager</button>
 <button class="act" data-a="more" aria-label="Plus de ${th.n}"><i>${ICON.more}</i>Thème</button>
-</div></article>`};
+</div>${nextHTML(k)}</article>`};
 
 /* header */
 const streak=()=>{let d=new Date(),n=0;if(!S.hist[dkey(d)])d.setDate(d.getDate()-1);while(S.hist[dkey(d)]){n++;d.setDate(d.getDate()-1)}return n};
@@ -274,7 +279,6 @@ const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)c
  document.documentElement.style.setProperty('--amb',TH[k.t].c);
  if(curId!==id){leave();curId=id;curT0=Date.now()}
  if(!S.seen[id]){S.seen[id]=Date.now();const d=today();S.hist[d]=(S.hist[d]||0)+1;
-  if(k.serie&&k.n===k.of&&SER[k.t+'|'+k.serie].every(x=>S.seen[x.id]))toast('Série terminée : '+k.serie);
   save();head()}
  const cs=$('v-feed').children;if(c===cs[cs.length-3]||c===cs[cs.length-1])more()}},{root:$('v-feed'),threshold:.6});
 const feed=firstId=>{const f=$('v-feed');io.disconnect();f.innerHTML='';queue=[];
@@ -334,7 +338,7 @@ const me=()=>{const sc=score(),top=sc[0][1]>0?sc[0][0]:(S.follows[0]||'astro'),t
 <h2 class="sh">Tes thèmes</h2>${S.follows.length?`<div class="tags">${S.follows.map(t=>`<span style="${vars(t)}">${TH[t].n}</span>`).join('')}</div>`:'<p class="hint">Aucun thème suivi : ton fil pioche dans tout.</p>'}<button class="ghost" id="p-themes">Modifier mes thèmes</button>
 <h2 class="sh">Découverte</h2><div class="segc" role="group" aria-label="Part de découverte dans le fil">${['Concentré','Équilibré','Curieux'].map((l,i)=>`<button data-disc="${i}" aria-pressed="${S.disc===i}">${l}</button>`).join('')}</div><p class="hint">${['Presque uniquement tes thèmes.','Environ une mica sur cinq vient d\'un thème que tu ne suis pas.','Beaucoup de surprises venues d\'autres thèmes.'][S.disc]}</p>
 <h2 class="sh">Tes micas</h2><p class="hint" style="margin:0 0 10px">${S.mine.length?pl(S.mine.length,'mica écrite','micas écrites')+' par toi.':'Partage un fait qui t\'a marqué.'}</p><button class="btn" data-v="create">Écrire une mica</button>
-<h2 class="sh">Tes données</h2><p class="hint" style="margin:0 0 10px">Tout reste sur cet appareil : rien n'est envoyé nulle part. Fais une sauvegarde pour changer de téléphone.</p><div class="acts2"><button class="ghost" id="p-exp">Sauvegarder</button><button class="ghost" id="p-imp">Restaurer</button><button class="ghost" id="p-del">Tout effacer</button></div><input type="file" id="p-file" accept="application/json,.json" hidden>
+<h2 class="sh">Tes données</h2><p class="hint" style="margin:0 0 10px">Tout reste sur cet appareil : rien n'est envoyé nulle part. ${self===top?'Fais une sauvegarde pour changer de téléphone.':'La sauvegarde se fait depuis l\'app installée.'}</p><div class="acts2">${self===top?'<button class="ghost" id="p-exp">Sauvegarder</button>':''}<button class="ghost" id="p-imp">Restaurer</button><button class="ghost" id="p-del">Tout effacer</button></div><input type="file" id="p-file" accept="application/json,.json" hidden>
 </div>`};
 
 /* onboarding and theme picker */
@@ -376,6 +380,7 @@ document.addEventListener('click',e=>{
  if(a==='save')keep(id);
  if(a==='share'){const txt=k.h+'\n\n'+k.b+(k.s?'\n\nSource : '+k.s:'')+'\n\nLu sur Scio';if(navigator.share)navigator.share({title:k.h,text:txt}).catch(()=>{});else navigator.clipboard.writeText(txt).then(()=>toast('Texte copié')).catch(()=>toast('Copie impossible ici'))}
  if(a==='more')goTheme(k.t);
+ if(a==='skip'){const f=$('v-feed'),g=k.t+'|'+k.serie,go=()=>{let n=c.nextElementSibling;while(n){const x=byId(n.dataset.id);if(!x||x.t+'|'+x.serie!==g)break;n=n.nextElementSibling}if(n){f.scrollTo({top:n.offsetTop,behavior:'smooth'});return true}return false};if(!go()){more();go()}}
 });
 document.addEventListener('input',e=>{if(e.target.id==='q')search();if(e.target.id==='p-name'){S.name=e.target.value.slice(0,24);save();const av=document.querySelector('.av');if(av)av.textContent=(S.name.trim()[0]||'?').toUpperCase()}});
 document.addEventListener('change',e=>{if(e.target.id==='p-file'){imp(e.target.files[0]);e.target.value=''}});

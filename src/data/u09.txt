@@ -1,0 +1,90 @@
+philo|Épicure et le plaisir|Le plaisir, but de la vie|Pour Épicure, philosophe grec du IIIe siècle avant notre ère, le bonheur consiste dans le plaisir. Mais il ne s'agit pas de faire la fête : c'est avant tout l'absence de douleur.|Épicure
+philo|Épicure et le plaisir|Trier ses désirs|Épicure distingue les désirs naturels et nécessaires, comme manger ; naturels mais pas nécessaires, comme un repas raffiné ; et vains, comme la gloire ou la richesse.|Lettre à Ménécée
+philo|Épicure et le plaisir|Le jardin|Épicure enseignait dans un jardin, ouvert aux femmes et aux esclaves, ce qui était rare. On y vivait simplement, entre amis.|Diogène Laërce
+philo|Épicure et le plaisir|La paix de l'âme|Épicure préfère les plaisirs calmes et durables aux plaisirs violents qui entraînent des douleurs. Son but : l'ataraxie, l'absence de trouble de l'âme.|Épicure
+philo|Épicure et le plaisir|Le quadruple remède|Les épicuriens résumaient leur sagesse en quatre points : les dieux ne sont pas à craindre, la mort non plus, le bien est facile à obtenir, la douleur est facile à supporter.|Philodème
+philo|Spinoza|Un philosophe exclu|Né en 1632 à Amsterdam, Baruch Spinoza est exclu de sa communauté juive à 23 ans pour ses idées. Il vit modestement en polissant des lentilles.|Biographie de Spinoza
+philo|Spinoza|Dieu ou la Nature|Pour Spinoza, Dieu n'est pas un être extérieur au monde : il est la Nature elle-même, l'ensemble de tout ce qui existe.|Éthique, 1677
+philo|Spinoza|Le désir|« Le désir est l'essence même de l'homme », écrit Spinoza. Chaque être s'efforce de persévérer dans son être : c'est le conatus.|Éthique
+philo|Spinoza|La liberté par la connaissance|Nous nous croyons libres parce que nous ignorons les causes de nos actes. Comprendre ce qui nous détermine est la vraie libération.|Éthique
+philo|Spinoza|La joie|Pour Spinoza, la joie est le passage à une plus grande puissance d'agir, la tristesse le passage à une moindre. La vie sage cherche à augmenter la joie.|Éthique
+philo|Nietzsche|Un marteau philosophique|Friedrich Nietzsche, philosophe allemand du XIXe siècle, veut « philosopher au marteau » : briser les idoles et les valeurs qu'on croit éternelles.|Crépuscule des idoles, 1888
+philo|Nietzsche|Le nihilisme|Nietzsche redoute le nihilisme : l'idée que plus rien n'a de valeur, une fois les anciennes croyances effondrées. Toute sa pensée cherche à le surmonter.|F. Nietzsche
+philo|Nietzsche|Le surhomme|Le surhomme est celui qui crée ses propres valeurs et dit oui à la vie. Ce concept a été détourné plus tard, à l'opposé de la pensée de Nietzsche.|Ainsi parlait Zarathoustra
+philo|Nietzsche|Le perspectivisme|Pour Nietzsche, il n'y a pas de faits purs, seulement des interprétations. Chaque point de vue éclaire le monde d'une manière différente.|F. Nietzsche
+philo|Nietzsche|La volonté de puissance|Pour Nietzsche, la vie est force qui veut croître et s'affirmer. Ce n'est pas forcément dominer les autres, mais se dépasser soi-même.|F. Nietzsche
+philo|La beauté|Qu'est-ce que le beau ?|Est-il dans l'objet ou dans le regard ? Cette question traverse l'histoire de la philosophie. L'étude du beau s'appelle l'esthétique.|Esthétique
+philo|La beauté|Platon et le beau|Pour Platon, la beauté des choses sensibles reflète une Idée du Beau, éternelle. L'amour du beau peut élever l'âme vers la vérité.|Le Banquet
+philo|La beauté|Kant et le goût|Pour Kant, le beau plaît universellement sans concept. Quand je dis qu'une chose est belle, j'attends que les autres soient d'accord, même sans pouvoir le prouver.|Critique de la faculté de juger, 1790
+philo|La beauté|Le sublime|Face à une tempête ou une montagne immense, on éprouve un mélange de crainte et d'admiration. Burke et Kant appellent ce sentiment le sublime.|E. Burke, 1757
+philo|La beauté|Les goûts et les couleurs|« Des goûts et des couleurs, on ne discute pas », dit le proverbe. Hume pense pourtant que certains juges, exercés et sans préjugés, ont un goût plus sûr.|D. Hume, 1757
+philo|La politique|L'homme, animal politique|Pour Aristote, l'humain est fait pour vivre dans une cité. Seul un dieu ou une bête pourrait vivre en dehors de toute communauté.|Aristote, Politique
+philo|La politique|Machiavel|Dans « Le Prince », en 1532, Machiavel décrit le pouvoir tel qu'il est, non tel qu'il devrait être. Le prince doit parfois savoir ne pas être bon.|N. Machiavel
+philo|La politique|L'état de nature|Hobbes imagine un état sans État où règne « la guerre de tous contre tous ». Pour en sortir, les humains confient le pouvoir à un souverain.|T. Hobbes, 1651
+philo|La politique|Le contrat social|Pour Rousseau, la société légitime repose sur un contrat où chacun obéit à la volonté générale, c'est-à-dire aux lois qu'il s'est données avec les autres.|J.-J. Rousseau, 1762
+philo|La politique|La séparation des pouvoirs|Montesquieu affirme que les pouvoirs législatif, exécutif et judiciaire doivent être séparés : « il faut que le pouvoir arrête le pouvoir ».|Montesquieu, 1748
+philo|La philosophie orientale|Confucius|Au VIe siècle avant notre ère, en Chine, Confucius enseigne la bienveillance, le respect des rites et l'importance de l'éducation pour bien gouverner.|Entretiens
+philo|La philosophie orientale|Le Tao|Le taoïsme, associé à Lao-tseu, invite à suivre le Tao, la voie naturelle des choses. Il valorise le non-agir : agir sans forcer, comme l'eau qui contourne les obstacles.|Tao-tö-king
+philo|La philosophie orientale|Le yin et le yang|Ces deux forces opposées et complémentaires, l'ombre et la lumière, le froid et le chaud, sont présentes en toute chose et s'équilibrent sans cesse.|Pensée chinoise
+philo|La philosophie orientale|Le Bouddha|Siddhartha Gautama, devenu le Bouddha, enseigne que la souffrance naît du désir et de l'attachement, et qu'une voie existe pour s'en libérer.|Les quatre nobles vérités
+philo|La philosophie orientale|L'impermanence|Pour le bouddhisme, tout change sans cesse, y compris notre « moi ». S'accrocher à ce qui passe est source de souffrance.|Bouddhisme
+philo|L'éthique animale|Les animaux comptent-ils ?|Pour Descartes, les animaux étaient des machines. Aujourd'hui, la science reconnaît qu'au moins les vertébrés sont des êtres sensibles, capables de souffrir.|Déclaration de Cambridge, 2012
+philo|L'éthique animale|Déjà dans l'Antiquité|Pythagore et Plutarque défendaient déjà le végétarisme, par respect pour les animaux. Plutarque a écrit un traité « Sur l'usage des viandes ».|Plutarque
+philo|L'éthique animale|Peter Singer|Dans « La Libération animale », en 1975, Singer dénonce le spécisme : favoriser une espèce simplement parce que c'est la sienne, comme le racisme favorise un groupe.|P. Singer, 1975
+philo|L'éthique animale|Le droit et les animaux|En France, depuis 2015, le Code civil reconnaît les animaux comme des « êtres vivants doués de sensibilité », et non plus seulement comme des biens.|Code civil, 2015
+philo|L'éthique animale|Des positions variées|Certains défendent l'abolition de toute exploitation animale, d'autres une amélioration du bien-être des animaux d'élevage. Le débat reste vif.|Éthique animale
+philo|Le doute et la vérité|Qu'est-ce que la vérité ?|Une définition classique : une phrase est vraie si elle correspond à la réalité. « Il pleut » est vrai s'il pleut. Mais comment vérifier cette correspondance ?|Théories de la vérité
+philo|Le doute et la vérité|Le scepticisme|Les sceptiques grecs, comme Pyrrhon, pensent qu'on ne peut rien savoir avec certitude. Ils recommandent de suspendre son jugement pour trouver la paix.|Pyrrhon
+philo|Le doute et la vérité|Montaigne|« Que sais-je ? » était la devise de Montaigne. Dans ses « Essais », il examine ses propres opinions avec curiosité et humilité.|Montaigne, 1580
+philo|Le doute et la vérité|La charge de la preuve|C'est à celui qui affirme quelque chose d'extraordinaire de le prouver, pas aux autres de prouver le contraire. Sinon, on pourrait affirmer n'importe quoi.|Logique
+philo|Le doute et la vérité|La post-vérité|On parle de post-vérité quand les émotions et les croyances pèsent plus que les faits dans l'opinion publique. Le mot a été élu mot de l'année 2016 par le dictionnaire d'Oxford.|Oxford Dictionaries, 2016
+philo|L'art et la philosophie|L'art comme imitation|Pour Platon, l'art imite les apparences, qui sont déjà une copie des Idées : il est donc deux fois éloigné de la vérité.|Platon, La République
+philo|L'art et la philosophie|La catharsis|Aristote pense que la tragédie, en suscitant la pitié et la crainte, permet au spectateur de s'en purger. C'est la catharsis.|Aristote, Poétique
+philo|L'art et la philosophie|L'art et la nature|Pour Hegel, le beau artistique est supérieur au beau naturel, car il est créé par l'esprit humain.|G. W. F. Hegel
+philo|L'art et la philosophie|L'art doit-il être beau ?|Depuis le XXe siècle, beaucoup d'œuvres cherchent à interroger ou à déranger plutôt qu'à plaire. La beauté n'est plus forcément le but de l'art.|Esthétique
+philo|L'art et la philosophie|L'œuvre à l'ère de sa reproduction|Pour Walter Benjamin, la photographie et le cinéma font perdre aux œuvres leur « aura », ce caractère unique lié à leur présence physique.|W. Benjamin, 1935
+philo|Le travail|Une malédiction ?|Le mot « travail » viendrait d'un instrument de torture, le tripalium. Dans la Bible, le travail est présenté comme une punition après le péché.|Étymologie
+philo|Le travail|Transformer le monde|Pour Hegel puis Marx, en travaillant, l'humain transforme la nature, mais il se transforme aussi lui-même. Le travail est une manière de se réaliser.|K. Marx
+philo|Le travail|L'aliénation|Marx dénonce le travail à la chaîne où l'ouvrier ne maîtrise ni son produit ni son activité : il devient étranger à son propre travail.|K. Marx, 1844
+philo|Le travail|Le droit à la paresse|En 1880, Paul Lafargue publie un pamphlet qui réclame de travailler moins. Il voit dans les loisirs une libération.|P. Lafargue, 1880
+philo|Le travail|Le sens du travail|Aujourd'hui, beaucoup se demandent si leur travail a du sens. L'anthropologue David Graeber a parlé de « bullshit jobs », des emplois jugés inutiles par ceux qui les occupent.|D. Graeber, 2018
+ia|L'IA et le langage parlé|La reconnaissance vocale|Transformer la voix en texte a longtemps été très difficile. Les réseaux de neurones ont fait chuter les taux d'erreur, rendant possibles les assistants vocaux.|Traitement de la parole
+ia|L'IA et le langage parlé|Le spectrogramme|Pour analyser la voix, on la transforme en spectrogramme : une image qui montre l'énergie de chaque fréquence au fil du temps. Le réseau apprend à lire cette image.|Traitement du signal
+ia|L'IA et le langage parlé|La synthèse vocale|Les premières voix de synthèse étaient robotiques. Les modèles récents produisent des voix très naturelles, avec intonations et respirations.|Synthèse vocale
+ia|L'IA et le langage parlé|Le clonage de voix|Quelques secondes d'enregistrement suffisent parfois à imiter une voix. Cela pose des risques d'arnaque : mieux vaut convenir d'un mot de passe familial.|Cybersécurité
+ia|L'IA et le langage parlé|La traduction en direct|Combinant reconnaissance vocale, traduction et synthèse, certains systèmes traduisent une conversation presque en temps réel.|Traduction automatique
+ia|IA et santé|Lire les images médicales|Des IA analysent radios, scanners et photos de la peau. Pour certaines tâches précises, leurs performances approchent celles de spécialistes.|Radiologie
+ia|IA et santé|Prévoir les épidémies|En analysant des données de santé, de voyages ou d'eaux usées, l'IA aide à repérer plus tôt les débuts d'épidémie.|Épidémiologie
+ia|IA et santé|Découvrir des médicaments|L'IA aide à trier des millions de molécules pour repérer celles qui pourraient devenir des médicaments, ce qui peut accélérer la recherche.|Pharmacologie
+ia|IA et santé|Un outil, pas un médecin|Une IA peut se tromper ou fonctionner moins bien sur des patients différents de ceux de ses données. Le médecin reste responsable du diagnostic.|HAS
+ia|IA et santé|La confidentialité|Les données de santé sont très sensibles. Leur utilisation pour entraîner des IA est encadrée par la loi, comme le RGPD en Europe.|CNIL
+ia|Les agents IA|Qu'est-ce qu'un agent ?|Un agent IA ne se contente pas de répondre : il agit. Il peut utiliser des outils, chercher sur le web, écrire du code ou remplir des formulaires pour atteindre un but.|Agents IA
+ia|Les agents IA|La boucle de l'agent|Un agent observe la situation, décide d'une action, l'exécute, puis observe le résultat. Il répète cette boucle jusqu'à atteindre son objectif.|Agents IA
+ia|Les agents IA|Donner des outils|On donne à un modèle de langage des outils : une calculatrice, un moteur de recherche, un accès à des fichiers. Il apprend à décider quand les utiliser.|Agents IA
+ia|Les agents IA|Les risques|Un agent qui agit dans le monde réel peut faire des erreurs coûteuses. On limite souvent ses permissions et on demande une validation humaine pour les actions importantes.|Sécurité de l'IA
+ia|Les agents IA|Plusieurs agents|Certains systèmes font collaborer plusieurs agents spécialisés : l'un planifie, un autre exécute, un troisième vérifie le travail.|Agents IA
+ia|L'IA et la création|Écrire avec l'IA|Les modèles de langage peuvent aider à trouver des idées, reformuler ou corriger. Beaucoup d'auteurs les utilisent comme partenaires, pas comme remplaçants.|Création assistée
+ia|L'IA et la création|La musique générée|Des IA composent des mélodies, imitent des styles et génèrent même des chansons complètes avec paroles et voix.|Musique et IA
+ia|L'IA et la création|Les droits d'auteur|Les IA sont entraînées sur des œuvres existantes. Est-ce légal sans l'accord des auteurs ? Plusieurs procès sont en cours dans différents pays.|Droit d'auteur
+ia|L'IA et la création|Qui est l'auteur ?|Dans de nombreux pays, une œuvre doit avoir un auteur humain pour être protégée. Une image produite entièrement par une IA peut ne pas avoir de droits d'auteur.|US Copyright Office
+ia|L'IA et la création|Créativité ou recombinaison ?|L'IA crée-t-elle vraiment ? Certains disent qu'elle recombine ce qu'elle a vu. D'autres rappellent que les humains aussi s'inspirent de ce qui existe.|Philosophie de l'IA
+ia|IA et emploi|Automatiser des tâches|L'IA automatise plutôt des tâches que des métiers entiers. Un même métier peut voir certaines tâches disparaître et d'autres apparaître.|OCDE
+ia|IA et emploi|Les métiers exposés|Contrairement aux précédentes vagues d'automatisation, l'IA générative touche aussi des métiers intellectuels : rédaction, traduction, programmation.|OIT, 2023
+ia|IA et emploi|Augmenter plutôt que remplacer|Des études montrent que l'IA peut rendre des travailleurs plus productifs, surtout les moins expérimentés, quand elle est utilisée comme assistant.|Brynjolfsson et al., 2023
+ia|IA et emploi|Les nouveaux métiers|De nouveaux métiers apparaissent : spécialiste de l'annotation des données, éthicien de l'IA, ingénieur en évaluation de modèles.|Marché du travail
+ia|IA et emploi|Se former|Comprendre ce que l'IA sait faire et ne sait pas faire devient une compétence utile dans de nombreux métiers.|Formation professionnelle
+ia|La désinformation et l'IA|Les deepfakes|Les deepfakes sont des vidéos ou des sons truqués par IA, où une personne semble dire ou faire ce qu'elle n'a jamais fait.|Médias et IA
+ia|La désinformation et l'IA|Repérer un faux|Mains étranges, textes illisibles, ombres incohérentes : certains indices trahissent les images générées. Mais les modèles progressent vite.|Éducation aux médias
+ia|La désinformation et l'IA|Vérifier la source|Le meilleur réflexe reste de vérifier d'où vient une image ou une vidéo : qui l'a publiée en premier, et d'autres médias fiables la reprennent-ils ?|Éducation aux médias
+ia|La désinformation et l'IA|Le filigrane|Des entreprises ajoutent des marques invisibles dans les contenus générés par IA, pour pouvoir les identifier plus tard. Ces techniques ne sont pas infaillibles.|C2PA
+ia|La désinformation et l'IA|Le dividende du menteur|Avec les deepfakes, une personne prise en faute peut prétendre qu'une vraie vidéo est truquée. Le doute généralisé profite aussi aux menteurs.|Chesney et Citron, 2019
+ia|La régulation de l'IA|Pourquoi réguler ?|L'IA peut avoir des effets importants sur l'emploi, la vie privée, la justice ou la sécurité. Les États cherchent des règles pour en limiter les risques.|Politique publique
+ia|La régulation de l'IA|L'AI Act européen|Adopté en 2024, ce règlement classe les IA selon leur niveau de risque. Certaines pratiques, comme la notation sociale des citoyens, sont interdites.|Union européenne, 2024
+ia|La régulation de l'IA|La transparence|Les règles imposent souvent d'informer les gens quand ils parlent à une IA ou voient un contenu généré par IA.|AI Act
+ia|La régulation de l'IA|Surveiller les visages|Identifier des personnes à distance dans l'espace public pose de grandes questions de libertés. Son usage est strictement limité en Europe.|CNIL
+ia|La régulation de l'IA|Une course mondiale|Les grandes puissances veulent à la fois encourager l'innovation et éviter les dérives. Trouver cet équilibre fait l'objet de débats internationaux.|OCDE
+ia|L'IA et l'énergie|Des calculs gourmands|Entraîner un grand modèle demande des milliers de processeurs pendant des semaines, et donc beaucoup d'électricité.|IEA
+ia|L'IA et l'énergie|Les centres de données|Les IA tournent dans d'immenses centres de données qui consomment électricité et eau pour le refroidissement.|IEA
+ia|L'IA et l'énergie|Entraîner et utiliser|L'entraînement d'un modèle coûte cher une fois ; mais chaque requête consomme aussi de l'énergie, et elles se comptent en milliards.|Efficacité énergétique
+ia|L'IA et l'énergie|Des puces spécialisées|Les cartes graphiques, conçues pour les jeux vidéo, sont devenues essentielles pour l'IA. Des puces encore plus spécialisées sont développées.|Matériel informatique
+ia|L'IA et l'énergie|Vers plus de sobriété|Des modèles plus petits et optimisés peuvent faire beaucoup de tâches avec bien moins d'énergie. Choisir le bon modèle pour chaque tâche est un enjeu.|IA frugale
