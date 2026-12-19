@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Scio : des micas de savoir à faire défiler, en séries pédagogiques.">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Scio">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Scio</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#141416,#f2f2f4);--mut:light-dark(#62626a,#a3a3ad);--line:light-dark(#e6e6ea,#2a2a30);--soft:light-dark(#f3f3f6,#1c1c20);--amb:#8a4b22;--acc:#ff3d6e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--amb);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow:hidden;transition:background .5s}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.08;margin:0}
+.app{height:100%;max-width:480px;margin:0 auto;background:var(--bg);display:grid;grid-template-rows:auto minmax(0,1fr) auto;box-shadow:0 0 60px rgba(0,0,0,.35)}
+header{padding:calc(env(safe-area-inset-top,0px) + 10px) 16px 8px;border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font:700 24px Sora,sans-serif;letter-spacing:-.02em}
+.logo b{color:var(--acc)}
+.streak{font-size:14px;color:var(--mut);display:flex;align-items:center;gap:6px}
+.streak svg{width:18px;height:18px;fill:var(--acc)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:36px;padding:6px 14px;border-radius:99px;background:var(--soft);font-weight:600;font-size:15px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chip i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:1px}
+main{position:relative;min-height:0}
+.view{position:absolute;inset:0;overflow-y:auto}
+[hidden]{display:none!important}
+.feed{overflow-anchor:none;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none}
+.feed::-webkit-scrollbar{display:none}
+.card{height:100%;scroll-snap-align:start;scroll-snap-stop:always;background:var(--c);color:var(--f);display:grid;grid-template-rows:minmax(0,44%) minmax(0,1fr);grid-template-columns:minmax(0,1fr) auto;position:relative;overflow:hidden;--m1:rgba(255,255,255,.92);--m2:rgba(255,255,255,.32);--m3:rgba(0,0,0,.22)}
+.card.dk{--m1:rgba(20,16,4,.88);--m2:rgba(20,16,4,.22);--m3:rgba(0,0,0,.16)}
+.art{grid-column:1/3;display:grid;place-items:center;padding:16px 16px 0}
+.art svg{height:100%;max-height:260px;width:auto;max-width:100%}
+.txt{padding:8px 4px 20px 20px;overflow-y:auto;display:flex;flex-direction:column;gap:10px}
+.tag{align-self:flex-start;font-size:14px;font-weight:600;padding:4px 12px;border-radius:99px;background:var(--m2);color:inherit;min-height:32px}
+.tagrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.ser{display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;opacity:.9;min-width:0}.ser b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:52vw}.ser i{display:flex;gap:3px}.ser u{width:7px;height:7px;border-radius:50%;background:var(--m2)}.ser u.on{background:var(--m1)}
+.card h2{font-size:clamp(24px,6.6vw,32px)}
+.card p{margin:0;font-size:17px;line-height:1.5;max-width:60ch}
+.card small{font-size:13.5px;opacity:.8}
+.acts{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:0 10px 22px 4px}
+.act{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:var(--m3)}
+.act svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.act[aria-pressed=true] svg{fill:currentColor}
+.act.like[aria-pressed=true]{color:var(--acc)}
+.act.like[aria-pressed=true] svg{stroke:var(--acc)}
+.burst{position:absolute;left:50%;top:40%;width:120px;height:120px;margin:-60px;fill:var(--acc);pointer-events:none;animation:pop .7s ease-out forwards}
+@keyframes pop{0%{transform:scale(.3);opacity:0}30%{transform:scale(1.1);opacity:1}100%{transform:scale(1.4);opacity:0}}
+.hint{position:absolute;bottom:8px;left:20px;font-size:13px;opacity:.75;pointer-events:none}
+nav{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;color:var(--mut)}
+nav svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+nav button[aria-current=page]{color:var(--ink);font-weight:600}
+nav .plus svg{background:var(--acc);color:#fff;border-radius:10px;padding:3px;width:34px;height:28px;stroke:#fff}
+.pad{padding:18px 16px 28px}
+.pad h1{font-size:30px;margin-bottom:4px}
+.lead{color:var(--mut);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{background:var(--c);color:var(--f);border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:6px;text-align:left;--m1:rgba(255,255,255,.92);--m2:rgba(255,255,255,.32);--m3:rgba(0,0,0,.22)}
+.tile.dk{--m1:rgba(20,16,4,.88);--m2:rgba(20,16,4,.22);--m3:rgba(0,0,0,.16)}
+.tile svg{height:84px;width:auto;align-self:center}
+.tile h3{font-size:18px}
+.tile span{font-size:14px;opacity:.85}
+.follow{margin-top:4px;min-height:40px;border-radius:99px;background:var(--m2);font-weight:600;font-size:15px}
+.follow[aria-pressed=true]{background:var(--m1);color:var(--c)}
+.row{display:grid;grid-template-columns:8px minmax(0,1fr) auto;gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.row i{align-self:stretch;border-radius:4px;background:var(--c)}
+.row h3{font-size:18px;margin-bottom:4px}
+.row p{margin:0;color:var(--mut);font-size:15.5px}
+.row .meta{font-size:13.5px;color:var(--mut);margin-top:6px}
+.x{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--soft)}
+.x svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.empty{text-align:center;padding:48px 16px;color:var(--mut)}
+.empty svg{width:64px;height:64px;fill:none;stroke:currentColor;stroke-width:1.6;margin-bottom:8px}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--soft);width:100%}
+textarea{min-height:130px;resize:vertical;line-height:1.45}
+.cnt{font-weight:400;color:var(--mut);font-size:13.5px;justify-self:end}
+.btn{min-height:50px;border-radius:14px;background:var(--acc);color:#fff;font-weight:700;font-size:17px}
+.btn:disabled{opacity:.45}
+.prev{border-radius:18px;overflow:hidden;height:420px;margin-top:6px}
+.prev .card{height:100%}
+.prev .acts{display:none}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:600;font-size:15px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:9}
+.toast.on{opacity:1}
+.note{font-size:13px;color:var(--mut);margin-top:18px}
+@media(max-height:760px){.card{grid-template-rows:minmax(0,34%) minmax(0,1fr)}.art{padding-top:10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="top">
+      <div class="logo">scio<b>.</b></div>
+      <div class="streak" id="streak"><svg viewBox="0 0 24 24"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-6 1-9.5z"/></svg><span id="readN">0 mica aujourd'hui</span></div>
+    </div>
+    <div class="chips" id="chips" role="toolbar" aria-label="Thèmes du fil"></div>
+  </header>
+  <main>
+    <section class="view feed" id="v-feed" aria-label="Fil"></section>
+    <section class="view" id="v-explore" hidden>
+      <div class="pad">
+        <h1>Explorer</h1>
+        <p class="lead">Suis les thèmes qui t'attirent : ils prendront plus de place dans « Pour toi ».</p>
+        <div class="grid" id="tiles"></div>
+      </div>
+    </section>
+    <section class="view" id="v-saved" hidden>
+      <div class="pad">
+        <h1>Ma réserve</h1>
+        <p class="lead" id="savedLead">Les micas que tu gardes pour plus tard.</p>
+        <div id="savedList"></div>
+      </div>
+    </section>
+    <section class="view" id="v-create" hidden>
+      <div class="pad">
+        <h1>Partager une mica</h1>
+        <p class="lead">Une idée, un fait, une leçon : court, clair, et si possible sourcé.</p>
+        <form id="form">
+          <label for="f-theme">Thème<select id="f-theme"></select></label>
+          <label for="f-title">Titre<input id="f-title" maxlength="80" placeholder="Ex. Les abeilles reconnaissent les visages" required></label>
+          <label for="f-body">Texte<textarea id="f-body" maxlength="420" placeholder="Explique en quelques phrases ce qui rend ce fait fascinant." required></textarea><span class="cnt" id="f-cnt">0 / 420</span></label>
+          <label for="f-src">Source (facultatif)<input id="f-src" maxlength="90" placeholder="Livre, article, chercheur…"></label>
+          <div class="prev" id="prev"></div>
+          <button class="btn" id="f-go" type="submit" disabled>Publier dans mon fil</button>
+        </form>
+        <p class="note">Tes micas, tes favoris et tes thèmes suivis restent dans ce navigateur, sur cet appareil.</p>
+      </div>
+    </section>
+  </main>
+  <nav aria-label="Navigation">
+    <button data-v="feed" aria-current="page"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Fil</button>
+    <button data-v="explore"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Explorer</button>
+    <button data-v="saved"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Réserve</button>
+    <button data-v="create" class="plus"><svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg>Créer</button>
+  </nav>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
