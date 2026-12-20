@@ -1,0 +1,100 @@
+sport|Le baseball|Le passe-temps américain|Le baseball oppose deux équipes de neuf joueurs. Le lanceur envoie la balle, le batteur tente de la frapper.|Major League Baseball
+sport|Le baseball|Le home run|Frapper la balle hors du terrain permet de faire le tour des quatre bases d'un coup. C'est le geste le plus spectaculaire.|Major League Baseball
+sport|Le baseball|Babe Ruth|Star des Yankees dans les années 1920, il popularise le home run et devient une légende américaine.|Histoire du sport
+sport|Le baseball|Le Japon fou de baseball|Au Japon, le baseball est le sport le plus populaire. Le tournoi des lycées attire des foules immenses.|Histoire du sport
+sport|Le baseball|Des statistiques partout|Le baseball compte tout. Les statistiques ont inspiré le livre et le film « Moneyball ».|M. Lewis, 2003
+sport|Le football américain|Gagner du terrain|L'équipe a quatre tentatives pour avancer de 10 yards. Sinon, le ballon change de camp.|NFL
+sport|Le football américain|Le Super Bowl|La finale du championnat est l'événement le plus regardé de la télévision américaine. Les publicités y coûtent des millions.|NFL
+sport|Le football américain|Les casques|Les chocs violents ont rendu obligatoire un équipement lourd : casque, épaulières, protège-dents.|NFL
+sport|Le football américain|Les commotions|Des chocs répétés à la tête provoquent des maladies du cerveau chez d'anciens joueurs. La ligue a modifié ses règles.|NFL
+sport|Le football américain|Né du rugby|Le football américain est issu du rugby à la fin du XIXe siècle, avec la passe en avant comme grande nouveauté.|Histoire du sport
+sport|Le hockey sur glace|Le sport le plus rapide|Les joueurs patinent à plus de 40 km/h et le palet peut dépasser 160 km/h.|Fédération internationale de hockey
+sport|Le hockey sur glace|Le sport roi du Canada|Pour beaucoup de Canadiens, le hockey est une passion nationale. Les enfants patinent sur les lacs gelés dès qu'ils savent marcher.|Hockey Canada
+sport|Le hockey sur glace|La Coupe Stanley|Ce trophée, créé en 1892, est le plus vieux d'Amérique du Nord. Chaque joueur vainqueur peut l'emporter chez lui un jour.|NHL
+sport|Le hockey sur glace|Le miracle sur glace|Aux JO de 1980, de jeunes étudiants américains battent la puissante équipe soviétique.|Jeux olympiques de Lake Placid, 1980
+sport|Le hockey sur glace|Le palet congelé|Les palets sont gardés au congélateur avant les matchs pour qu'ils rebondissent moins.|NHL
+sport|L'escrime|Trois armes|On pratique l'escrime au fleuret, à l'épée ou au sabre. Chaque arme a ses règles et ses zones de touche.|Fédération française d'escrime
+sport|L'escrime|Un sport olympique historique|L'escrime est présente à tous les Jeux olympiques modernes depuis 1896.|CIO
+sport|L'escrime|La touche électrique|Depuis les années 1930, les touches sont détectées électriquement, car elles sont trop rapides pour l'œil.|Fédération internationale d'escrime
+sport|L'escrime|La France, nation d'escrime|L'escrime est l'un des sports qui ont rapporté le plus de médailles olympiques à la France.|CNOSF
+sport|L'escrime|Le vocabulaire|« En garde », « touché », « parade » : le vocabulaire de l'escrime est en français dans le monde entier.|Fédération internationale d'escrime
+sport|Le patinage artistique|Sauts et pirouettes|Les patineurs enchaînent sauts, pirouettes et pas sur la musique, jugés sur la technique et l'artistique.|ISU
+sport|Le patinage artistique|Le triple axel|Ce saut, le seul où l'on part en avant, demande trois tours et demi en l'air.|ISU
+sport|Le patinage artistique|Le quadruple axel|En 2022, l'Américain Ilia Malinin réussit le premier quadruple axel en compétition, quatre tours et demi.|ISU, 2022
+sport|Le patinage artistique|Surya Bonaly|Cette patineuse française a réalisé un salto arrière sur un pied aux JO de 1998, un geste interdit en compétition.|Jeux olympiques de Nagano, 1998
+sport|Le patinage artistique|La danse sur glace|En couple, les patineurs réalisent des portés et des pas proches de la danse, sans grands sauts.|ISU
+sport|Le biathlon|Ski et tir|Le biathlon combine ski de fond et tir à la carabine. Il faut tirer précisément avec le cœur qui bat la chamade.|IBU
+sport|Le biathlon|Les tours de pénalité|Chaque cible manquée oblige à faire un tour supplémentaire de 150 mètres.|IBU
+sport|Le biathlon|Calmer son cœur|Les biathlètes tirent entre deux battements de cœur pour ne pas bouger.|Physiologie du sport
+sport|Le biathlon|Martin Fourcade|Ce Français a remporté cinq titres olympiques et sept gros globes de cristal.|Fédération française de ski
+sport|Le biathlon|Un passé militaire|Le biathlon descend des patrouilles militaires à skis, pratiquées par les soldats des pays nordiques.|Histoire du sport
+sport|La pétanque|Les pieds tanqués|Le mot vient du provençal « pès tancats », pieds ancrés : on joue sans élan, les pieds joints.|Fédération française de pétanque
+sport|La pétanque|Née à La Ciotat|En 1907, un joueur de boules rhumatisant ne pouvant plus courir invente une version immobile.|Histoire du sport
+sport|La pétanque|Pointer ou tirer|Le pointeur place sa boule près du cochonnet. Le tireur chasse les boules adverses.|Fédération française de pétanque
+sport|La pétanque|Faire Fanny|Perdre 13 à 0 oblige, selon la tradition, à embrasser les fesses d'une statue ou d'un tableau de Fanny.|Tradition provençale
+sport|La pétanque|Un sport mondial|La pétanque se joue dans plus de 90 pays. La Thaïlande et Madagascar comptent parmi les meilleurs.|Fédération internationale de pétanque
+sport|Le squash et le badminton|Le badminton, le plus rapide|Le volant peut dépasser 400 km/h au smash, ce qui en fait l'objet le plus rapide des sports de raquette.|Guinness World Records
+sport|Le squash et le badminton|Le volant en plumes|Un volant de compétition compte 16 plumes d'oie, toutes prises sur la même aile.|BWF
+sport|Le squash et le badminton|L'Asie domine|La Chine, l'Indonésie, la Corée et le Danemark dominent le badminton mondial.|BWF
+sport|Le squash et le badminton|Le squash|Dans une salle fermée, deux joueurs frappent une balle contre le mur. C'est l'un des sports les plus intenses.|Fédération mondiale de squash
+sport|Le squash et le badminton|Né dans une prison|Le squash serait né dans une prison de Londres au XIXe siècle, où les détenus jouaient contre les murs.|Histoire du sport
+sport|Le triathlon|Trois disciplines|Le triathlon enchaîne natation, vélo et course à pied, sans pause.|World Triathlon
+sport|Le triathlon|L'Ironman|3,8 km de natation, 180 km de vélo et un marathon : la distance Ironman est née à Hawaï en 1978.|Ironman
+sport|Le triathlon|Les transitions|Le changement de tenue entre deux épreuves se fait en quelques secondes. On l'appelle « la quatrième discipline ».|World Triathlon
+sport|Le triathlon|Olympique depuis 2000|Le triathlon entre aux Jeux à Sydney, sur une distance plus courte : 1,5 km, 40 km et 10 km.|CIO
+sport|Le triathlon|La Seine en 2024|Aux JO de Paris, l'épreuve de natation se déroule dans la Seine, une première depuis un siècle.|Paris 2024
+sport|Les sports mécaniques|La Formule 1|Les monoplaces de Formule 1 dépassent 350 km/h. Les pilotes subissent jusqu'à 5 fois leur poids dans les virages.|FIA
+sport|Les sports mécaniques|Les 24 Heures du Mans|Depuis 1923, des équipages se relaient jour et nuit pendant 24 heures sur le circuit de la Sarthe.|ACO
+sport|Les sports mécaniques|Le Dakar|Ce rallye-raid traverse déserts et montagnes. Né entre Paris et Dakar, il se court aujourd'hui en Arabie saoudite.|ASO
+sport|Les sports mécaniques|Ayrton Senna|Triple champion du monde brésilien, il meurt en course en 1994. Sa mort renforce la sécurité en F1.|Histoire du sport
+sport|Les sports mécaniques|Le moto GP|Les pilotes de moto se penchent à plus de 60 degrés dans les virages, le coude frôlant le sol.|FIM
+sport|Le skateboard|Né du surf|En Californie, dans les années 1950, des surfeurs fixent des roues sous une planche pour surfer sur le bitume.|Histoire du sport
+sport|Le skateboard|Le ollie|Inventé à la fin des années 1970, ce saut sans les mains est la base de presque toutes les figures.|Histoire du sport
+sport|Le skateboard|Les piscines vides|Lors d'une sécheresse en Californie, des skateurs utilisent des piscines vidées comme rampes.|Histoire du sport
+sport|Le skateboard|Olympique en 2021|Le skateboard entre aux Jeux à Tokyo. La plus jeune médaillée d'or a 13 ans.|CIO, 2021
+sport|Le skateboard|Tony Hawk|En 1999, il réussit le premier « 900 », deux tours et demi en l'air, et devient une star mondiale.|Histoire du sport
+sport|L'aviron|Ramer en équipe|L'aviron se pratique seul ou jusqu'à huit rameurs, dirigés par un barreur qui donne le rythme.|World Rowing
+sport|L'aviron|À reculons|Les rameurs avancent dos à la ligne d'arrivée. Seul le barreur voit où va le bateau.|World Rowing
+sport|L'aviron|Oxford contre Cambridge|Depuis 1829, les deux universités s'affrontent chaque année sur la Tamise.|The Boat Race
+sport|L'aviron|Un sport complet|L'aviron sollicite environ 85 % des muscles du corps, jambes surtout.|Physiologie du sport
+sport|L'aviron|Steve Redgrave|Ce Britannique a remporté l'or olympique lors de cinq Jeux consécutifs, de 1984 à 2000.|CIO
+sport|Le canoë-kayak|Deux embarcations|En kayak, on est assis avec une pagaie double. En canoë, on est à genoux avec une pagaie simple.|Fédération française de canoë-kayak
+sport|Le canoë-kayak|Le slalom|Les pagayeurs descendent une rivière agitée en passant entre des portes, sans les toucher.|ICF
+sport|Le canoë-kayak|L'esquimautage|Ce geste consiste à se redresser après avoir chaviré, sans sortir du bateau. Il vient des Inuits.|Histoire du sport
+sport|Le canoë-kayak|Le kayak inuit|Les Inuits fabriquaient des kayaks en peau de phoque sur une armature d'os ou de bois, pour chasser.|Histoire du sport
+sport|Le canoë-kayak|Tony Estanguet|Ce Français a remporté trois titres olympiques en canoë, avant de présider l'organisation des JO de Paris 2024.|CIO
+sport|Le parkour|Franchir les obstacles|Le parkour consiste à se déplacer en ville le plus efficacement possible, en sautant, grimpant et roulant.|Histoire du sport
+sport|Le parkour|Né en banlieue parisienne|Dans les années 1990, des jeunes de Lisses et Évry développent cette discipline, inspirée de la méthode militaire.|D. Belle
+sport|Le parkour|La méthode Hébert|Au début du XXe siècle, Georges Hébert entraînait les marins avec des exercices naturels : courir, grimper, sauter.|G. Hébert
+sport|Le parkour|Yamakasi|Le film de 1998 fait connaître le parkour au grand public.|Histoire du cinéma
+sport|Le parkour|La sécurité|Les traceurs s'entraînent longuement sur de petits obstacles avant de tenter des sauts risqués.|Fédération de parkour
+sport|Les sports collectifs méconnus|Le hurling|Ce sport irlandais très rapide se joue avec une crosse en bois et une petite balle. Il existe depuis plus de 2 000 ans.|GAA
+sport|Les sports collectifs méconnus|Le kabaddi|En Inde, un joueur entre dans le camp adverse en criant « kabaddi » sans reprendre son souffle, pour toucher des adversaires.|Fédération internationale de kabaddi
+sport|Les sports collectifs méconnus|L'ultimate|Ce sport se joue avec un disque volant, sans arbitre : les joueurs règlent eux-mêmes les fautes, au nom de « l'esprit du jeu ».|World Flying Disc Federation
+sport|Les sports collectifs méconnus|Le korfball|Ce sport néerlandais se joue en équipes mixtes obligatoires, avec un panier sans planche.|IKF
+sport|Les sports collectifs méconnus|Le water-polo|Les joueurs nagent sans jamais toucher le fond pendant tout le match. C'est le plus ancien sport collectif des Jeux, présent depuis 1900.|World Aquatics
+sport|Le sport et la santé|150 minutes par semaine|Une demi-heure de marche rapide cinq jours par semaine suffit à atteindre l'objectif conseillé pour un adulte.|OMS
+sport|Le sport et la santé|Une heure par jour|Les enfants et ados devraient bouger au moins 60 minutes par jour. En France, la majorité n'atteint pas ce seuil.|OMS
+sport|Le sport et la santé|Le moral en mouvement|Une séance d'exercice réduit l'anxiété pendant plusieurs heures. Une activité régulière diminue aussi les symptômes de dépression.|Inserm
+sport|Le sport et la santé|La sédentarité|Rester assis de longues heures augmente les risques de maladies, même chez ceux qui font du sport.|ANSES
+sport|Le sport et la santé|Le sport sur ordonnance|En France, depuis 2016, un médecin peut prescrire une activité physique adaptée à certains malades.|Loi de santé, 2016
+sport|La nutrition du sportif|Les glucides|Les sucres lents sont le carburant principal de l'effort. Les coureurs mangent des pâtes la veille d'un marathon.|INSEP
+sport|La nutrition du sportif|Boire avant d'avoir soif|Perdre 2 % de son poids en eau suffit à faire baisser les performances.|INSEP
+sport|La nutrition du sportif|Les protéines|Elles aident à réparer et construire les muscles après l'effort.|ANSES
+sport|La nutrition du sportif|Le mur du marathon|Vers le 30e kilomètre, les réserves de sucre s'épuisent : c'est le fameux « mur ».|Physiologie du sport
+sport|La nutrition du sportif|Les boissons énergisantes|Elles contiennent beaucoup de caféine et de sucre. Elles ne sont pas adaptées aux enfants.|ANSES
+sport|Les stades|Le Colisée|L'amphithéâtre de Rome accueillait 50 000 spectateurs pour des combats de gladiateurs.|Archéologie romaine
+sport|Les stades|Le Maracanã|Le stade de Rio aurait accueilli près de 200 000 spectateurs lors de la finale de la Coupe du monde 1950.|FIFA
+sport|Les stades|Le Stade de France|Construit pour la Coupe du monde 1998, il accueille environ 80 000 spectateurs.|Stade de France
+sport|Les stades|Le plus grand du monde|Le stade du Premier-Mai de Pyongyang, en Corée du Nord, serait conçu pour environ 114 000 places.|Histoire du sport
+sport|Les stades|Le toit rétractable|Certains stades modernes ont un toit qui s'ouvre ou se ferme en quelques minutes selon la météo.|Architecture
+sport|Les grands rivaux|Borg contre McEnroe|Le Suédois impassible contre l'Américain colérique : leur finale de Wimbledon 1980 est restée légendaire.|Histoire du sport
+sport|Les grands rivaux|Anquetil contre Poulidor|Dans les années 1960, la France se divise entre le champion Anquetil et Poulidor, l'éternel second très aimé.|Histoire du sport
+sport|Les grands rivaux|Real Madrid contre Barcelone|Le « Clásico » oppose les deux plus grands clubs espagnols, avec une rivalité aussi politique que sportive.|Histoire du sport
+sport|Les grands rivaux|Prost contre Senna|Coéquipiers chez McLaren, les deux pilotes s'accrochent jusqu'à se percuter pour le titre.|Histoire du sport
+sport|Les grands rivaux|Evert contre Navrátilová|Elles se sont affrontées 80 fois au tennis, avec une rivalité doublée d'une grande amitié.|WTA
+sport|Le saut à la perche|Voler avec une perche|Le perchiste court, plante sa perche dans un butoir et s'en sert comme d'un ressort pour passer une barre très haute.|World Athletics
+sport|Le saut à la perche|Du bois à la fibre|Les perches étaient en bois, puis en bambou et en métal. Les perches en fibre de verre, plus souples, ont fait bondir les records.|Histoire du sport
+sport|Le saut à la perche|Sergueï Bubka|L'Ukrainien a battu 35 fois le record du monde et passé le premier les 6 mètres, en 1985.|World Athletics
+sport|Le saut à la perche|Armand Duplantis|Le Suédois bat sans cesse son propre record, de centimètre en centimètre, au-delà de 6,20 m.|World Athletics
+sport|Le saut à la perche|Renaud Lavillenie|Ce Français, champion olympique en 2012, a détenu le record du monde en salle avec 6,16 m.|Fédération française d'athlétisme

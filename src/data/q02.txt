@@ -1,0 +1,100 @@
+litterature|Homère|Le poète aveugle|La tradition dit qu'Homère était un poète aveugle, auteur de l'Iliade et de l'Odyssée vers le VIIIe siècle avant J.-C.|Histoire littéraire
+litterature|Homère|A-t-il existé ?|Beaucoup de chercheurs pensent que ces poèmes sont le fruit de générations de chanteurs, rassemblés sous un seul nom.|La question homérique
+litterature|Homère|La poésie orale|Les aèdes récitaient de mémoire des milliers de vers, aidés par des formules répétées comme « l'Aurore aux doigts de rose ».|M. Parry, 1928
+litterature|Homère|L'Iliade|Ce poème raconte quelques semaines de la guerre de Troie, centrées sur la colère d'Achille, en plus de 15 000 vers.|Homère, Iliade
+litterature|Homère|Une odyssée|Le titre du second poème est devenu un mot commun : une odyssée désigne un long voyage plein d'aventures.|Étymologie
+litterature|Rabelais|Le géant de la Renaissance|François Rabelais (vers 1494-1553), moine, médecin et écrivain, raconte les aventures de deux géants, Gargantua et Pantagruel.|Histoire littéraire
+litterature|Rabelais|Le rire|« Mieux est de ris que de larmes écrire, pour ce que rire est le propre de l'homme. » Rabelais mêle farce et savoir.|F. Rabelais, Gargantua, 1534
+litterature|Rabelais|L'abbaye de Thélème|Gargantua fonde une abbaye à la devise unique : « Fais ce que voudras ». Une utopie de liberté.|F. Rabelais, Gargantua, 1534
+litterature|Rabelais|Les moutons de Panurge|Panurge jette un mouton à la mer, et tout le troupeau le suit. L'expression désigne ceux qui suivent sans réfléchir.|F. Rabelais, Quart Livre, 1552
+litterature|Rabelais|Censuré|La Sorbonne condamne ses livres pour obscénité et irréligion. Rabelais publie parfois sous un pseudonyme anagramme.|Histoire littéraire
+litterature|Voltaire|L'esprit des Lumières|Voltaire (1694-1778) combat l'intolérance et l'injustice avec une ironie mordante. Il écrit plus de 20 000 lettres.|Histoire littéraire
+litterature|Voltaire|Candide|Ce conte raconte un jeune homme naïf à qui son maître répète que « tout est pour le mieux ». La réalité le détrompe.|Voltaire, Candide, 1759
+litterature|Voltaire|« Cultiver notre jardin »|La fin de Candide invite à cesser les grandes théories et à agir concrètement autour de soi.|Voltaire, Candide, 1759
+litterature|Voltaire|Embastillé|Jeune, Voltaire est enfermé à la Bastille pour des vers insolents. Il y écrit et choisit son pseudonyme.|Histoire littéraire
+litterature|Voltaire|Ferney|Installé près de la frontière suisse pour fuir la censure, il reçoit toute l'Europe dans son château de Ferney.|Château de Ferney
+litterature|Balzac|La Comédie humaine|Honoré de Balzac (1799-1850) veut peindre toute la société de son temps dans un ensemble de plus de 90 romans.|Maison de Balzac
+litterature|Balzac|Les personnages qui reviennent|Rastignac, Vautrin et d'autres réapparaissent d'un roman à l'autre, comme dans un monde complet.|Histoire littéraire
+litterature|Balzac|Le café|Balzac écrivait la nuit en buvant d'énormes quantités de café, parfois quinze heures d'affilée.|Maison de Balzac
+litterature|Balzac|« À nous deux maintenant ! »|À la fin du « Père Goriot », Rastignac lance ce défi à Paris, prêt à conquérir la société.|H. de Balzac, 1835
+litterature|Balzac|Les dettes|Criblé de dettes, Balzac écrivait pour rembourser ses créanciers et fuyait les huissiers en changeant d'adresse.|Maison de Balzac
+litterature|Flaubert|L'ermite de Croisset|Gustave Flaubert (1821-1880) passe des années sur chaque roman, dans sa maison près de Rouen.|Histoire littéraire
+litterature|Flaubert|Lire à voix haute|Flaubert déclamait ses phrases en criant dans son bureau pour tester leur musique. Celles qui sonnaient mal étaient réécrites.|Correspondance de Flaubert
+litterature|Flaubert|Madame Bovary|Emma, épouse d'un médecin de campagne, rêve d'une vie romanesque. Le roman lui vaut un procès pour immoralité en 1857.|G. Flaubert, 1857
+litterature|Flaubert|« Madame Bovary, c'est moi »|Flaubert aurait dit cette phrase célèbre. Elle n'apparaît pourtant dans aucun de ses écrits.|Histoire littéraire
+litterature|Flaubert|Le mot juste|Flaubert cherchait sans relâche le mot exact. Il pouvait passer une semaine sur une page.|Correspondance de Flaubert
+litterature|Zola|Une famille en vingt romans|Zola suit cinq générations d'une même famille sous le Second Empire, pour montrer le poids de l'hérédité et du milieu.|Histoire littéraire
+litterature|Zola|La descente à la mine|Pour son roman sur les mineurs, en 1885, Zola descend lui-même au fond d'un puits à Anzin et assiste à une grève.|É. Zola, 1885
+litterature|Zola|L'Assommoir|Ce roman sur les ravages de l'alcool chez les ouvriers parisiens fait scandale et devient un immense succès.|É. Zola, 1877
+litterature|Zola|Le carnet d'enquête|Avant d'écrire, Zola remplissait des carnets d'observations sur les grands magasins, les gares ou les marchés.|Bibliothèque nationale de France
+litterature|Zola|La mort suspecte|Zola meurt asphyxié en 1902 par une cheminée bouchée. Certains soupçonnent un acte d'ennemis antidreyfusards.|Histoire littéraire
+litterature|Maupassant|Le maître de la nouvelle|Guy de Maupassant (1850-1893) écrit en dix ans environ 300 nouvelles et six romans.|Histoire littéraire
+litterature|Maupassant|L'élève de Flaubert|Flaubert, ami de sa mère, lui apprend à observer et à écrire avec précision.|Histoire littéraire
+litterature|Maupassant|Boule de suif|Une prostituée partage ses provisions avec des bourgeois pendant la guerre de 1870. Ils la méprisent ensuite.|G. de Maupassant, 1880
+litterature|Maupassant|Une présence invisible|Dans une nouvelle de 1887, le narrateur sent un être invisible qui boit son eau la nuit. Il sombre peu à peu dans la folie.|G. de Maupassant, 1887
+litterature|Maupassant|La Parure|Une femme perd un collier emprunté et s'endette dix ans pour le rembourser. Elle apprend alors qu'il était faux.|G. de Maupassant, 1884
+litterature|Jules Verne|Le père des voyages extraordinaires|Jules Verne (1828-1905) écrit plus de 60 romans d'aventures mêlant science et exploration.|Maison de Jules Verne
+litterature|Jules Verne|Vingt mille lieues sous les mers|Le capitaine Nemo parcourt les océans dans son sous-marin, le Nautilus, bien avant que de tels engins existent.|J. Verne, 1870
+litterature|Jules Verne|Le Tour du monde en 80 jours|Phileas Fogg parie qu'il fera le tour du monde en 80 jours. Il gagne grâce au décalage horaire.|J. Verne, 1872
+litterature|Jules Verne|Le visionnaire|Dans « De la Terre à la Lune », des hommes partent de Floride vers la Lune. Un siècle plus tard, Apollo décollera de Floride.|J. Verne, 1865
+litterature|Jules Verne|Le plus traduit|Jules Verne est l'un des auteurs les plus traduits au monde, derrière Agatha Christie.|Unesco, Index Translationum
+litterature|George Sand|Une femme libre|Aurore Dupin (1804-1876) choisit le pseudonyme masculin de George Sand pour être publiée et prise au sérieux.|Maison de George Sand
+litterature|George Sand|Le pantalon|Elle porte des vêtements d'homme pour circuler librement dans Paris, ce qui nécessitait une autorisation de la police.|Histoire littéraire
+litterature|George Sand|Les romans champêtres|« La Mare au diable » ou « La Petite Fadette » racontent la vie des paysans du Berry.|Histoire littéraire
+litterature|George Sand|Nohant|Sa maison du Berry accueille Chopin, Delacroix, Flaubert ou Balzac.|Maison de George Sand
+litterature|George Sand|Engagée|Elle défend l'égalité des droits des femmes dans le mariage et soutient la révolution de 1848.|Histoire littéraire
+litterature|Colette|Claudine|Les premiers romans de Colette, les « Claudine », paraissent sous le nom de son mari, Willy, qui s'en attribue le mérite.|Histoire littéraire
+litterature|Colette|La nature et les sens|Colette décrit avec gourmandise les odeurs, les fleurs, les chats et les plaisirs du corps.|Histoire littéraire
+litterature|Colette|Le music-hall|Elle quitte son mari et devient mime et danseuse de music-hall, un scandale pour l'époque.|Histoire littéraire
+litterature|Colette|Gigi|Cette nouvelle de 1944 est adaptée en comédie musicale à Hollywood, qui remporte neuf Oscars.|Histoire du cinéma
+litterature|Colette|La maison du Palais-Royal|Colette passe ses dernières années dans un appartement donnant sur les jardins du Palais-Royal, à Paris, clouée au lit par l'arthrite.|Histoire de France
+litterature|Marguerite Yourcenar|Mémoires d'Hadrien|Ce roman de 1951 imagine les mémoires de l'empereur romain Hadrien, écrites pour son successeur.|M. Yourcenar, 1951
+litterature|Marguerite Yourcenar|Première académicienne|En 1980, elle devient la première femme élue à l'Académie française, fondée en 1635.|Académie française
+litterature|Marguerite Yourcenar|L'Œuvre au noir|Ce roman suit un alchimiste et médecin du XVIe siècle, en quête de savoir face à l'Inquisition.|M. Yourcenar, 1968
+litterature|Marguerite Yourcenar|L'île des Monts-Déserts|Elle vit plus de trente ans sur une île du Maine, aux États-Unis, avec sa compagne Grace Frick.|Histoire littéraire
+litterature|Marguerite Yourcenar|Un nom anagramme|Née Crayencour, elle forme son pseudonyme presque avec les lettres de son vrai nom.|Histoire littéraire
+litterature|Les contes de Perrault|Un académicien conteur|En 1697, ce haut fonctionnaire de Louis XIV publie les « Histoires ou contes du temps passé », sous le nom de son fils.|C. Perrault, 1697
+litterature|Les contes de Perrault|Une morale en vers|Chaque conte se termine par une morale en vers. Celle du Chaperon rouge met en garde les jeunes filles contre les beaux parleurs.|C. Perrault, 1697
+litterature|Les contes de Perrault|Le Chaperon sans chasseur|Chez Perrault, le loup dévore le Chaperon rouge, et l'histoire s'arrête là. Le chasseur vient des frères Grimm.|C. Perrault, 1697
+litterature|Les contes de Perrault|Barbe bleue|Un homme interdit à sa femme d'ouvrir une petite pièce. Elle y découvre les corps de ses anciennes épouses.|C. Perrault, 1697
+litterature|Les contes de Perrault|La querelle des Anciens et des Modernes|Perrault défend les auteurs modernes contre ceux qui jugent les Anciens indépassables.|Histoire littéraire
+litterature|Les frères Grimm|Des linguistes|Jacob et Wilhelm Grimm étaient des savants allemands qui étudiaient la langue. Ils collectent des contes populaires.|Histoire littéraire
+litterature|Les frères Grimm|200 contes|Leur recueil, publié à partir de 1812, rassemble Blanche-Neige, Hansel et Gretel, Raiponce…|Frères Grimm, 1812
+litterature|Les frères Grimm|Des versions cruelles|Dans la première version de Cendrillon, les demi-sœurs se coupent les pieds pour enfiler la pantoufle.|Frères Grimm, 1812
+litterature|Les frères Grimm|Adoucis au fil des éditions|Les Grimm ont peu à peu adouci les contes pour qu'ils conviennent aux enfants.|Histoire littéraire
+litterature|Les frères Grimm|Le dictionnaire|Ils ont commencé un immense dictionnaire de la langue allemande, achevé seulement en 1961.|Deutsches Wörterbuch
+litterature|Andersen|Le fils du cordonnier|Hans Christian Andersen (1805-1875), né pauvre au Danemark, devient l'un des conteurs les plus célèbres au monde.|Musée Andersen
+litterature|Andersen|La Petite Sirène|Chez Andersen, la sirène ne se marie pas avec le prince. Elle se dissout en écume, une fin bien plus triste.|H. C. Andersen, 1837
+litterature|Andersen|Le Vilain Petit Canard|Ce conte d'un caneton moqué qui devient cygne est souvent vu comme une autobiographie.|H. C. Andersen, 1843
+litterature|Andersen|Les Habits neufs de l'empereur|Un empereur défile nu, chacun faisant semblant de voir son costume magique, jusqu'à ce qu'un enfant dise la vérité.|H. C. Andersen, 1837
+litterature|Andersen|La statue de Copenhague|La statue de la Petite Sirène, installée en 1913, est devenue le symbole de la capitale danoise.|Ville de Copenhague
+litterature|Les romans d'apprentissage|Grandir en lisant|Le roman d'apprentissage suit un jeune héros qui se forme au contact du monde et finit par trouver sa place.|Histoire littéraire
+litterature|Les romans d'apprentissage|Goethe|« Les Années d'apprentissage de Wilhelm Meister », en 1795, est le modèle du genre.|J. W. von Goethe, 1795
+litterature|Les romans d'apprentissage|L'Éducation sentimentale|Flaubert suit Frédéric Moreau, jeune homme rêveur qui laisse passer sa vie et ses amours.|G. Flaubert, 1869
+litterature|Les romans d'apprentissage|David Copperfield|Dickens s'inspire de son enfance, quand il travaillait dans une usine à 12 ans, pour ce roman.|C. Dickens, 1850
+litterature|Les romans d'apprentissage|L'Attrape-cœurs|Le roman de Salinger suit Holden, adolescent révolté errant dans New York. Il est devenu culte chez les jeunes.|J. D. Salinger, 1951
+litterature|Les utopies et dystopies|L'Utopie|Thomas More imagine en 1516 une île à la société parfaite, sans propriété privée.|T. More, 1516
+litterature|Les utopies et dystopies|1984|Orwell décrit un État totalitaire où « Big Brother vous regarde » et où l'on réécrit le passé.|G. Orwell, 1949
+litterature|Les utopies et dystopies|Le Meilleur des mondes|Huxley imagine une société où les humains, fabriqués en laboratoire, sont maintenus heureux par une drogue.|A. Huxley, 1932
+litterature|Les utopies et dystopies|Les pompiers incendiaires|Dans le roman de Bradbury, les pompiers ne combattent plus le feu : ils brûlent les livres. Des rebelles les apprennent par cœur.|R. Bradbury, 1953
+litterature|Les utopies et dystopies|La Servante écarlate|Margaret Atwood décrit une dictature religieuse où les femmes fertiles sont réduites à des reproductrices.|M. Atwood, 1985
+litterature|Les poètes maudits|Une expression de Verlaine|En 1884, Verlaine publie « Les Poètes maudits », sur des poètes incompris : Rimbaud, Mallarmé, Corbière…|P. Verlaine, 1884
+litterature|Les poètes maudits|Verlaine|Poète de la musique des mots, « De la musique avant toute chose », Verlaine a une vie chaotique marquée par l'alcool.|P. Verlaine, Art poétique
+litterature|Les poètes maudits|Le drame de Bruxelles|En 1873, après une dispute, Verlaine tire deux coups de revolver et blesse son jeune compagnon au poignet. Il passe deux ans en prison.|Histoire littéraire
+litterature|Les poètes maudits|Nerval|Gérard de Nerval promenait un homard en laisse dans les jardins du Palais-Royal, disait-on.|Histoire littéraire
+litterature|Les poètes maudits|Mallarmé|Poète obscur et exigeant, Mallarmé réunissait chaque mardi les jeunes artistes chez lui, rue de Rome.|Histoire littéraire
+litterature|La littérature latino-américaine|Le boom des années 1960|García Márquez, Vargas Llosa, Cortázar, Fuentes : une génération d'écrivains conquiert le monde.|Histoire littéraire
+litterature|La littérature latino-américaine|Borges|L'Argentin Jorge Luis Borges écrit des nouvelles vertigineuses sur des bibliothèques infinies et des labyrinthes.|J. L. Borges, Fictions, 1944
+litterature|La littérature latino-américaine|Pablo Neruda|Le poète chilien, prix Nobel en 1971, est célèbre pour ses poèmes d'amour et ses poèmes politiques.|Fondation Nobel, 1971
+litterature|La littérature latino-américaine|La Maison aux esprits|En 1982, la Chilienne Isabel Allende raconte sur quatre générations une famille où se mêlent politique et magie.|I. Allende, 1982
+litterature|La littérature latino-américaine|Gabriela Mistral|En 1945, cette poétesse chilienne devient le premier écrivain latino-américain à recevoir le prix Nobel.|Fondation Nobel, 1945
+litterature|La littérature américaine|Mark Twain|Avec « Les Aventures de Huckleberry Finn », Twain écrit dans la langue parlée du Mississippi.|M. Twain, 1884
+litterature|La littérature américaine|Moby Dick|Le capitaine Achab poursuit obstinément une baleine blanche qui lui a arraché la jambe.|H. Melville, 1851
+litterature|La littérature américaine|Gatsby le Magnifique|Fitzgerald dépeint les fêtes fastueuses des années 1920 et un millionnaire obsédé par un amour perdu.|F. S. Fitzgerald, 1925
+litterature|La littérature américaine|Toni Morrison|Première Afro-Américaine prix Nobel de littérature, en 1993, elle raconte l'histoire de l'esclavage et ses traces.|Fondation Nobel, 1993
+litterature|La littérature américaine|Hemingway|Journaliste et aventurier, Hemingway écrit des phrases courtes et sèches. « Le Vieil Homme et la Mer » lui vaut le Pulitzer.|E. Hemingway, 1952
+litterature|Les journaux intimes|Écrire pour soi|Le journal intime consigne jour après jour pensées et événements, sans être destiné au public.|Histoire littéraire
+litterature|Les journaux intimes|Anne Frank|Cachée à Amsterdam pendant la guerre, l'adolescente tient un journal publié après sa mort en déportation.|Fondation Anne Frank
+litterature|Les journaux intimes|Samuel Pepys|Ce fonctionnaire anglais raconte dans son journal la peste et le grand incendie de Londres en 1666.|S. Pepys
+litterature|Les journaux intimes|Le journal des Goncourt|Les frères Goncourt notent pendant quarante ans les potins du monde littéraire parisien.|Journal des Goncourt
+litterature|Les journaux intimes|Un code secret|Pepys écrivait en sténographie pour que personne ne puisse lire son journal. Il a été déchiffré en 1825.|Histoire littéraire

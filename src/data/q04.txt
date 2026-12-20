@@ -1,0 +1,100 @@
+inventions|Le feu maîtrisé|La première grande révolution|Maîtriser le feu a permis de se chauffer, de s'éclairer, de cuire les aliments et d'éloigner les prédateurs.|Préhistoire
+inventions|Le feu maîtrisé|Depuis quand ?|Des traces de feux contrôlés remontent à environ un million d'années, en Afrique du Sud.|Grotte de Wonderwerk
+inventions|Le feu maîtrisé|Allumer un feu|Nos ancêtres frottaient deux bois ou frappaient un silex contre une pierre riche en fer pour obtenir des étincelles.|Préhistoire
+inventions|Le feu maîtrisé|La cuisson et le cerveau|Cuire les aliments les rend plus faciles à digérer. Certains chercheurs pensent que cela a aidé notre cerveau à grandir.|R. Wrangham, 2009
+inventions|Le feu maîtrisé|Les allumettes|L'allumette à friction est inventée en 1826 par l'Anglais John Walker. L'allumette de sûreté suédoise suit en 1844.|Histoire des techniques
+inventions|L'écriture|Compter avant d'écrire|Les premiers signes écrits, en Mésopotamie vers 3300 avant J.-C., servaient à compter des sacs de grain et des moutons.|Histoire de l'écriture
+inventions|L'écriture|Les cunéiformes|Les scribes traçaient des signes en forme de coins sur des tablettes d'argile, avec un roseau taillé.|Musée du Louvre
+inventions|L'écriture|Plusieurs inventions|L'écriture a été inventée indépendamment au moins en Mésopotamie, en Chine et en Amérique centrale.|Histoire de l'écriture
+inventions|L'écriture|L'alphabet|Vers 1200 avant J.-C., les Phéniciens utilisent une vingtaine de signes pour noter les sons. Notre alphabet en descend.|Histoire de l'écriture
+inventions|L'écriture|L'écriture des Incas|Les Incas n'avaient pas d'écriture classique, mais des quipus : des cordelettes à nœuds qui notaient nombres et peut-être récits.|Histoire de l'écriture
+inventions|La poterie|Des récipients en terre|En cuisant l'argile, on obtient des pots solides pour cuire, stocker et transporter les aliments.|Préhistoire
+inventions|La poterie|Plus ancienne que l'agriculture|Les plus vieilles poteries connues, en Chine, ont environ 20 000 ans, bien avant les premiers champs.|Science, 2012
+inventions|La poterie|Le tour de potier|Vers 3500 avant J.-C., en Mésopotamie, le tour permet de façonner des pots ronds rapidement.|Histoire des techniques
+inventions|La poterie|Le grès|Cuit à plus de 1 200 °C, le grès devient étanche sans émail. Il sert depuis des siècles aux cruches et aux jarres.|Histoire des techniques
+inventions|La poterie|Les archéologues adorent|Les tessons de poterie se conservent très bien. Ils permettent de dater des sites et de suivre les échanges.|Archéologie
+inventions|Les métaux|Le cuivre|Le cuivre est le premier métal travaillé par l'humanité, il y a environ 10 000 ans.|Archéologie
+inventions|Les métaux|L'âge du bronze|En mélangeant cuivre et étain, on obtient le bronze, plus dur. Il donne son nom à une période de l'histoire.|Archéologie
+inventions|Les métaux|L'âge du fer|Le fer, plus abondant, demande des fours plus chauds. Il se répand vers 1200 avant J.-C.|Archéologie
+inventions|Les métaux|L'acier|En ajoutant un peu de carbone au fer, on obtient l'acier, plus résistant. Le procédé Bessemer de 1856 le rend bon marché.|H. Bessemer, 1856
+inventions|Les métaux|L'aluminium|Au XIXe siècle, l'aluminium était plus précieux que l'or. Napoléon III réservait ses couverts en aluminium aux invités de marque.|Histoire des techniques
+inventions|Les lunettes|Voir mieux|Les premières lunettes de lecture apparaissent en Italie vers 1286, sans doute près de Pise.|Histoire des techniques
+inventions|Les lunettes|Les verres concaves|Les verres pour les myopes, qui voient mal de loin, arrivent plus tard, au XVe siècle.|Histoire des techniques
+inventions|Les lunettes|Les branches|Pendant des siècles, les lunettes tenaient sur le nez ou à la main. Les branches sur les oreilles se répandent au XVIIIe siècle.|Histoire des techniques
+inventions|Les lunettes|Une seule paire|En 1959, un ingénieur français invente des verres dont la correction change progressivement du haut vers le bas, pour voir de loin et de près.|Essilor
+inventions|Les lunettes|Les lentilles de contact|Les premières lentilles en verre, en 1888, couvraient tout l'œil. Les lentilles souples datent des années 1960.|Histoire des techniques
+inventions|Le microscope|Deux lentilles|Vers 1590, des opticiens néerlandais associent deux lentilles dans un tube : le microscope composé est né.|Histoire des sciences
+inventions|Le microscope|Van Leeuwenhoek|Ce drapier néerlandais fabrique au XVIIe siècle des lentilles minuscules et observe le premier des bactéries.|A. van Leeuwenhoek, 1676
+inventions|Le microscope|Le microscope optique et ses limites|La lumière ne permet pas de voir des objets plus petits qu'environ 0,2 micromètre. Les virus restaient donc invisibles.|Optique
+inventions|Le microscope|Le microscope électronique|En utilisant des électrons au lieu de la lumière, il grossit jusqu'à des millions de fois et montre les virus.|E. Ruska, 1931
+inventions|Le microscope|Voir les atomes|Le microscope à effet tunnel, inventé en 1981, permet de voir et déplacer des atomes un par un.|Binnig et Rohrer, prix Nobel 1986
+inventions|Le télescope|Galilée regarde le ciel|En 1609, Galilée pointe une lunette vers le ciel. Il découvre les montagnes de la Lune et les lunes de Jupiter.|Galilée, 1610
+inventions|Le télescope|Inventé par des opticiens|La lunette est inventée aux Pays-Bas en 1608 par des fabricants de lunettes. Galilée l'améliore aussitôt.|Histoire des sciences
+inventions|Le télescope|Le miroir de Newton|En 1668, Newton remplace la lentille par un miroir courbe. Son petit télescope évite les franges colorées des lunettes.|I. Newton, 1668
+inventions|Le télescope|Les géants modernes|Les plus grands télescopes ont des miroirs de plus de 10 mètres, faits de segments assemblés.|ESO
+inventions|Le télescope|Le futur ELT|Au Chili, l'Extremely Large Telescope aura un miroir de 39 mètres, le plus grand œil jamais tourné vers le ciel.|ESO
+inventions|Le cinéma, une invention|Le cinématographe|En 1895, les frères Lumière inventent un appareil qui filme, développe et projette les images.|Institut Lumière
+inventions|Le cinéma, une invention|La persistance rétinienne|En faisant défiler des images à plus de 16 par seconde, l'œil perçoit un mouvement continu.|Histoire du cinéma
+inventions|Le cinéma, une invention|Le kinétoscope d'Edison|Avant les Lumière, Edison avait inventé une boîte où une seule personne regardait un film par un œilleton.|Histoire du cinéma
+inventions|Le cinéma, une invention|Le son sur la pellicule|À partir de la fin des années 1920, le son est inscrit sur une piste optique au bord de la pellicule, synchronisé avec l'image.|Histoire du cinéma
+inventions|Le cinéma, une invention|Le Technicolor|Dans les années 1930, ce procédé apporte des couleurs éclatantes, comme dans « Le Magicien d'Oz ».|Histoire du cinéma
+inventions|Le gramophone|Le phonautographe|En 1857, le Français Édouard-Léon Scott de Martinville trace les vibrations de la voix sur du papier noirci. On a pu les rejouer en 2008.|Scott de Martinville, 1857
+inventions|Le gramophone|Le disque plat|En 1887, Emile Berliner remplace le cylindre par un disque plat, plus facile à copier en série.|Histoire des techniques
+inventions|Le gramophone|Le vinyle|Le disque microsillon en vinyle, en 1948, permet 20 minutes de musique par face.|Histoire des techniques
+inventions|Le gramophone|Le Walkman|En 1979, Sony lance un baladeur à cassettes : on écoute de la musique en marchant.|Sony
+inventions|Le gramophone|Le CD et le MP3|Le CD arrive en 1982, le format MP3 dans les années 1990, avant le streaming.|Histoire des techniques
+inventions|L'ordinateur|Les ancêtres|Les premiers ordinateurs électroniques, dans les années 1940, occupaient des salles entières.|Histoire de l'informatique
+inventions|L'ordinateur|L'ENIAC|Construit en 1945, il pesait 30 tonnes et contenait près de 18 000 tubes électroniques.|Université de Pennsylvanie
+inventions|L'ordinateur|L'ordinateur personnel|À la fin des années 1970, l'Apple II et d'autres machines entrent dans les foyers.|Histoire de l'informatique
+inventions|L'ordinateur|La souris|Inventée par Douglas Engelbart en 1964, la première souris était un boîtier en bois avec deux roues.|SRI International
+inventions|L'ordinateur|Le microprocesseur|En 1971, Intel met tout le cerveau d'un ordinateur sur une seule puce, le 4004, qui contient 2 300 transistors.|Intel
+inventions|Le vaccin|La variolisation|Avant Jenner, on s'inoculait volontairement une forme légère de variole, une pratique venue d'Asie et d'Afrique.|Histoire de la médecine
+inventions|Le vaccin|Le mot vaccin|Il vient du latin « vacca », la vache, en souvenir de l'expérience de Jenner.|Étymologie
+inventions|Le vaccin|Pasteur et la rage|En 1885, Louis Pasteur vaccine Joseph Meister, un enfant mordu par un chien enragé. Il survit.|Institut Pasteur
+inventions|Le vaccin|L'ARN messager|Les vaccins à ARN, mis au point pendant la pandémie de Covid-19, ont valu le Nobel 2023 à Katalin Karikó et Drew Weissman.|Fondation Nobel, 2023
+inventions|Le vaccin|Des millions de vies|Selon l'OMS, la vaccination sauve plusieurs millions de vies chaque année.|OMS
+inventions|Les antibiotiques|La boîte oubliée|En rentrant de vacances en 1928, Alexander Fleming remarque qu'une moisissure a tué les bactéries autour d'elle dans une culture.|A. Fleming, 1929
+inventions|Les antibiotiques|La production en masse|Il faut attendre la Seconde Guerre mondiale pour produire la pénicilline à grande échelle, grâce à Florey et Chain.|Fondation Nobel, 1945
+inventions|Les antibiotiques|Le melon moisi|La souche la plus productive de pénicilline a été trouvée sur un melon pourri dans un marché de l'Illinois.|USDA
+inventions|Les antibiotiques|Ils ne tuent pas les virus|Les antibiotiques agissent sur les bactéries, pas sur les virus comme la grippe ou le rhume.|Assurance maladie
+inventions|Les antibiotiques|La résistance|Trop utilisés, ils favorisent des bactéries résistantes. Fleming l'avait déjà prédit en 1945.|OMS
+inventions|L'énergie solaire|Le soleil en électricité|Une cellule photovoltaïque transforme directement la lumière en électricité, sans pièce mobile.|ADEME
+inventions|L'énergie solaire|Becquerel|En 1839, le physicien français Edmond Becquerel découvre l'effet photovoltaïque à 19 ans.|E. Becquerel, 1839
+inventions|L'énergie solaire|Les satellites|Les panneaux solaires ont d'abord servi à alimenter les satellites, dès 1958.|NASA
+inventions|L'énergie solaire|Un prix qui s'effondre|Le prix des panneaux solaires a été divisé par plus de dix en quinze ans. C'est l'une des électricités les moins chères.|IRENA
+inventions|L'énergie solaire|Les centrales à miroirs|Des milliers de miroirs concentrent la lumière sur une tour pour chauffer un liquide et produire de la vapeur.|ADEME
+inventions|Les éoliennes|Du moulin à l'éolienne|Les éoliennes modernes transforment le vent en électricité grâce à une génératrice placée en haut du mât.|ADEME
+inventions|Les éoliennes|La première|En 1887, l'Écossais James Blyth construit une éolienne qui éclaire sa maison de campagne.|Histoire des techniques
+inventions|Les éoliennes|Trois pales|Trois pales offrent le meilleur compromis entre efficacité, stabilité et coût.|ADEME
+inventions|Les éoliennes|Des géantes en mer|Les éoliennes en mer atteignent plus de 250 mètres, avec des pales plus longues qu'un terrain de football.|ADEME
+inventions|Les éoliennes|Le Danemark|Ce pays produit plus de la moitié de son électricité grâce au vent.|Energinet
+inventions|Les drones|Des avions sans pilote|Un drone est un engin volant télécommandé ou autonome, sans personne à bord.|DGAC
+inventions|Les drones|Une origine militaire|Les premiers drones servaient de cibles d'entraînement ou d'avions espions.|Histoire des techniques
+inventions|Les drones|Les quadricoptères|Quatre hélices et des capteurs électroniques permettent aux drones de loisir de rester stables en l'air.|DGAC
+inventions|Les drones|Livrer et secourir|Au Rwanda, des drones livrent poches de sang et vaccins aux hôpitaux isolés depuis 2016.|Zipline
+inventions|Les drones|Les règles|En France, un drone de plus de 250 g doit être enregistré, et son pilote formé.|DGAC
+inventions|La réalité virtuelle|Plonger dans un monde|Un casque de réalité virtuelle affiche une image différente pour chaque œil et suit les mouvements de la tête.|Histoire des techniques
+inventions|La réalité virtuelle|L'épée de Damoclès|En 1968, Ivan Sutherland construit un casque si lourd qu'il devait être suspendu au plafond.|I. Sutherland, 1968
+inventions|La réalité virtuelle|La réalité augmentée|Elle superpose des images au monde réel, comme les créatures du jeu Pokémon Go en 2016.|Histoire des techniques
+inventions|La réalité virtuelle|Le mal de la réalité virtuelle|Quand les yeux voient un mouvement que le corps ne sent pas, certains ont la nausée.|Physiologie
+inventions|La réalité virtuelle|S'entraîner|Pilotes, chirurgiens et pompiers s'entraînent en réalité virtuelle à des situations dangereuses.|Histoire des techniques
+inventions|Le stylo|La plume d'oie|Pendant plus de mille ans, on écrit en Europe avec des plumes d'oie taillées, trempées dans l'encre.|Histoire de l'écriture
+inventions|Le stylo|La plume métallique|Au XIXe siècle, les plumes en acier, fabriquées en série à Birmingham, remplacent les plumes d'oie.|Histoire des techniques
+inventions|Le stylo|Le stylo-plume|Son réservoir d'encre évite de tremper la plume à chaque ligne. Lewis Waterman le perfectionne en 1884.|Histoire des techniques
+inventions|Le stylo|Le crayon à papier|Sa mine n'est pas en plomb, mais en graphite mêlé d'argile. Le Français Nicolas-Jacques Conté met au point ce procédé en 1795.|N.-J. Conté, 1795
+inventions|Le stylo|Le Bic Cristal|Le baron Bich achète le brevet et lance en 1950 un stylo bon marché. Il s'en est vendu plus de 100 milliards.|Société Bic
+inventions|La climatisation|Rafraîchir l'air|Un climatiseur extrait la chaleur d'une pièce et la rejette dehors, grâce à un fluide qui s'évapore et se condense.|ADEME
+inventions|La climatisation|Pour une imprimerie|En 1902, Willis Carrier invente la climatisation pour contrôler l'humidité dans une imprimerie de New York.|W. Carrier, 1902
+inventions|La climatisation|Les cinémas d'été|Dans les années 1920, les cinémas américains climatisés attirent les foules l'été. Les films à grand succès sortent alors en été.|Histoire du cinéma
+inventions|La climatisation|Le Sud américain|La climatisation a rendu vivables des villes comme Phoenix ou Houston, dont la population a explosé.|Histoire des États-Unis
+inventions|La climatisation|Un cercle vicieux|Les climatiseurs consomment beaucoup d'électricité et rejettent de la chaleur dehors, ce qui réchauffe les villes.|Agence internationale de l'énergie
+inventions|Le scaphandre|Les cloches à plongeur|Dès l'Antiquité, on descend sous l'eau dans des cloches retournées qui piègent une poche d'air.|Histoire de la plongée
+inventions|Le scaphandre|Le pied lourd|Au XIXe siècle, le plongeur porte un casque en cuivre et des semelles de plomb. L'air lui arrive par un tuyau depuis la surface.|Histoire de la plongée
+inventions|Le scaphandre|Le scaphandre autonome|En 1943, Cousteau et Gagnan inventent un détendeur qui délivre l'air d'une bouteille au rythme de la respiration.|J.-Y. Cousteau, 1943
+inventions|Le scaphandre|La décompression|Remonter trop vite fait se former des bulles d'azote dans le sang. Les plongeurs font des paliers.|Fédération française d'études et de sports sous-marins
+inventions|Le scaphandre|Le scaphandre spatial|Les combinaisons des astronautes sont de petits vaisseaux : elles fournissent air, pression et température.|NASA
+inventions|Le caoutchouc|La larme de l'arbre|Le caoutchouc naturel vient du latex de l'hévéa, un arbre d'Amazonie. Les Mayas en faisaient des balles.|Botanique
+inventions|Le caoutchouc|La vulcanisation|En 1839, Charles Goodyear chauffe du caoutchouc avec du soufre. Il devient élastique et ne colle plus par la chaleur.|C. Goodyear, 1839
+inventions|Le caoutchouc|La gomme|En 1770, on découvre qu'un morceau de caoutchouc efface le crayon. En anglais, la gomme s'appelle « rubber ».|J. Priestley, 1770
+inventions|Le caoutchouc|Les pneus|Aujourd'hui, environ 70 % du caoutchouc naturel sert à fabriquer des pneus, surtout pour les camions et les avions.|Association des pays producteurs de caoutchouc
+inventions|Le caoutchouc|Le caoutchouc synthétique|Pendant la Seconde Guerre mondiale, privés de plantations, les pays fabriquent du caoutchouc à partir du pétrole.|Histoire des techniques

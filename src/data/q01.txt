@@ -1,0 +1,70 @@
+astro|Saturne|Le seigneur des anneaux|Saturne, sixième planète, est entourée d'anneaux brillants visibles même avec une petite lunette.|NASA
+astro|Saturne|De quoi sont faits les anneaux|Ce sont des milliards de fragments de glace d'eau presque pure, du grain de poussière au bloc gros comme une maison.|NASA
+astro|Saturne|Une épaisseur ridicule|Larges de centaines de milliers de kilomètres, les anneaux ne font souvent que quelques dizaines de mètres d'épaisseur.|NASA
+astro|Saturne|Elle flotterait|Saturne est moins dense que l'eau. Dans une baignoire géante, elle flotterait.|NASA
+astro|Saturne|Un hexagone au pôle|Au pôle Nord de Saturne, un courant atmosphérique dessine un hexagone géant, plus large que la Terre.|Mission Cassini
+astro|Uranus et Neptune|Les géantes de glace|Uranus et Neptune sont plus petites que Jupiter et Saturne, et riches en eau, méthane et ammoniac glacés.|NASA
+astro|Uranus et Neptune|Uranus couchée|Uranus tourne couchée sur le côté, sans doute à cause d'une collision géante dans sa jeunesse.|NASA
+astro|Uranus et Neptune|Neptune trouvée par le calcul|En 1846, Le Verrier calcule la position d'une planète inconnue qui perturbe Uranus. On la trouve à l'endroit prédit.|Observatoire de Paris
+astro|Uranus et Neptune|Les vents les plus forts|Sur Neptune, les vents atteignent plus de 2 000 km/h, les plus rapides du système solaire.|NASA
+astro|Uranus et Neptune|Une seule visite|Seule la sonde Voyager 2 a survolé ces deux planètes, en 1986 et 1989.|NASA
+astro|Les marées et la Lune|La Lune s'éloigne|Chaque année, la Lune s'éloigne de la Terre d'environ 3,8 centimètres, mesurés grâce à des miroirs posés par Apollo.|NASA
+astro|Les marées et la Lune|Les jours rallongent|En freinant la rotation terrestre, les marées allongent les jours d'environ 2 millisecondes par siècle.|Géophysique
+astro|Les marées et la Lune|Une face cachée|La Lune nous montre toujours la même face, car elle tourne sur elle-même au même rythme qu'autour de la Terre.|NASA
+astro|Les marées et la Lune|La face cachée n'est pas sombre|La face cachée reçoit autant de soleil que l'autre. On ne la voit simplement jamais depuis la Terre.|NASA
+astro|Les marées et la Lune|Chang'e 4|En 2019, la sonde chinoise Chang'e 4 devient la première à se poser sur la face cachée de la Lune.|CNSA, 2019
+astro|La gravité dans l'espace|Toujours en train de tomber|Dans la station spatiale, la gravité est presque aussi forte que sur Terre. Les astronautes flottent parce qu'ils chutent sans cesse autour de la planète.|ESA
+astro|La gravité dans l'espace|La gravité sur la Lune|Sur la Lune, on pèse six fois moins. Les astronautes d'Apollo sautaient comme des kangourous.|NASA
+astro|La gravité dans l'espace|Les effets sur le corps|En apesanteur, les muscles et les os s'affaiblissent. Les astronautes font du sport deux heures par jour.|ESA
+astro|La gravité dans l'espace|Grandir dans l'espace|Sans gravité, la colonne vertébrale s'étire : un astronaute peut gagner quelques centimètres, perdus au retour.|NASA
+astro|La gravité dans l'espace|Les vols paraboliques|Un avion qui monte puis plonge offre une vingtaine de secondes d'apesanteur. On le surnomme « vomit comet ».|CNES
+astro|Les fusées|Le principe|Une fusée éjecte des gaz très rapidement vers le bas. En réaction, elle est poussée vers le haut.|CNES
+astro|Les fusées|Lâcher du poids|En route, la fusée largue ses réservoirs vides pour s'alléger. Sans ce système d'étages, elle ne pourrait pas atteindre l'orbite.|CNES
+astro|Les fusées|Ariane|La fusée européenne Ariane décolle depuis Kourou, en Guyane, proche de l'équateur, où la rotation terrestre donne un élan.|CNES
+astro|Les fusées|Le retour sur Terre|Pour revenir, une capsule doit freiner de 28 000 km/h. Son bouclier thermique chauffe à plus de 1 500 °C dans l'atmosphère.|ESA
+astro|Les fusées|Le bruit du décollage|Le décollage d'une grande fusée dépasse 170 décibels. On arrose le pas de tir de tonnes d'eau pour étouffer ces vibrations.|NASA
+astro|Les rovers martiens|Des robots sur Mars|Depuis 1997, plusieurs véhicules à roues explorent la surface de Mars pour étudier son passé.|NASA
+astro|Les rovers martiens|Opportunity|Prévu pour 90 jours, ce rover a fonctionné près de 15 ans, jusqu'à une tempête de poussière en 2018.|NASA
+astro|Les rovers martiens|Curiosity|De la taille d'une voiture, il a trouvé les traces d'anciens lacs, preuve que Mars a eu de l'eau liquide.|NASA
+astro|Les rovers martiens|Perseverance et Ingenuity|Arrivé en 2021, Perseverance collecte des roches. Son petit hélicoptère Ingenuity a réalisé le premier vol motorisé sur une autre planète.|NASA, 2021
+astro|Les rovers martiens|La Chine sur Mars|En 2021, le rover chinois Zhurong se pose sur Mars, faisant de la Chine le deuxième pays à y faire rouler un robot.|CNSA, 2021
+astro|Le télescope James Webb|Le successeur de Hubble|Lancé le 25 décembre 2021, le télescope James Webb observe l'univers dans l'infrarouge.|NASA, ESA
+astro|Le télescope James Webb|Un miroir doré|Son miroir de 6,5 m est fait de 18 segments hexagonaux recouverts d'une fine couche d'or.|NASA
+astro|Le télescope James Webb|Loin de la Terre|Il se trouve à 1,5 million de kilomètres, protégé du Soleil par un pare-soleil de la taille d'un court de tennis.|ESA
+astro|Le télescope James Webb|Voir les premières galaxies|Il observe des galaxies formées quelques centaines de millions d'années seulement après le Big Bang.|NASA
+astro|Le télescope James Webb|Ariane 5|C'est une fusée européenne qui l'a lancé depuis la Guyane, avec une précision qui a prolongé sa durée de vie.|ESA
+astro|Hubble|Un télescope en orbite|Lancé en 1990, Hubble observe au-dessus de l'atmosphère, qui brouille la vue des télescopes au sol.|NASA
+astro|Hubble|La myopie de départ|Son miroir avait un défaut de deux millièmes de millimètre. Des astronautes ont installé des « lunettes » en 1993.|NASA
+astro|Hubble|Le champ profond|En photographiant longuement un minuscule coin de ciel vide, Hubble y a révélé des milliers de galaxies.|NASA
+astro|Hubble|L'âge de l'univers|Ses mesures ont permis de préciser l'âge de l'univers, environ 13,8 milliards d'années.|NASA
+astro|Hubble|Edwin Hubble|Le télescope porte le nom de l'astronome qui a montré dans les années 1920 que les galaxies s'éloignent.|E. Hubble, 1929
+astro|L'heure et les étoiles|Le jour sidéral|La Terre fait un tour complet par rapport aux étoiles en 23 h 56 min. Les étoiles se lèvent donc 4 minutes plus tôt chaque jour.|Astronomie
+astro|L'heure et les étoiles|Le gnomon|Le bâton qui projette l'ombre d'un cadran solaire s'appelle le gnomon. Pour être précis, il doit pointer vers le pôle céleste.|Histoire des sciences
+astro|L'heure et les étoiles|Midi n'est pas midi|En France, à cause des fuseaux horaires et de l'heure d'été, le Soleil est au plus haut vers 14 h en été.|Observatoire de Paris
+astro|L'heure et les étoiles|Les années bissextiles|L'année dure environ 365,25 jours. On ajoute donc un 29 février tous les quatre ans.|Calendrier grégorien
+astro|L'heure et les étoiles|Le fuseau de l'astronome|Les astronomes datent leurs observations en temps universel, pour éviter les confusions entre fuseaux horaires.|Astronomie
+astro|Les supernovas|L'explosion d'une étoile|Une étoile très massive en fin de vie s'effondre puis explose. Elle brille alors autant qu'une galaxie entière.|ESA
+astro|Les supernovas|1054|Des astronomes chinois notent une « étoile invitée » visible en plein jour. Ses restes forment la nébuleuse du Crabe.|Chroniques chinoises
+astro|Les supernovas|Nous sommes des poussières d'étoiles|Le fer de notre sang ou l'or de nos bijoux ont été fabriqués dans des étoiles et dispersés par leurs explosions.|Astrophysique
+astro|Les supernovas|Bételgeuse|Cette étoile rouge d'Orion explosera un jour. On la verra alors briller en plein jour, sans danger pour nous.|ESO
+astro|Les supernovas|Les restes d'une supernova|L'explosion projette dans l'espace un nuage de gaz brillant qui s'étend pendant des milliers d'années, comme la nébuleuse du Crabe.|ESA
+astro|L'espace et le corps humain|Le visage gonflé|Sans gravité, les liquides du corps montent vers la tête. Les astronautes ont le visage bouffi et les jambes fines.|NASA
+astro|L'espace et le corps humain|Les radiations|Hors de la protection de la Terre, les astronautes reçoivent des radiations qui augmentent le risque de cancer.|ESA
+astro|L'espace et le corps humain|L'étude des jumeaux|L'astronaute Scott Kelly a passé un an dans l'espace pendant que son jumeau restait sur Terre. On a comparé leurs corps.|NASA, 2019
+astro|L'espace et le corps humain|Le sommeil en orbite|Dans la station, le soleil se lève 16 fois par jour. Les astronautes dorment attachés dans un sac de couchage.|ESA
+astro|L'espace et le corps humain|Le goût affaibli|En apesanteur, le nez se bouche un peu : les astronautes trouvent la nourriture fade et aiment les sauces piquantes.|NASA
+astro|Les femmes dans l'espace|Les femmes calculatrices|Avant les ordinateurs, des femmes calculaient à la main les trajectoires des fusées à la NASA. Leurs travaux ont longtemps été oubliés.|NASA
+astro|Les femmes dans l'espace|Sally Ride|En 1983, elle devient la première Américaine dans l'espace, à bord de la navette Challenger.|NASA
+astro|Les femmes dans l'espace|Samantha Cristoforetti|Cette astronaute italienne de l'ESA a commandé la Station spatiale internationale en 2022, une première pour une Européenne.|ESA, 2022
+astro|Les femmes dans l'espace|Une sortie 100 % féminine|En 2019, Christina Koch et Jessica Meir réalisent la première sortie dans l'espace entièrement féminine.|NASA, 2019
+astro|Les femmes dans l'espace|Sophie Adenot|En 2022, cette pilote d'hélicoptère est sélectionnée comme astronaute par l'Agence spatiale européenne.|ESA, 2022
+astro|Les grandes questions cosmiques|L'univers est-il infini ?|On ne sait pas si l'univers a une limite. On ne peut observer que la partie dont la lumière a eu le temps de nous parvenir.|Cosmologie
+astro|Les grandes questions cosmiques|Qu'y avait-il avant le Big Bang ?|La question n'a peut-être pas de sens si le temps lui-même est apparu avec le Big Bang.|S. Hawking
+astro|Les grandes questions cosmiques|Sommes-nous seuls ?|Avec des milliards de planètes dans la galaxie, beaucoup pensent que la vie existe ailleurs. Mais aucune trace n'a encore été trouvée.|E. Fermi, 1950
+astro|Les grandes questions cosmiques|La fin de l'univers|L'univers pourrait continuer à s'étendre jusqu'à devenir froid et sombre, dans des milliards de milliards d'années.|Cosmologie
+astro|Les grandes questions cosmiques|Le multivers|Certaines théories imaginent que notre univers n'est qu'un parmi d'innombrables autres. Aucune preuve ne l'a confirmé.|Cosmologie
+astro|La pollution lumineuse|Le ciel disparaît|À cause de l'éclairage artificiel, plus d'un tiers de l'humanité ne voit plus la Voie lactée.|F. Falchi, 2016
+astro|La pollution lumineuse|Les animaux perdus|Les oiseaux migrateurs et les jeunes tortues marines sont désorientés par les lumières des villes.|OFB
+astro|La pollution lumineuse|Les réserves de ciel étoilé|Des territoires labellisés protègent la nuit, comme le Pic du Midi dans les Pyrénées.|International Dark-Sky Association
+astro|La pollution lumineuse|Éteindre la nuit|En France, les enseignes lumineuses doivent être éteintes la nuit, et de nombreuses communes coupent l'éclairage public.|Arrêté du 27 décembre 2018
+astro|La pollution lumineuse|Les constellations de satellites|Les milliers de satellites lancés récemment laissent des traînées sur les photos des astronomes.|Union astronomique internationale
