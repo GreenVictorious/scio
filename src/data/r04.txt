@@ -1,0 +1,70 @@
+cinema|Georges Méliès|Le magicien du cinéma|Illusionniste de métier, Georges Méliès assiste en 1895 à la projection des frères Lumière. Il comprend aussitôt les possibilités du cinéma.|Cinémathèque française
+cinema|Georges Méliès|Le trucage par accident|Sa caméra se bloque pendant qu'il filme une rue. À la projection, un omnibus se transforme en corbillard : il découvre l'arrêt de caméra.|G. Méliès
+cinema|Georges Méliès|La fusée dans l'œil|En 1902, des savants tirés par un canon atterrissent dans l'œil de la Lune, sous la forme d'un visage grimaçant. L'image est devenue culte.|G. Méliès, 1902
+cinema|Georges Méliès|Le premier studio|Méliès construit à Montreuil un studio vitré pour profiter de la lumière du jour. Il y tourne plus de 500 films.|Cinémathèque française
+cinema|Georges Méliès|La ruine puis la gloire|Ruiné, il vend des jouets à la gare Montparnasse. Redécouvert à la fin des années 1920, il reçoit la Légion d'honneur.|Cinémathèque française
+cinema|Akira Kurosawa|Un ancien peintre|Avant le cinéma, Kurosawa voulait être peintre. Il dessinait chaque plan de ses films en storyboards colorés, devenus des œuvres d'art.|Histoire du cinéma
+cinema|Akira Kurosawa|Rashōmon|En 1950, ce film raconte un crime selon quatre témoins dont les versions se contredisent. Il remporte le Lion d'or à Venise.|Mostra de Venise, 1951
+cinema|Akira Kurosawa|Les Sept Samouraïs|Des paysans engagent des samouraïs pour défendre leur village. Le film de 1954 a inspiré « Les Sept Mercenaires ».|Histoire du cinéma
+cinema|Akira Kurosawa|L'influence sur Star Wars|George Lucas s'est inspiré de « La Forteresse cachée » de Kurosawa pour les deux droïdes de Star Wars.|G. Lucas
+cinema|Akira Kurosawa|La pluie et le vent|Kurosawa filmait souvent sous des pluies diluviennes, parfois teintées d'encre pour mieux se voir à l'écran.|Histoire du cinéma
+cinema|Agnès Varda|La Pointe Courte|En 1955, à 26 ans, cette photographe tourne à Sète un premier film qui annonce la liberté de la Nouvelle Vague.|Ciné-Tamaris
+cinema|Agnès Varda|Cléo de 5 à 7|En 1962, elle suit en temps presque réel une chanteuse qui attend des résultats médicaux, dans les rues de Paris.|A. Varda, 1962
+cinema|Agnès Varda|Les Glaneurs et la Glaneuse|Avec une petite caméra numérique, elle filme ceux qui ramassent ce que les autres jettent. Un documentaire tendre et engagé.|A. Varda, 2000
+cinema|Agnès Varda|Un Oscar d'honneur|En 2017, elle reçoit un Oscar d'honneur pour l'ensemble de sa carrière, la première femme réalisatrice à l'obtenir.|Academy Awards, 2017
+cinema|Agnès Varda|La coupe au bol|Sa coupe de cheveux bicolore et son humour en ont fait une figure aimée, jusqu'à ses 90 ans.|Ciné-Tamaris
+cinema|Quentin Tarantino|L'employé de vidéoclub|Avant de réaliser, Quentin Tarantino travaillait dans un vidéoclub, où il a dévoré des milliers de films.|Histoire du cinéma
+cinema|Quentin Tarantino|Pulp Fiction|Palme d'or en 1994, ce film raconte des histoires croisées dans le désordre chronologique.|Festival de Cannes, 1994
+cinema|Quentin Tarantino|Le bavardage avant l'action|Ses personnages discutent longuement de sujets banals, une chanson, un hamburger, avant que la violence n'éclate soudainement.|Pulp Fiction, 1994
+cinema|Quentin Tarantino|Les hommages|Ses films citent le cinéma de kung-fu, le western spaghetti et les séries B qu'il adore.|Histoire du cinéma
+cinema|Quentin Tarantino|Dix films seulement|Tarantino a annoncé depuis longtemps qu'il s'arrêterait après son dixième long métrage.|Q. Tarantino
+cinema|Christopher Nolan|Jouer avec le temps|Le réalisateur britannique Christopher Nolan aime les récits où le temps se plie : à l'envers, en boucle, ou étiré.|Histoire du cinéma
+cinema|Christopher Nolan|Memento|En 2000, il raconte l'histoire d'un homme sans mémoire immédiate en remontant le temps, scène par scène.|C. Nolan, 2000
+cinema|Christopher Nolan|Inception|Des voleurs s'infiltrent dans les rêves, et des rêves dans les rêves. Une toupie sert à savoir si l'on rêve.|C. Nolan, 2010
+cinema|Christopher Nolan|Interstellar|Pour ce film, le physicien Kip Thorne a aidé à représenter un trou noir de façon scientifiquement juste.|K. Thorne, 2014
+cinema|Christopher Nolan|Le goût de la pellicule|Nolan tourne autant que possible sur pellicule et préfère les effets réels, comme un vrai avion écrasé pour « Tenet ».|Histoire du cinéma
+cinema|Les comédies musicales françaises|Les Parapluies de Cherbourg|En 1964, Jacques Demy fait chanter tous les dialogues de son film, même les plus quotidiens. Il obtient la Palme d'or.|Festival de Cannes, 1964
+cinema|Les comédies musicales françaises|Les Demoiselles de Rochefort|Deux sœurs jumelles, jouées par Catherine Deneuve et sa sœur Françoise Dorléac, rêvent d'amour dans une ville colorée.|J. Demy, 1967
+cinema|Les comédies musicales françaises|Michel Legrand|Ce compositeur a signé les musiques de Demy et remporté trois Oscars.|Histoire du cinéma
+cinema|Les comédies musicales françaises|On connaît la chanson|En 1997, Alain Resnais fait chanter ses acteurs en play-back sur des tubes de la chanson française.|A. Resnais, 1997
+cinema|Les comédies musicales françaises|Annette|En 2021, Leos Carax réalise une comédie musicale sombre sur des chansons des Sparks. Elle ouvre le Festival de Cannes.|Festival de Cannes, 2021
+cinema|Le cinéma allemand|L'expressionnisme|Dans les années 1920, des films aux décors tordus et aux ombres inquiétantes expriment les angoisses de l'après-guerre.|Histoire du cinéma
+cinema|Le cinéma allemand|Le Cabinet du docteur Caligari|En 1920, ce film aux décors peints en angles impossibles raconte les crimes d'un hypnotiseur.|R. Wiene, 1920
+cinema|Le cinéma allemand|Nosferatu|En 1922, Murnau adapte Dracula sans les droits. Le vampire chauve aux longs doigts devient une icône.|F. W. Murnau, 1922
+cinema|Le cinéma allemand|L'exil vers Hollywood|Avec l'arrivée des nazis, Fritz Lang, Billy Wilder et bien d'autres partent aux États-Unis.|Histoire du cinéma
+cinema|Le cinéma allemand|Le nouveau cinéma allemand|Dans les années 1970, Fassbinder, Herzog et Wenders renouvellent le cinéma de leur pays.|Histoire du cinéma
+cinema|Le cinéma britannique|Les studios Ealing|Après la guerre, ces studios londoniens produisent des comédies pleines d'humour noir, comme « Noblesse oblige ».|Histoire du cinéma
+cinema|Le cinéma britannique|James Bond|Depuis 1962, l'agent 007 est la plus longue série de films de l'histoire, avec plus de 25 films.|EON Productions
+cinema|Le cinéma britannique|Ken Loach|Ce cinéaste filme la vie des ouvriers et des chômeurs. Il a remporté deux Palmes d'or.|Festival de Cannes
+cinema|Le cinéma britannique|Les Monty Python|Ces humoristes ont réalisé des comédies absurdes cultes, comme « Sacré Graal ! » en 1975.|Histoire du cinéma
+cinema|Le cinéma britannique|Le cinéma d'époque|Les Britanniques excellent dans les films historiques en costumes, souvent adaptés de Jane Austen ou Dickens.|Warner Bros
+cinema|Le cinéma espagnol|Luis Buñuel|Ce cinéaste surréaliste réalise avec Dalí « Un chien andalou » en 1929, avec sa célèbre scène de l'œil tranché.|Histoire du cinéma
+cinema|Le cinéma espagnol|La censure de Franco|Sous la dictature, les films sont surveillés. Les cinéastes usent de symboles pour critiquer le régime.|Histoire du cinéma
+cinema|Le cinéma espagnol|Pedro Almodóvar|Après la dictature, Almodóvar incarne la liberté retrouvée avec des films colorés, drôles et mélodramatiques.|Histoire du cinéma
+cinema|Le cinéma espagnol|Penélope Cruz et Javier Bardem|Ces deux acteurs espagnols ont chacun remporté un Oscar. Ils sont mariés dans la vie.|Academy Awards
+cinema|Le cinéma espagnol|Le Labyrinthe de Pan|Le Mexicain Guillermo del Toro mêle conte de fées et horreur de la guerre civile espagnole.|G. del Toro, 2006
+cinema|Le cinéma scandinave|Ingmar Bergman|Le Suédois Bergman filme la mort, la foi et le couple. Dans « Le Septième Sceau », un chevalier joue aux échecs avec la Mort.|I. Bergman, 1957
+cinema|Le cinéma scandinave|Le vœu de chasteté|En 1995, des cinéastes danois signent un manifeste : caméra à l'épaule, décors naturels, aucune musique ajoutée, aucun effet spécial.|Manifeste Dogme 95
+cinema|Le cinéma scandinave|Lars von Trier|Cofondateur du Dogme, il réalise des films provocants comme « Dancer in the Dark », Palme d'or en 2000.|Festival de Cannes, 2000
+cinema|Le cinéma scandinave|Les polars nordiques|« The Killing », « Millénium » : les polars scandinaves, sombres et froids, ont conquis le monde.|Histoire de la télévision
+cinema|Le cinéma scandinave|Drunk|En 2020, ce film danois sur des professeurs qui testent l'alcool au quotidien remporte l'Oscar du film international.|Academy Awards, 2021
+cinema|Le cinéma latino-américain|Le Mexique d'or|Dans les années 1940, le cinéma mexicain connaît un âge d'or avec des stars comme Dolores del Río.|Histoire du cinéma
+cinema|Le cinéma latino-américain|Les trois amigos|Les Mexicains Cuarón, Iñárritu et del Toro ont remporté cinq Oscars de la meilleure réalisation en dix ans.|Academy Awards
+cinema|Le cinéma latino-américain|La Cité de Dieu|Ce film brésilien de 2002 raconte la violence d'une favela de Rio, avec des acteurs souvent non professionnels.|F. Meirelles, 2002
+cinema|Le cinéma latino-américain|Roma|En 2018, Alfonso Cuarón filme en noir et blanc la vie d'une domestique à Mexico, inspirée de son enfance.|A. Cuarón, 2018
+cinema|Le cinéma latino-américain|L'Argentine|Le film « Dans ses yeux » remporte l'Oscar du film étranger en 2010. Le cinéma argentin est très dynamique.|Academy Awards, 2010
+cinema|Les génériques|Présenter le film|Le générique de début annonce le titre, les acteurs et l'équipe. Il donne aussi le ton du film.|Histoire du cinéma
+cinema|Les génériques|Saul Bass|Ce graphiste invente des génériques animés graphiques pour Hitchcock, comme celui de « Vertigo » en spirales.|Histoire du cinéma
+cinema|Les génériques|La Panthère rose|Le personnage de dessin animé est né dans le générique du film de 1963. Il a eu ensuite sa propre série.|Histoire du cinéma
+cinema|Les génériques|Les scènes post-générique|Les films Marvel cachent des scènes après le générique de fin. Le public reste assis pour ne rien rater.|Marvel Studios
+cinema|Les génériques|Un générique interminable|Les grosses productions créditent des milliers de personnes. Le générique de fin peut durer plus de dix minutes.|Histoire du cinéma
+cinema|Les affiches de cinéma|Attirer le public|L'affiche doit donner envie de voir le film en une seule image. C'est la première publicité du film.|Histoire du cinéma
+cinema|Les affiches de cinéma|Les affiches peintes|Jusqu'aux années 1980, beaucoup d'affiches étaient peintes à la main par des artistes spécialisés.|Histoire du cinéma
+cinema|Les affiches de cinéma|Les affiches polonaises|En Pologne communiste, des artistes ont créé des affiches très originales, souvent plus étranges que les films.|Musée de l'affiche de Varsovie
+cinema|Les affiches de cinéma|Les codes visuels|Visages flottants en bleu et orange pour l'action, couleurs pastel pour la comédie : les affiches suivent des modes.|Histoire du cinéma
+cinema|Les affiches de cinéma|Collectionner|Certaines affiches anciennes valent une fortune. Une affiche de « Metropolis » s'est vendue plus d'un million de dollars.|Ventes aux enchères
+cinema|Les bandes-annonces|Donner envie|La bande-annonce montre des extraits pour attirer le public. Elle passait d'abord après le film, d'où son nom anglais de « trailer ».|Histoire du cinéma
+cinema|Les bandes-annonces|La voix grave|« Dans un monde où… » : le doubleur américain Don LaFontaine a prêté sa voix à des milliers de bandes-annonces.|Histoire du cinéma
+cinema|Les bandes-annonces|Trop en dire|Beaucoup de spectateurs se plaignent de bandes-annonces qui dévoilent toute l'intrigue.|Histoire du cinéma
+cinema|Les bandes-annonces|Le teaser|Un teaser très court, sorti des mois avant le film, crée l'attente sans presque rien montrer.|Histoire du cinéma
+cinema|Les bandes-annonces|Les vues en ligne|Les bandes-annonces des grands films dépassent parfois 100 millions de vues en 24 heures.|Histoire du cinéma

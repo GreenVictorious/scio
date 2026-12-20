@@ -1,0 +1,70 @@
+economie|Le budget personnel|Savoir où va l'argent|Faire un budget, c'est noter ses revenus et ses dépenses pour savoir ce qu'il reste chaque mois.|Banque de France, Mes questions d'argent
+economie|Le budget personnel|Dépenses fixes et variables|Le loyer et les abonnements reviennent chaque mois. Les loisirs et les courses varient : c'est là qu'on peut ajuster.|Banque de France
+economie|Le budget personnel|La règle 50-30-20|Une méthode simple : 50 % pour les besoins, 30 % pour les envies, 20 % pour l'épargne. À adapter selon sa situation.|E. Warren, 2005
+economie|Le budget personnel|Les petites dépenses|Un café à 3 € chaque jour ouvré représente environ 700 € par an. Les petites sommes s'additionnent.|Calcul
+economie|Le budget personnel|Payer d'abord|Un conseil classique : mettre de côté une somme dès que le salaire arrive, au lieu d'épargner ce qui reste à la fin du mois.|Finances personnelles
+economie|Le crédit|Emprunter, c'est payer plus tard|Un crédit permet d'acheter maintenant et de rembourser ensuite, avec des intérêts en plus.|Banque de France
+economie|Le crédit|Le coût total|Emprunter 10 000 € sur 5 ans à 5 % coûte environ 1 300 € d'intérêts. Plus la durée est longue, plus le total grimpe.|Banque de France
+economie|Le crédit|Le TAEG|Le taux annuel effectif global inclut tous les frais. C'est lui qu'il faut comparer entre deux offres.|Code de la consommation
+economie|Le crédit|Le crédit immobilier|Pour acheter un logement, on emprunte souvent sur 20 à 25 ans. Le total des intérêts peut dépasser plusieurs dizaines de milliers d'euros.|Banque de France
+economie|Le crédit|Le surendettement|Quand on ne peut plus rembourser ses dettes, on peut saisir une commission de la Banque de France pour trouver une solution.|Banque de France
+economie|Les intérêts composés|Des intérêts sur les intérêts|Avec les intérêts composés, les gains de chaque année rapportent à leur tour. L'épargne grossit de plus en plus vite.|Mathématiques financières
+economie|Les intérêts composés|La règle de 72|Divisez 72 par le taux d'intérêt pour savoir en combien d'années votre capital double. À 6 %, environ 12 ans.|Mathématiques financières
+economie|Les intérêts composés|Commencer tôt|Celui qui épargne de 25 à 35 ans peut finir plus riche que celui qui épargne de 35 à 65 ans, grâce au temps.|Mathématiques financières
+economie|Les intérêts composés|Le revers de la médaille|Les intérêts composés jouent aussi sur les dettes : un découvert ou un crédit renouvelable non remboursé grossit vite.|Banque de France
+economie|Les intérêts composés|Les intérêts dans l'histoire|L'Église catholique a longtemps condamné le prêt à intérêt, considéré comme de l'usure. Il est autorisé en France en 1789.|Histoire économique
+economie|La retraite|Toucher une pension|À la retraite, on reçoit une pension pour remplacer son salaire. En France, l'âge légal est fixé par la loi.|Assurance retraite
+economie|La retraite|Les cotisations d'aujourd'hui|En France, ce que versent les salariés chaque mois finance tout de suite les pensions des retraités actuels.|Assurance retraite
+economie|La retraite|La capitalisation|Dans d'autres pays, chacun épargne pour sa propre retraite, placée sur les marchés financiers.|OCDE
+economie|La retraite|Le défi démographique|Il y avait 4 cotisants pour un retraité en 1960. Il y en a moins de 2 aujourd'hui.|Conseil d'orientation des retraites
+economie|La retraite|Le minimum vieillesse|En France, les retraités aux très faibles revenus peuvent toucher une allocation qui complète leur pension jusqu'à un minimum.|Assurance retraite
+economie|Le chômage|Qui est chômeur ?|Selon l'OIT, est chômeur celui qui n'a pas travaillé, cherche activement un emploi et peut commencer vite.|OIT
+economie|Le chômage|Le taux de chômage|C'est la part des chômeurs parmi les actifs. En France, il tourne autour de 7 à 8 % ces dernières années.|INSEE
+economie|Le chômage|Le chômage frictionnel|Même quand l'économie va bien, des gens sont entre deux emplois. Un peu de chômage est inévitable.|Économie du travail
+economie|Le chômage|Le halo du chômage|Certaines personnes voudraient travailler mais ne cherchent plus activement, découragées. Elles ne sont pas comptées comme chômeurs.|INSEE
+economie|Le chômage|Le chômage des jeunes|Les jeunes ont souvent un taux de chômage deux fois plus élevé que la moyenne, faute d'expérience.|INSEE
+economie|Le salaire minimum|Un plancher légal|Le salaire minimum interdit de payer un salarié en dessous d'un certain montant.|Code du travail
+economie|Le salaire minimum|Le salaire minimum en France|Le salaire minimum de croissance, créé en 1970, est relevé chaque 1er janvier et dès que les prix montent de plus de 2 %.|Code du travail
+economie|Le salaire minimum|La Nouvelle-Zélande d'abord|En 1894, la Nouvelle-Zélande crée l'un des premiers salaires minimums du monde.|Histoire sociale
+economie|Le salaire minimum|Le débat|Certains craignent qu'un salaire minimum trop élevé détruise des emplois. Des études montrent des effets souvent faibles.|D. Card, prix Nobel 2021
+economie|Le salaire minimum|Pas partout|L'Italie, la Suède ou le Danemark n'ont pas de salaire minimum légal : il est fixé par les accords entre syndicats et patronat.|Eurostat
+economie|Les start-up|Une jeune entreprise ambitieuse|Une start-up cherche une croissance très rapide grâce à une innovation, souvent dans le numérique.|Économie de l'innovation
+economie|Les start-up|Le garage|Apple, Google ou Amazon sont nés dans des garages ou des chambres d'étudiants. Le garage est devenu un mythe.|Histoire des entreprises
+economie|Les start-up|Les levées de fonds|Les start-up lèvent de l'argent auprès d'investisseurs en échange d'une part de l'entreprise.|Capital-risque
+economie|Les start-up|Les licornes|Une licorne est une start-up valorisée plus d'un milliard de dollars avant d'entrer en Bourse. Il y en a plus de 1 000 dans le monde.|CB Insights
+economie|Les start-up|La plupart échouent|La grande majorité des start-up disparaissent en quelques années. L'échec fait partie du modèle.|Capital-risque
+economie|La Bourse|Acheter un morceau d'entreprise|Une action est une part d'une entreprise. En l'achetant, on devient copropriétaire et on peut toucher des dividendes.|AMF
+economie|La Bourse|Le palais Brongniart|La Bourse de Paris s'y tenait jusqu'en 1998. Aujourd'hui, les échanges se font sur des ordinateurs.|Euronext
+economie|La Bourse|Le CAC 40|Cet indice suit les 40 plus grandes entreprises cotées à Paris. Il résume la santé de la Bourse française.|Euronext
+economie|La Bourse|Les ETF|Un fonds indiciel, ou ETF, achète d'un coup toutes les actions d'un indice comme le CAC 40. C'est une façon simple de répartir le risque.|AMF
+economie|La Bourse|Le trading à haute fréquence|Des ordinateurs achètent et revendent des actions en quelques millionièmes de seconde.|AMF
+economie|Le dollar|La monnaie du monde|Le dollar américain sert dans la plupart des échanges internationaux et dans près de 60 % des réserves des banques centrales.|FMI
+economie|Le dollar|Le symbole $|Il viendrait de l'abréviation du peso espagnol, monnaie très utilisée en Amérique au XVIIIe siècle.|Histoire monétaire
+economie|Le dollar|Bretton Woods|En 1944, les Alliés fixent les monnaies au dollar, lui-même convertible en or. Le système durera jusqu'en 1971.|Accords de Bretton Woods
+economie|Le dollar|La fin de l'or|En 1971, le président Nixon met fin à la convertibilité du dollar en or. Les monnaies flottent désormais.|Histoire monétaire
+economie|Le dollar|Le privilège exorbitant|Les États-Unis peuvent s'endetter facilement dans leur propre monnaie. Valéry Giscard d'Estaing parlait de « privilège exorbitant ».|V. Giscard d'Estaing, 1965
+economie|Les Trente Glorieuses|Une croissance exceptionnelle|De 1945 à 1975, la France connaît une croissance d'environ 5 % par an. Le niveau de vie triple.|J. Fourastié, 1979
+economie|Les Trente Glorieuses|La société de consommation|Réfrigérateurs, voitures, télévisions entrent dans les foyers. On achète comme jamais.|INSEE
+economie|Les Trente Glorieuses|Le plein emploi|Le chômage est très faible. On fait appel à des travailleurs immigrés pour répondre à la demande.|INSEE
+economie|Les Trente Glorieuses|Le baby-boom|Après la guerre, les naissances explosent. La population française passe de 40 à 52 millions.|INED
+economie|Les Trente Glorieuses|La fin en 1973|Le premier choc pétrolier met fin à cette période. Le chômage s'installe durablement.|Histoire économique
+economie|Le Japon économique|Le miracle japonais|Ruiné en 1945, le Japon devient la deuxième économie mondiale à la fin des années 1960.|Histoire économique
+economie|Le Japon économique|Le toyotisme|Toyota invente une organisation qui produit juste ce qui est demandé, au bon moment, en éliminant les gaspillages.|T. Ōno
+economie|Le Japon économique|La bulle de 1990|Dans les années 1980, l'immobilier et la Bourse s'envolent. Le terrain du palais impérial valait autant que toute la Californie.|Histoire économique
+economie|Le Japon économique|La décennie perdue|Après l'éclatement de la bulle, le Japon connaît une longue stagnation et une baisse des prix.|FMI
+economie|Le Japon économique|Une population qui vieillit|Près de 30 % des Japonais ont plus de 65 ans. C'est un défi pour le travail et les retraites.|Bureau des statistiques du Japon
+economie|L'économie américaine|Le premier PIB du monde|Les États-Unis produisent environ un quart de la richesse mondiale, avec 4 % de la population.|FMI
+economie|L'économie américaine|La Silicon Valley|Au sud de San Francisco, cette région concentre les géants de la technologie : Apple, Google, Meta, Nvidia.|Économie de l'innovation
+economie|L'économie américaine|Le rêve américain|L'idée que chacun peut réussir par son travail est au cœur de la culture américaine. La mobilité sociale y est pourtant plus faible qu'on ne croit.|R. Chetty, 2014
+economie|L'économie américaine|Wall Street|Cette rue de New York abrite la plus grande Bourse du monde. Son nom vient d'un mur de bois construit par les Néerlandais.|Histoire de New York
+economie|L'économie américaine|Le dollar et la Fed|La banque centrale américaine, la Fed, influence par ses taux d'intérêt l'économie du monde entier.|Réserve fédérale
+economie|L'économie africaine|Une croissance rapide|Plusieurs pays africains comptent parmi les économies les plus dynamiques du monde, comme l'Éthiopie ou la Côte d'Ivoire.|Banque mondiale
+economie|L'économie africaine|Le paiement mobile|Au Kenya, le service M-Pesa permet depuis 2007 de payer et transférer de l'argent par SMS, sans compte bancaire.|Safaricom
+economie|L'économie africaine|La jeunesse|L'âge médian en Afrique est d'environ 19 ans. Le continent aura la plus grande population active du monde.|Nations unies
+economie|L'économie africaine|La zone de libre-échange|Lancée en 2021, la ZLECAf veut créer un marché commun de 54 pays.|Union africaine
+economie|L'économie africaine|Le franc CFA|Cette monnaie, utilisée dans 14 pays africains, est liée à l'euro. Sa réforme fait l'objet de débats.|Banque de France
+economie|Les monopoles célèbres|La Standard Oil|John D. Rockefeller contrôle à la fin du XIXe siècle environ 90 % du raffinage de pétrole aux États-Unis.|Histoire des entreprises
+economie|Les monopoles célèbres|Le démantèlement|En 1911, la justice américaine découpe la Standard Oil en 34 sociétés. Plusieurs sont devenues Exxon ou Chevron.|Cour suprême des États-Unis, 1911
+economie|Les monopoles célèbres|AT&T|Le monopole du téléphone aux États-Unis est démantelé en 1984 en sept sociétés régionales.|Histoire des entreprises
+economie|Les monopoles célèbres|Le Monopoly|Le jeu de société dérive d'un jeu créé en 1904 par Lizzie Magie pour dénoncer les méfaits des monopoles.|M. Pilon, 2015
+economie|Les monopoles célèbres|Les géants du numérique|Google, Amazon ou Apple font l'objet d'enquêtes pour abus de position dominante en Europe et aux États-Unis.|Commission européenne

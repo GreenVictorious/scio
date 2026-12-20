@@ -1,0 +1,70 @@
+cuisine|Les tartes|Une pâte, une garniture|Une tarte associe un fond de pâte et une garniture sucrée ou salée, cuits ensemble au four.|Larousse gastronomique
+cuisine|Les tartes|Pâte brisée ou sablée|La pâte brisée est croustillante et peu sucrée. La pâte sablée, plus riche en sucre et en beurre, s'effrite comme un biscuit.|Techniques de pâtisserie
+cuisine|Les tartes|Cuire à blanc|Pour une garniture humide, on cuit d'abord le fond seul, couvert de billes ou de haricots secs, pour qu'il reste croustillant.|Techniques de pâtisserie
+cuisine|Les tartes|La tarte Tatin|Selon la légende, les sœurs Tatin auraient retourné par erreur une tarte aux pommes caramélisées, en Sologne, vers 1880.|Histoire de la gastronomie
+cuisine|Les tartes|La quiche lorraine|À l'origine, la vraie quiche lorraine ne contient que des œufs, de la crème et des lardons. Pas de fromage.|Cuisine lorraine
+cuisine|Les crêpes|Une pâte simple|Farine, œufs, lait : la pâte à crêpes est l'une des plus simples. La laisser reposer la rend plus souple.|Cuisine bretonne
+cuisine|Les crêpes|Crêpes et galettes|En Bretagne, la crêpe est sucrée, au froment. La galette est salée, au sarrasin, une plante qui n'est pas une céréale.|Cuisine bretonne
+cuisine|Les crêpes|La Chandeleur|Le 2 février, on fait sauter des crêpes. Tenir une pièce dans l'autre main porterait bonheur toute l'année.|Traditions françaises
+cuisine|Les crêpes|La crêpe Suzette|Flambée au Grand Marnier avec du beurre d'orange, elle serait née à Monte-Carlo à la fin du XIXe siècle.|Histoire de la gastronomie
+cuisine|Les crêpes|Les crêpes du monde|Blinis russes, pancakes américains, dosa indiennes, injera éthiopiennes : presque chaque culture a sa crêpe.|Cuisines du monde
+cuisine|Les glaces|Glace ou sorbet|La crème glacée contient du lait ou de la crème. Le sorbet est fait de fruits, d'eau et de sucre.|Techniques culinaires
+cuisine|Les glaces|Le foisonnement|En turbinant, on incorpore de l'air dans la glace. Sans cela, elle serait dure comme un glaçon.|Techniques culinaires
+cuisine|Les glaces|Le Procope|Ce café parisien, ouvert en 1686 par un Sicilien, popularise les glaces et sorbets en France.|Histoire de la gastronomie
+cuisine|Les glaces|Le sucre et le froid|Le sucre abaisse la température de congélation et rend la glace onctueuse. Sans sucre, elle serait trop dure.|Chimie alimentaire
+cuisine|Les glaces|Le mal de tête glacé|Manger une glace trop vite refroidit le palais : les vaisseaux se contractent puis se dilatent, ce qui provoque une douleur brève.|Physiologie
+cuisine|Les confitures|Conserver les fruits|Cuire les fruits avec beaucoup de sucre empêche les microbes de se développer. Les fruits se gardent des mois.|Techniques de conservation
+cuisine|Les confitures|La pectine|Cette fibre présente dans les fruits fait prendre la confiture en gelée. Les pommes et les coings en sont riches.|Chimie alimentaire
+cuisine|Les confitures|Le test de l'assiette|Une goutte de confiture sur une assiette froide qui fige indique que la cuisson est suffisante.|Techniques de conservation
+cuisine|Les confitures|Confiture, gelée, marmelade|La gelée est faite du jus seul, la confiture des fruits entiers ou en morceaux, la marmelade de fruits réduits en purée.|Réglementation française
+cuisine|Les confitures|Le sucre réduit|Moins sucrée, une confiture se conserve moins longtemps une fois ouverte : il faut la garder au réfrigérateur.|ANSES
+cuisine|Les pommes de terre|Venue des Andes|La pomme de terre était cultivée par les peuples andins il y a plus de 7 000 ans. Elle arrive en Europe au XVIe siècle.|Centre international de la pomme de terre
+cuisine|Les pommes de terre|Parmentier|Au XVIIIe siècle, le pharmacien Parmentier fait garder un champ de pommes de terre pour qu'on ait envie de les voler.|Histoire de l'alimentation
+cuisine|Les pommes de terre|Farineuse ou ferme|Les farineuses font de bonnes purées et frites. Les fermes, comme la Charlotte, tiennent à la cuisson pour les salades.|Techniques culinaires
+cuisine|Les pommes de terre|La grande famine irlandaise|Une maladie détruit les récoltes de pommes de terre en Irlande à partir de 1845. Un million de personnes meurent.|Histoire de l'Irlande
+cuisine|Les pommes de terre|Les parties vertes|Une pomme de terre verdie contient de la solanine, toxique. On retire les parties vertes et les germes.|ANSES
+cuisine|Les tomates|Un fruit|Botaniquement, la tomate est un fruit, car elle contient des graines. En cuisine, on la traite comme un légume.|Botanique
+cuisine|Les tomates|Venue d'Amérique|Originaire d'Amérique du Sud, la tomate est d'abord jugée suspecte en Europe, car proche de plantes toxiques.|Histoire de l'alimentation
+cuisine|Les tomates|La pomme d'amour|Les Italiens l'ont appelée « pomodoro », pomme d'or. Les Français l'ont longtemps nommée « pomme d'amour ».|Histoire de l'alimentation
+cuisine|Les tomates|Pas au frigo|Le froid détruit les arômes de la tomate et rend sa chair farineuse. Mieux vaut la garder à température ambiante.|Inrae
+cuisine|Les tomates|Le goût de l'umami|La tomate mûre est riche en glutamate, qui donne la saveur umami. C'est pourquoi la sauce tomate est si savoureuse.|Chimie alimentaire
+cuisine|Les agrumes|Une grande famille|Orange, citron, pamplemousse, mandarine, clémentine, yuzu : ce sont tous des agrumes, souvent issus de croisements.|Botanique
+cuisine|Les agrumes|Les marins et les citrons|Au XVIIIe siècle, on découvre que les agrumes protègent les marins d'une maladie mortelle. La marine anglaise distribue alors du jus de citron vert.|J. Lind, 1753
+cuisine|Les agrumes|Le zeste|La peau colorée des agrumes contient des huiles parfumées. Le zeste apporte un arôme intense sans l'acidité.|Techniques culinaires
+cuisine|Les agrumes|La clémentine|Elle serait née d'un croisement réalisé en Algérie vers 1900 par le frère Clément, qui lui a donné son nom.|Histoire agricole
+cuisine|Les agrumes|Le citron cuit le poisson|Dans le ceviche péruvien, le jus de citron « cuit » le poisson cru : l'acidité transforme les protéines.|Chimie alimentaire
+cuisine|Les huiles|Des graisses liquides|Les huiles sont des graisses végétales liquides à température ambiante, extraites de graines ou de fruits.|Chimie alimentaire
+cuisine|Les huiles|L'huile d'olive|L'huile d'olive vierge extra est obtenue par simple pression à froid, sans chauffage ni produit chimique.|Conseil oléicole international
+cuisine|Les huiles|Le point de fumée|Chaque huile se dégrade à partir d'une certaine température. Au-delà, elle fume et devient nocive.|ANSES
+cuisine|Les huiles|Les omégas 3|L'huile de colza et de noix sont riches en omégas 3, des graisses bonnes pour le cœur et le cerveau.|ANSES
+cuisine|Les huiles|L'huile de palme|Très utilisée par l'industrie, sa culture intensive est responsable d'une importante déforestation en Asie du Sud-Est.|WWF
+cuisine|Le vinaigre|Le vin aigre|Le vinaigre vient du « vin aigre » : des bactéries transforment l'alcool en acide acétique.|Chimie alimentaire
+cuisine|Le vinaigre|La mère de vinaigre|Cette masse gélatineuse de bactéries se forme à la surface. On la garde pour faire son propre vinaigre.|Techniques de fermentation
+cuisine|Le vinaigre|Orléans|Au Moyen Âge, les bateaux de vin arrivant à Orléans se gâtaient parfois. La ville devient la capitale du vinaigre.|Histoire de la gastronomie
+cuisine|Le vinaigre|Le balsamique|Le vrai vinaigre balsamique de Modène vieillit au moins 12 ans dans des tonneaux de bois différents.|Consortium de Modène
+cuisine|Le vinaigre|Usages ménagers|Le vinaigre blanc détartre, nettoie et désodorise. Mais il ne faut jamais le mélanger à l'eau de Javel.|ANSES
+cuisine|La moutarde|Une graine piquante|La moutarde est faite de graines broyées mélangées à un liquide acide. Le piquant apparaît au contact de l'eau.|Chimie alimentaire
+cuisine|La moutarde|Dijon|La moutarde de Dijon remplace le vinaigre par du verjus, jus de raisins verts, au XVIIIe siècle. Le nom n'est pas protégé.|Histoire de la gastronomie
+cuisine|La moutarde|Des graines venues du Canada|La plupart des graines utilisées pour la moutarde de Dijon viennent du Canada. La Bourgogne relance sa culture.|Filière moutarde de Bourgogne
+cuisine|La moutarde|Le nez qui pique|La moutarde pique le nez plutôt que la langue, car ses composés piquants s'évaporent.|Chimie alimentaire
+cuisine|La moutarde|Lier la vinaigrette|Une cuillère de moutarde aide l'huile et le vinaigre à rester mélangés : elle sert d'émulsifiant.|Techniques culinaires
+cuisine|Le miel|Fabriqué par les abeilles|Les abeilles récoltent le nectar des fleurs et le transforment en miel en l'évaporant et en y ajoutant des enzymes.|Apiculture
+cuisine|Le miel|Il ne se périme pas|Des pots de miel trouvés dans des tombes égyptiennes vieilles de 3 000 ans étaient encore comestibles.|Apiculture
+cuisine|Le miel|Il cristallise|Un miel qui durcit n'est pas abîmé. Le chauffer doucement au bain-marie le rend de nouveau liquide.|Apiculture
+cuisine|Le miel|Pas avant un an|On ne donne pas de miel aux bébés de moins d'un an : il peut contenir des spores responsables du botulisme.|ANSES
+cuisine|Le miel|Les fraudes|Le miel est l'un des produits les plus fraudés, souvent coupé avec des sirops de sucre.|Commission européenne, 2023
+cuisine|La cuisine végétarienne|Sans viande|Les végétariens ne mangent ni viande ni poisson. Les végétaliens excluent aussi les œufs, le lait et le miel.|Nutrition
+cuisine|La cuisine végétarienne|Les protéines végétales|Associer céréales et légumineuses, comme riz et lentilles, apporte des protéines complètes.|ANSES
+cuisine|La cuisine végétarienne|La vitamine B12|Elle n'est présente que dans les produits animaux. Les végétaliens doivent prendre des compléments.|ANSES
+cuisine|La cuisine végétarienne|Le tofu|Fabriqué à partir de lait de soja caillé, comme un fromage, il est consommé en Chine depuis environ 2 000 ans.|Cuisine chinoise
+cuisine|La cuisine végétarienne|Le climat|Une alimentation plus végétale réduit fortement les émissions de gaz à effet de serre liées à l'alimentation.|GIEC
+cuisine|Les fêtes et leurs plats|La galette des rois|Le 6 janvier, la galette cache une fève. Celui qui la trouve devient roi ou reine pour la journée.|Traditions françaises
+cuisine|Les fêtes et leurs plats|La bûche de Noël|Elle rappelle la vraie bûche qu'on brûlait autrefois dans la cheminée pendant la veillée de Noël.|Traditions françaises
+cuisine|Les fêtes et leurs plats|Les treize desserts|En Provence, on sert treize desserts à Noël : fruits secs, nougats, pompe à l'huile, dattes…|Traditions provençales
+cuisine|Les fêtes et leurs plats|Les œufs de Pâques|L'œuf, symbole de renaissance, est offert au printemps depuis l'Antiquité. Le chocolat le remplace au XIXe siècle.|Histoire de l'alimentation
+cuisine|Les fêtes et leurs plats|Le Nouvel An chinois|On y mange des raviolis en forme de lingots d'or, symboles de prospérité pour l'année.|Cuisine chinoise
+cuisine|Les couleurs des aliments|Manger avec les yeux|La couleur influence le goût perçu : une boisson colorée en rouge semble plus sucrée, même sans sucre ajouté.|C. Spence, 2015
+cuisine|Les couleurs des aliments|Les caroténoïdes|Ces pigments orange colorent carottes, abricots et patates douces. Le corps en fait de la vitamine A.|Chimie alimentaire
+cuisine|Les couleurs des aliments|Le chou rouge caméléon|Son pigment change de couleur selon l'acidité : rose avec du vinaigre, bleu avec du bicarbonate.|Chimie alimentaire
+cuisine|Les couleurs des aliments|Garder les haricots verts|Plongés dans l'eau glacée après cuisson, les légumes verts gardent leur couleur vive : la cuisson s'arrête net.|Techniques culinaires
+cuisine|Les couleurs des aliments|Les colorants|Les colorants alimentaires portent un code E suivi de trois chiffres. Certains, comme le E171, ont été interdits en Europe.|Commission européenne, 2022

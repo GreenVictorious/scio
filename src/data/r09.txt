@@ -1,0 +1,70 @@
+geo|Les latitudes et longitudes|Une grille sur la Terre|Latitude et longitude forment une grille qui permet de situer n'importe quel point du globe avec deux nombres.|IGN
+geo|Les latitudes et longitudes|La latitude|Elle mesure la distance à l'équateur, de 0° à 90° au nord ou au sud. Paris est vers 48,9° nord.|IGN
+geo|Les latitudes et longitudes|Est ou ouest|La longitude se compte de 0 à 180 degrés à l'est ou à l'ouest de Greenwich. Le méridien 180 sert presque partout de ligne de changement de date.|IGN
+geo|Les latitudes et longitudes|Le problème des marins|Mesurer la longitude en mer était très difficile. Il fallait une horloge précise, inventée par John Harrison au XVIIIe siècle.|D. Sobel, 1995
+geo|Les latitudes et longitudes|Le méridien de Paris|Jusqu'en 1884, la France utilisait son propre méridien zéro, passant par l'Observatoire de Paris.|Observatoire de Paris
+geo|Les tropiques et l'équateur|L'équateur|Cette ligne imaginaire coupe la Terre en deux hémisphères. Elle mesure environ 40 000 km.|Géographie physique
+geo|Les tropiques et l'équateur|Les tropiques|Le tropique du Cancer et celui du Capricorne marquent les limites où le soleil peut être exactement au zénith.|Géographie physique
+geo|Les tropiques et l'équateur|Les cercles polaires|Au-delà, le soleil ne se couche pas certains jours d'été et ne se lève pas certains jours d'hiver.|Géographie physique
+geo|Les tropiques et l'équateur|Le passage de la ligne|Les marins fêtaient leur premier franchissement de l'équateur par une cérémonie de baptême, parfois brutale.|Traditions maritimes
+geo|Les tropiques et l'équateur|L'Équateur, le pays|Ce pays d'Amérique du Sud tire son nom de la ligne qui le traverse, près de sa capitale, Quito.|Géographie
+geo|Les marées|La Lune attire|Les marées sont causées surtout par l'attraction de la Lune, qui soulève les océans du côté qui lui fait face.|SHOM
+geo|Les marées|Deux marées par jour|Sur la plupart des côtes, la mer monte et descend deux fois par jour, avec environ 50 minutes de décalage chaque jour.|SHOM
+geo|Les marées|Le coefficient de marée|En France, on mesure l'ampleur de la marée par un coefficient de 20 à 120. Au-dessus de 100, on parle de très grande marée.|SHOM
+geo|Les marées|Le Mont-Saint-Michel|La baie connaît certaines des plus grandes marées d'Europe, avec jusqu'à 15 mètres de différence.|SHOM
+geo|Les marées|La baie de Fundy|Au Canada, la marée peut atteindre 16 mètres, un record mondial.|Parcs Canada
+geo|Les courants marins|Des fleuves dans l'océan|Les courants marins sont de gigantesques déplacements d'eau, chauds ou froids, qui parcourent les océans.|Ifremer
+geo|Les courants marins|Le tapis roulant océanique|Une circulation profonde relie tous les océans. Une goutte d'eau mettrait environ mille ans à en faire le tour.|NOAA
+geo|Les courants marins|Les canards en plastique|En 1992, des milliers de jouets tombés d'un cargo dans le Pacifique ont dérivé pendant des années, aidant à étudier les courants.|C. Ebbesmeyer
+geo|Les courants marins|Le courant de Humboldt|Ce courant froid longe le Chili et le Pérou. Riche en plancton, il nourrit l'une des plus grandes pêcheries du monde.|FAO
+geo|Les courants marins|El Niño|Tous les quelques années, les eaux du Pacifique se réchauffent anormalement, bouleversant la météo du monde entier.|NOAA
+geo|Les forêts tempérées|Les forêts d'ici|En France, les forêts sont surtout faites de chênes, hêtres, pins et sapins. Elles couvrent près d'un tiers du territoire.|IGN
+geo|Les forêts tempérées|Une forêt qui grandit|La surface des forêts françaises a presque doublé depuis le début du XIXe siècle.|IGN
+geo|Les forêts tempérées|La forêt des Landes|Plantée au XIXe siècle pour assécher les marais, c'est l'une des plus grandes forêts artificielles d'Europe.|ONF
+geo|Les forêts tempérées|La forêt de Białowieża|À la frontière de la Pologne et de la Biélorussie, c'est l'une des dernières forêts primaires d'Europe, avec des bisons.|Unesco
+geo|Les forêts tempérées|La taïga|Plus au nord, la forêt boréale de conifères couvre la Russie, la Scandinavie et le Canada. C'est le plus grand biome terrestre.|FAO
+geo|La savane|Des herbes et quelques arbres|La savane est une vaste étendue d'herbes hautes parsemée d'arbres, entre forêt et désert.|Géographie physique
+geo|La savane|Deux saisons|Il n'y a pas d'hiver, mais une saison des pluies et une saison sèche. La vie s'organise autour de l'eau.|Climatologie
+geo|La savane|Le baobab|Cet arbre stocke des milliers de litres d'eau dans son tronc. Certains ont plus de 2 000 ans.|Botanique
+geo|La savane|La grande migration|Dans le Serengeti, plus d'un million de gnous migrent chaque année à la recherche d'herbe fraîche.|Parc national du Serengeti
+geo|La savane|Les feux|Les incendies de saison sèche font partie de la vie de la savane : ils empêchent la forêt de s'installer.|Écologie
+geo|La toundra|Le froid sans arbres|Au nord des forêts, la toundra est trop froide pour les arbres. Mousses, lichens et petits arbustes y poussent.|Géographie physique
+geo|La toundra|Le pergélisol|Le sol y est gelé en permanence, parfois sur des centaines de mètres. Seule la surface dégèle en été.|Géographie physique
+geo|La toundra|Le dégel menaçant|Le réchauffement fait fondre le pergélisol, libérant du méthane et faisant s'effondrer routes et maisons.|GIEC
+geo|La toundra|Les rennes|Les peuples sames de Laponie élèvent des rennes qui migrent à travers la toundra.|Géographie humaine
+geo|La toundra|Les nuits blanches|En été, le soleil ne se couche presque pas. La végétation pousse très vite pendant ces quelques semaines.|Géographie physique
+geo|Les côtes et falaises|Les falaises d'Étretat|En Normandie, la mer a sculpté dans la craie des arches spectaculaires, comme la porte d'Aval.|Géomorphologie
+geo|Les côtes et falaises|L'érosion du littoral|Chaque année, la mer grignote les falaises. Certaines côtes reculent de plusieurs mètres par an.|BRGM
+geo|Les côtes et falaises|Les dunes|Le vent pousse le sable des plages et forme des dunes. La dune du Pilat, en Gironde, dépasse 100 mètres.|ONF
+geo|Les côtes et falaises|Les fjords|En Norvège, des glaciers ont creusé de profondes vallées envahies ensuite par la mer.|Géomorphologie
+geo|Les côtes et falaises|Les calanques|Entre Marseille et Cassis, la mer a envahi d'anciennes vallées creusées dans le calcaire. Leurs eaux turquoise attirent des millions de visiteurs.|Parc national des Calanques
+geo|Les archipels|Des îles en groupe|Un archipel est un ensemble d'îles proches. L'Indonésie en compte plus de 17 000.|Géographie
+geo|Les archipels|Les Philippines|Ce pays est formé de plus de 7 000 îles, dont seulement un tiers sont habitées.|Gouvernement philippin
+geo|Les archipels|Les Galápagos|Ces îles volcaniques ont inspiré à Darwin sa théorie de l'évolution, grâce à leurs espèces uniques.|C. Darwin, 1859
+geo|Les archipels|Les Açores|Cet archipel portugais au milieu de l'Atlantique se trouve sur la dorsale qui sépare l'Europe de l'Amérique.|Géologie
+geo|Les archipels|L'archipel de Stockholm|Près de 30 000 îles et rochers entourent la capitale suédoise. Les habitants y ont des maisons de vacances.|Géographie
+geo|Les grandes routes commerciales|Les caravanes|Des chameaux chargés de marchandises traversaient déserts et montagnes d'Asie centrale, faisant halte dans des caravansérails.|Unesco
+geo|Les grandes routes commerciales|Venise et Gênes|Au Moyen Âge, ces cités italiennes s'enrichissent en servant d'intermédiaires entre l'Orient et l'Europe pour les produits de luxe.|Histoire économique
+geo|Les grandes routes commerciales|Les conteneurs|Inventé en 1956, le conteneur a révolutionné le transport maritime. Plus de 80 % des marchandises voyagent par mer.|CNUCED
+geo|Les grandes routes commerciales|Les nouvelles routes de la soie|La Chine finance depuis 2013 des ports, routes et chemins de fer dans des dizaines de pays.|Belt and Road Initiative
+geo|Les grandes routes commerciales|La route du Nord|La fonte de la banquise ouvre une route maritime le long de la Russie, plus courte entre l'Europe et l'Asie.|Arctic Council
+geo|Les ports|Les portes du monde|Les ports relient la terre et la mer. Les plus grands accueillent chaque jour des centaines de navires.|CNUCED
+geo|Les ports|Shanghai|C'est le premier port à conteneurs du monde, avec plus de 47 millions de conteneurs par an.|World Shipping Council
+geo|Les ports|Rotterdam|Le plus grand port d'Europe, aux Pays-Bas, est en grande partie automatisé.|Port de Rotterdam
+geo|Les ports|Le Havre et Marseille|Ce sont les deux premiers ports français. Marseille est un port depuis sa fondation par les Grecs, il y a 2 600 ans.|Ports de France
+geo|Les ports|Les porte-conteneurs géants|Les plus grands mesurent près de 400 mètres de long et transportent plus de 20 000 conteneurs.|CNUCED
+geo|Les métropoles françaises|Paris|L'agglomération parisienne compte plus de 12 millions d'habitants, soit près d'un Français sur cinq.|INSEE
+geo|Les métropoles françaises|Lyon|Au confluent du Rhône et de la Saône, Lyon est la deuxième agglomération française et une capitale de la gastronomie.|INSEE
+geo|Les métropoles françaises|Marseille|Plus ancienne ville de France, elle est aussi la deuxième commune par sa population.|INSEE
+geo|Les métropoles françaises|Toulouse|La « ville rose », briques obligent, est la capitale européenne de l'aéronautique avec Airbus.|INSEE
+geo|Les métropoles françaises|Lille|Proche de la Belgique, l'ancienne capitale du textile est devenue un carrefour européen grâce au TGV et à l'Eurostar.|INSEE
+geo|Les pays les plus grands|La Russie|C'est le plus grand pays du monde, avec 17 millions de km², sur onze fuseaux horaires.|Nations unies
+geo|Les pays les plus grands|Le Canada|Deuxième par la superficie, il possède le plus long littoral du monde.|Statistique Canada
+geo|Les pays les plus grands|La Chine et les États-Unis|Ils ont une superficie proche, autour de 9,5 millions de km². Le classement dépend de la façon de compter les eaux.|Nations unies
+geo|Les pays les plus grands|Le Brésil|Cinquième pays du monde par la superficie, il occupe près de la moitié de l'Amérique du Sud.|IBGE
+geo|Les pays les plus grands|Grand mais vide|L'Australie est presque aussi grande que les États-Unis, mais compte moins de 30 millions d'habitants.|Australian Bureau of Statistics
+geo|Les pays les plus peuplés|L'Inde dépasse la Chine|En 2023, l'Inde devient le pays le plus peuplé du monde, avec plus de 1,4 milliard d'habitants.|Nations unies, 2023
+geo|Les pays les plus peuplés|La Chine|La population chinoise a commencé à diminuer en 2022, conséquence de la politique de l'enfant unique.|Bureau national des statistiques de Chine
+geo|Les pays les plus peuplés|Le Nigeria|Avec plus de 220 millions d'habitants, c'est le pays le plus peuplé d'Afrique. Sa population pourrait doubler d'ici 2050.|Nations unies
+geo|Les pays les plus peuplés|L'Indonésie|Quatrième pays le plus peuplé, c'est aussi le pays qui compte le plus de musulmans au monde.|Nations unies
+geo|Les pays les plus peuplés|Les densités|Monaco ou Singapour ont plusieurs milliers d'habitants au km². La Mongolie en a deux.|Banque mondiale

@@ -1,0 +1,70 @@
+medecine|Le pancréas|Une glande double|Le pancréas, caché derrière l'estomac, fabrique des sucs digestifs et des hormones qui règlent le sucre dans le sang.|Anatomie
+medecine|Le pancréas|Le glucagon|Quand le sucre sanguin baisse, le pancréas libère une autre hormone, le glucagon, qui pousse le foie à relâcher ses réserves.|Physiologie
+medecine|Le pancréas|Les îlots de Langerhans|En 1869, un étudiant allemand, Paul Langerhans, remarque dans le pancréas de petits amas de cellules différentes. Il ignore leur rôle.|P. Langerhans, 1869
+medecine|Le pancréas|Les enzymes digestives|Le pancréas déverse chaque jour environ un litre et demi de suc qui digère graisses, sucres et protéines.|Physiologie
+medecine|Le pancréas|La pancréatite|Une inflammation du pancréas, souvent liée à l'alcool ou aux calculs biliaires, provoque une douleur intense.|Assurance maladie
+medecine|La thyroïde|Le papillon du cou|La thyroïde, en forme de papillon à la base du cou, produit des hormones qui règlent la vitesse du métabolisme.|Anatomie
+medecine|La thyroïde|Trop ou pas assez|Trop d'hormones accélère tout : cœur rapide, amaigrissement. Pas assez ralentit : fatigue, frilosité, prise de poids.|Assurance maladie
+medecine|La thyroïde|L'iode|La thyroïde a besoin d'iode. Pour éviter les carences, on ajoute de l'iode au sel de table dans de nombreux pays.|OMS
+medecine|La thyroïde|Le goitre|Une carence en iode fait grossir la thyroïde. Ce gonflement du cou était fréquent autrefois dans les Alpes.|Histoire de la médecine
+medecine|La thyroïde|Les comprimés d'iode|En cas d'accident nucléaire, avaler de l'iode stable sature la thyroïde et l'empêche de fixer l'iode radioactif.|ASN
+medecine|Les poumons|Deux éponges|Les poumons contiennent environ 300 millions de petits sacs d'air, les alvéoles, où l'oxygène passe dans le sang.|Physiologie
+medecine|Les poumons|Une surface géante|Dépliées, les alvéoles couvriraient environ 70 m², la surface d'un petit appartement.|Physiologie
+medecine|Les poumons|Le poumon gauche plus petit|Le poumon gauche a deux lobes, le droit trois : il laisse de la place au cœur.|Anatomie
+medecine|Les poumons|L'asthme|Lors d'une crise, les bronches se resserrent et l'air passe mal. Des inhalateurs les dilatent en quelques minutes.|Assurance maladie
+medecine|Les poumons|La pollution de l'air|Les particules fines pénètrent jusqu'aux alvéoles. En France, elles causeraient environ 40 000 décès par an.|Santé publique France
+medecine|Les muscles|Plus de 600 muscles|Le corps compte plus de 600 muscles, qui représentent environ 40 % du poids chez l'adulte.|Anatomie
+medecine|Les muscles|Muscles volontaires ou non|On commande les muscles des bras et des jambes. Le cœur, l'intestin ou les vaisseaux, eux, se contractent sans qu'on y pense.|Physiologie
+medecine|Les muscles|Le muscle le plus fort|Rapporté à sa taille, le masséter, qui ferme la mâchoire, est l'un des muscles les plus puissants : il serre les molaires avec une force de plusieurs dizaines de kilos.|Anatomie
+medecine|Les muscles|Les crampes|Un muscle se contracte soudain sans se relâcher. Étirer doucement le muscle aide à la faire passer.|Assurance maladie
+medecine|Les muscles|Perdre ses muscles|Après 30 ans, on perd lentement de la masse musculaire. L'activité physique freine fortement cette perte.|Inserm
+medecine|Le squelette|Le fémur|L'os de la cuisse est le plus long et le plus solide du corps. Il supporte des forces de plusieurs fois le poids du corps quand on court.|Anatomie
+medecine|Le squelette|L'os vivant|L'os est un tissu vivant, qui se renouvelle entièrement en une dizaine d'années.|Physiologie
+medecine|Le squelette|Le don de moelle|Pour soigner certaines leucémies, on greffe la moelle d'un donneur compatible. En France, on peut s'inscrire comme donneur entre 18 et 35 ans.|Agence de la biomédecine
+medecine|Le squelette|L'ostéoporose|Avec l'âge, les os deviennent poreux et fragiles. Les femmes après la ménopause sont les plus touchées.|Inserm
+medecine|Le squelette|La fracture qui se répare|Un os cassé, bien immobilisé, se ressoude en quelques semaines grâce à un cal osseux.|Assurance maladie
+medecine|Les ongles et cheveux|De la kératine|Ongles et cheveux sont faits de kératine, une protéine aussi présente dans les cornes et les plumes.|Biologie
+medecine|Les ongles et cheveux|Pousser|Les cheveux poussent d'environ 1 cm par mois, les ongles des mains de 3 mm.|Dermatologie
+medecine|Les ongles et cheveux|Les cheveux blancs|Avec l'âge, les cellules qui colorent les cheveux s'épuisent. Le stress pourrait accélérer le processus.|Nature, 2020
+medecine|Les ongles et cheveux|Le mythe de la mort|Après la mort, les ongles et cheveux semblent pousser car la peau se rétracte. Ils ne grandissent plus.|Médecine légale
+medecine|Les ongles et cheveux|Les ongles révèlent|Des taches, stries ou changements de couleur des ongles peuvent signaler un problème de santé.|Dermatologie
+medecine|La vitamine D|Une hormone déguisée|Fabriquée par la peau puis transformée par le foie et les reins, la vitamine D agit en fait comme une hormone dans tout le corps.|Inserm
+medecine|La vitamine D|Le rachitisme|Sans vitamine D, les os des enfants se déforment. C'était fréquent dans les villes enfumées du XIXe siècle.|Histoire de la médecine
+medecine|La vitamine D|L'hiver|En hiver, en France, le soleil est trop bas pour en produire assez. Beaucoup de gens en manquent.|ANSES
+medecine|La vitamine D|Dans l'assiette|Les poissons gras comme le saumon ou la sardine en contiennent, ainsi que l'huile de foie de morue.|ANSES
+medecine|La vitamine D|Les gouttes des bébés|En France, on donne de la vitamine D aux nourrissons pour protéger la croissance de leurs os.|Société française de pédiatrie
+medecine|Le cholestérol|Pas que mauvais|Le cholestérol est indispensable : il entre dans les membranes des cellules et sert à fabriquer des hormones.|Physiologie
+medecine|Le cholestérol|Bon et mauvais|Le LDL dépose le cholestérol dans les artères, le HDL le ramène vers le foie. On parle de mauvais et de bon cholestérol.|Fédération française de cardiologie
+medecine|Le cholestérol|Les plaques|L'excès de LDL forme des plaques qui rétrécissent les artères et peuvent provoquer un infarctus.|Fédération française de cardiologie
+medecine|Le cholestérol|Fabriqué surtout par le foie|Environ trois quarts du cholestérol viennent du foie, le reste de l'alimentation.|Physiologie
+medecine|Le cholestérol|Les statines|Ces médicaments réduisent la production de cholestérol par le foie. Ils sont parmi les plus prescrits au monde.|ANSM
+medecine|L'anesthésie|Opérer sans douleur|Avant l'anesthésie, les opérations se faisaient à vif. Les chirurgiens devaient être très rapides.|Histoire de la médecine
+medecine|L'anesthésie|Le chloroforme|En 1853, la reine Victoria accouche sous chloroforme. Ce soutien royal rend l'anesthésie respectable en Angleterre.|Histoire de la médecine
+medecine|L'anesthésie|Générale ou locale|L'anesthésie générale endort tout le corps. L'anesthésie locale n'insensibilise qu'une partie.|SFAR
+medecine|L'anesthésie|La péridurale|Une injection près de la moelle épinière bloque la douleur de l'accouchement tout en laissant la mère consciente.|SFAR
+medecine|L'anesthésie|Toujours un mystère|On sait endormir les patients, mais on ne comprend pas encore entièrement comment les anesthésiants suppriment la conscience.|Neurosciences
+medecine|Les virus célèbres|La rougeole|Très contagieuse, la rougeole revient quand la vaccination recule. Une personne malade peut en infecter une quinzaine d'autres.|OMS
+medecine|Les virus célèbres|La rage|Mortelle une fois les symptômes déclarés, la rage peut être évitée par un vaccin après la morsure. Pasteur l'a testé en 1885.|Institut Pasteur
+medecine|Les virus célèbres|Le VIH|Découvert en 1983 à l'Institut Pasteur, il attaque le système immunitaire. Les traitements permettent aujourd'hui de vivre normalement.|Institut Pasteur
+medecine|Les virus célèbres|Ebola|Ce virus très mortel provoque des épidémies en Afrique. Un vaccin efficace existe depuis 2019.|OMS
+medecine|Les virus célèbres|Le Covid-19|Apparu fin 2019, le SARS-CoV-2 provoque une pandémie mondiale. Des vaccins sont mis au point en moins d'un an.|OMS
+medecine|La nutrition des enfants|Le lait maternel|L'OMS recommande l'allaitement exclusif pendant six mois. Le lait maternel transmet aussi des anticorps.|OMS
+medecine|La nutrition des enfants|La diversification|Vers 4 à 6 mois, on introduit progressivement d'autres aliments. Introduire tôt les allergènes réduirait les allergies.|Santé publique France
+medecine|La nutrition des enfants|Le petit déjeuner|Il apporte l'énergie pour la matinée. Mais un enfant qui n'a pas faim le matin ne doit pas être forcé.|Santé publique France
+medecine|La nutrition des enfants|Goûter dix fois|Un enfant peut avoir besoin de goûter un aliment une dizaine de fois avant de l'accepter.|Inrae
+medecine|La nutrition des enfants|Les boissons sucrées|Un soda de 33 cl contient environ 7 morceaux de sucre. L'OMS conseille de limiter fortement ces boissons chez l'enfant.|OMS
+medecine|Les vertiges|La tête qui tourne|Le vertige donne l'impression que tout tourne autour de soi. Il vient souvent de l'oreille interne.|Assurance maladie
+medecine|Les vertiges|Les yeux et l'équilibre|Fermer les yeux sur un pied est bien plus difficile : le cerveau croise la vue, l'oreille interne et les sensations des pieds.|Physiologie
+medecine|Les vertiges|Les cristaux déplacés|De petits cristaux de l'oreille interne peuvent se déplacer et provoquer des vertiges brefs. Une manœuvre simple les remet en place.|Société française d'ORL
+medecine|Les vertiges|Le mal des transports|Les yeux et l'oreille interne envoient des informations contradictoires au cerveau, qui réagit par des nausées.|Physiologie
+medecine|Les vertiges|La peur du vide|Le vertige en hauteur n'est pas un vertige médical : c'est une peur, liée à la perception du vide.|Psychologie
+medecine|L'hygiène|Semmelweis|En 1847, ce médecin hongrois montre que se laver les mains réduit fortement la mortalité des accouchées. On se moque de lui.|Histoire de la médecine
+medecine|L'hygiène|Le lavage des mains|Se laver les mains avec du savon pendant 30 secondes élimine la plupart des microbes.|OMS
+medecine|L'hygiène|Le gel hydroalcoolique|Inventé dans les années 1990 et popularisé à Genève, il a réduit les infections à l'hôpital.|Hôpitaux universitaires de Genève
+medecine|L'hygiène|L'eau potable|L'eau propre et les égouts ont sauvé plus de vies que presque tous les médicaments.|OMS
+medecine|L'hygiène|Trop propre ?|Selon l'hypothèse hygiéniste, un manque d'exposition aux microbes dans l'enfance favoriserait certaines allergies.|D. Strachan, 1989
+medecine|Le hoquet|Hic !|Le bruit vient des cordes vocales qui se ferment brutalement, une fraction de seconde après que le diaphragme a aspiré de l'air.|Physiologie
+medecine|Le hoquet|Ce qui le déclenche|Manger trop vite, avaler une boisson gazeuse ou rire aux éclats peut irriter les nerfs du diaphragme et lancer une crise.|Physiologie
+medecine|Le hoquet|Les bébés hoquettent|Les fœtus ont le hoquet dans le ventre de leur mère. Ce réflexe pourrait aider à entraîner la respiration.|Physiologie
+medecine|Le hoquet|Les remèdes|Retenir sa respiration, boire de l'eau froide : la plupart des remèdes agissent sur le diaphragme ou le nerf vague.|Assurance maladie
+medecine|Le hoquet|Le record|L'Américain Charles Osborne a eu le hoquet pendant 68 ans, de 1922 à 1990.|Guinness World Records

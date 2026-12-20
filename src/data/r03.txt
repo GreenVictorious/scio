@@ -1,0 +1,70 @@
+musique|Chopin|Le poète du piano|Frédéric Chopin (1810-1849), né en Pologne, compose presque uniquement pour le piano. Il s'installe à Paris à 21 ans.|Institut Chopin
+musique|Chopin|Les nocturnes|Ces pièces rêveuses, chantantes comme des airs d'opéra, évoquent l'atmosphère de la nuit.|Histoire de la musique
+musique|Chopin|Le rubato|Chopin conseillait de jouer la mélodie avec souplesse, en avance ou en retard, pendant que la main gauche garde le tempo.|Histoire de la musique
+musique|Chopin|George Sand|Il vit près de dix ans avec la romancière George Sand, notamment à Majorque et à Nohant, où il compose beaucoup.|Maison de George Sand
+musique|Chopin|Le cœur à Varsovie|Mort à Paris à 39 ans, il est enterré au Père-Lachaise. Mais son cœur a été rapporté à Varsovie, selon son souhait.|Institut Chopin
+musique|Vivaldi|Le prêtre roux|Antonio Vivaldi (1678-1741), prêtre aux cheveux roux, enseigne la musique dans un orphelinat de jeunes filles à Venise.|Histoire de la musique
+musique|Vivaldi|Les Quatre Saisons|Ces quatre concertos pour violon décrivent les saisons : chants d'oiseaux, orage d'été, patins sur la glace.|A. Vivaldi, 1725
+musique|Vivaldi|Des sonnets en musique|Chaque concerto des Saisons est accompagné d'un poème qui décrit ce que la musique imite.|A. Vivaldi, 1725
+musique|Vivaldi|Plus de 500 concertos|Vivaldi a composé des centaines de concertos. Stravinsky disait, avec malice, qu'il avait écrit 500 fois le même.|Histoire de la musique
+musique|Vivaldi|Des manuscrits retrouvés|Après sa mort à Vienne, ruiné, Vivaldi tombe dans l'oubli. Des centaines de partitions sont retrouvées dans un collège du Piémont en 1926.|Bibliothèque nationale de Turin
+musique|Debussy|Peindre avec les sons|Claude Debussy (1862-1918) cherche des sonorités nouvelles, comme les peintres impressionnistes cherchaient la lumière.|Histoire de la musique
+musique|Debussy|Clair de lune|Cette pièce pour piano, au toucher délicat, est l'une des plus célèbres du répertoire.|C. Debussy, 1905
+musique|Debussy|Le gamelan de 1889|À l'Exposition universelle, Debussy découvre un orchestre javanais. Ses sonorités le marquent pour toujours.|Exposition universelle, 1889
+musique|Debussy|La Mer|Dans cette œuvre pour orchestre, Debussy évoque les vagues, le vent et les reflets de l'eau.|C. Debussy, 1905
+musique|Debussy|Libérer l'harmonie|Debussy enchaîne des accords sans les résoudre selon les règles. Il ouvre la voie à la musique du XXe siècle.|Histoire de la musique
+musique|Ravel|L'horloger suisse|Maurice Ravel (1875-1937) était si précis que Stravinsky le surnommait « le plus parfait des horlogers suisses ».|Histoire de la musique
+musique|Ravel|Le Boléro|Un même thème répété 18 fois, avec un crescendo continu. Ravel le considérait comme une simple expérience d'orchestre.|M. Ravel, 1928
+musique|Ravel|Le concerto pour la main gauche|Ravel l'écrit pour un pianiste qui avait perdu le bras droit pendant la Première Guerre mondiale.|M. Ravel, 1930
+musique|Ravel|L'Enfant et les Sortilèges|Dans cet opéra, les objets et les animaux maltraités par un enfant prennent vie pour se venger.|M. Ravel, 1925
+musique|Ravel|Ravel en Amérique|En 1928, Ravel fait une tournée triomphale aux États-Unis. Il fréquente les clubs de Harlem et rencontre Gershwin.|Histoire de la musique
+musique|Piaf|La môme|Édith Piaf (1915-1963) grandit dans la misère et chante dans la rue. Un patron de cabaret la surnomme « la môme Piaf ».|Histoire de la chanson
+musique|Piaf|La Vie en rose|Écrite par Piaf en 1945, la chanson devient un symbole de la France dans le monde entier.|É. Piaf, 1946
+musique|Piaf|Une voix immense|Petite femme d'1,47 m, Piaf possédait une voix puissante et vibrante qui remplissait les plus grandes salles.|Histoire de la chanson
+musique|Piaf|Non, je ne regrette rien|En 1960, cette chanson la relance, alors que sa santé est fragile.|É. Piaf, 1960
+musique|Piaf|Des funérailles géantes|À sa mort en 1963, des dizaines de milliers de personnes suivent son cortège jusqu'au Père-Lachaise.|Histoire de la chanson
+musique|Brassens|Le poète à la guitare|Georges Brassens (1921-1981) chante ses textes avec une guitare, une contrebasse et sa moustache.|Histoire de la chanson
+musique|Brassens|Un anarchiste tendre|Ses chansons se moquent des gendarmes, des curés et des bien-pensants, avec humour et tendresse.|Histoire de la chanson
+musique|Brassens|Mettre les poètes en musique|Il a chanté Villon, Hugo, Aragon et Paul Fort, faisant découvrir la poésie à des millions de gens.|Histoire de la chanson
+musique|Brassens|Le grand prix de poésie|En 1967, l'Académie française lui décerne son grand prix de poésie.|Académie française, 1967
+musique|Brassens|La Mauvaise Réputation|Sa chanson de 1952, longtemps interdite à la radio, est devenue l'un des hymnes de la liberté d'esprit.|G. Brassens, 1952
+musique|Les Rolling Stones|Les mauvais garçons|Formés à Londres en 1962, les Rolling Stones se présentent en rebelles face aux gentils Beatles.|Histoire du rock
+musique|Les Rolling Stones|Satisfaction|En 1965, le riff de guitare de « Satisfaction » devient l'un des plus célèbres du rock.|Rolling Stones, 1965
+musique|Les Rolling Stones|La langue|Leur logo, une bouche tirant la langue, a été dessiné en 1970 par un étudiant en art pour 50 livres.|Victoria and Albert Museum
+musique|Les Rolling Stones|Une longévité record|Mick Jagger et Keith Richards jouent encore ensemble plus de soixante ans après leurs débuts.|Histoire du rock
+musique|Les Rolling Stones|Le nom|Le groupe tire son nom d'une chanson de Muddy Waters. Le blues américain était leur modèle.|Histoire du rock
+musique|Michael Jackson|Un enfant star|À 11 ans, Michael Jackson chante avec ses frères dans les Jackson Five, qui enchaînent les tubes.|Histoire de la pop
+musique|Michael Jackson|Thriller|Sorti en 1982, « Thriller » est l'album le plus vendu de l'histoire, avec environ 70 millions d'exemplaires.|Guinness World Records
+musique|Michael Jackson|Le moonwalk|En 1983, à la télévision, il glisse en arrière comme s'il marchait sur la Lune. Le pas devient légendaire.|Motown 25, 1983
+musique|Michael Jackson|Les clips|Ses clips, comme celui de « Thriller », sont de vrais courts métrages et changent la façon de vendre la musique.|Histoire de la pop
+musique|Michael Jackson|Le roi de la pop|Ce surnom lui reste, malgré les controverses qui ont entouré sa vie.|Histoire de la pop
+musique|La musique africaine|Un continent de rythmes|L'Afrique compte une immense variété de musiques, souvent liées à la danse et aux cérémonies.|Musiques du monde
+musique|La musique africaine|Les maîtres de la parole|En Afrique de l'Ouest, des familles de musiciens transmettent de génération en génération l'histoire des royaumes et des lignées, en chantant.|Musiques du monde
+musique|La musique africaine|La kora|Cette harpe-luth à 21 cordes, faite d'une calebasse, accompagne les griots du Mali et du Sénégal.|Musiques du monde
+musique|La musique africaine|Fela Kuti|Le Nigérian Fela Kuti invente l'afrobeat, mêlant jazz, funk et rythmes yoruba, avec des textes politiques.|Histoire de la musique
+musique|La musique africaine|L'afrobeats|Venue du Nigeria et du Ghana, cette pop moderne conquiert le monde dans les années 2010, avec Burna Boy ou Wizkid.|Histoire de la musique
+musique|La musique indienne|Les ragas|Un raga est un cadre mélodique associé à un moment de la journée ou à une émotion. Le musicien improvise à l'intérieur.|Musiques du monde
+musique|La musique indienne|Cordes sympathiques|Le sitar a des cordes qu'on ne touche pas : elles vibrent seules quand on joue les autres, et créent un son scintillant.|Musiques du monde
+musique|La musique indienne|Ravi Shankar|Ce maître du sitar a fait découvrir la musique indienne à l'Occident, notamment à George Harrison des Beatles.|Histoire de la musique
+musique|La musique indienne|Les tablas|Ces deux tambours permettent des rythmes d'une grande complexité. Chaque son a un nom qu'on apprend en le récitant.|Musiques du monde
+musique|La musique indienne|Les chanteurs de l'ombre|Dans les films indiens, les acteurs chantent en play-back. Lata Mangeshkar a ainsi prêté sa voix à des milliers de chansons.|Cinéma indien
+musique|La musique brésilienne|La samba|Née à Rio de Janeiro au début du XXe siècle, elle est le cœur du carnaval, avec ses écoles de samba.|Musiques du monde
+musique|La musique brésilienne|João Gilberto|Ce guitariste invente à la fin des années 1950 une façon de chanter à voix basse, presque murmurée, sur une guitare syncopée.|Histoire de la musique
+musique|La musique brésilienne|The Girl from Ipanema|Composée par Antônio Carlos Jobim, cette chanson est l'une des plus enregistrées au monde.|A. C. Jobim, 1962
+musique|La musique brésilienne|Le tropicalisme|À la fin des années 1960, Caetano Veloso et Gilberto Gil mêlent rock et traditions brésiliennes, défiant la dictature.|Histoire de la musique
+musique|La musique brésilienne|Le berimbau|Cet arc musical à une corde accompagne la capoeira, art martial dansé hérité des esclaves africains.|Musiques du monde
+musique|La musique celtique|Les terres celtes|Irlande, Écosse, Bretagne, Galice : ces régions partagent des traditions musicales vivantes.|Musiques du monde
+musique|La musique celtique|La cornemuse|Un sac d'air alimente plusieurs tuyaux, dont des bourdons qui tiennent une note continue.|Musiques du monde
+musique|La musique celtique|Le fest-noz|En Bretagne, ces fêtes de nuit rassemblent des centaines de danseurs. Le fest-noz est inscrit à l'Unesco depuis 2012.|Unesco, 2012
+musique|La musique celtique|Les sessions irlandaises|Dans les pubs irlandais, des musiciens se retrouvent et jouent ensemble des airs traditionnels, sans partition.|Musiques du monde
+musique|La musique celtique|Alan Stivell|Ce harpiste breton a relancé la harpe celtique et popularisé la musique bretonne dans les années 1970.|Histoire de la musique
+musique|La musique et le corps|Taper du pied|Le rythme pousse spontanément à bouger. Même les bébés bougent en rythme sur la musique.|M. Zentner, 2010
+musique|La musique et le corps|Des frissons musicaux|Certains passages musicaux, une montée ou une voix qui surgit, donnent des frissons. Le cerveau libère alors de la dopamine.|V. Salimpoor, 2011
+musique|La musique et le corps|Le cœur en musique|Une musique rapide peut accélérer le cœur et la respiration, une musique lente les apaiser.|L. Bernardi, 2006
+musique|La musique et le corps|Courir en musique|Une musique entraînante rend l'effort plus agréable et aide à garder un rythme régulier.|C. Karageorghis
+musique|La musique et le corps|Musicothérapie|La musique aide à soulager la douleur et l'anxiété, et à réveiller des souvenirs chez des malades d'Alzheimer.|Inserm
+musique|Les records musicaux|La chanson la plus reprise|« Yesterday » des Beatles aurait été reprise par plus de 2 000 artistes.|Guinness World Records
+musique|Les records musicaux|Le plus long concert|L'œuvre « Organ²/ASLSP » de John Cage, jouée dans une église allemande, doit durer 639 ans, jusqu'en 2640.|Projet John Cage d'Halberstadt
+musique|Les records musicaux|Le plus grand public|Le concert de Rod Stewart sur la plage de Copacabana en 1994 aurait réuni environ 3,5 millions de personnes.|Guinness World Records
+musique|Les records musicaux|4'33''|Dans cette œuvre de John Cage, le pianiste ne joue aucune note pendant 4 minutes 33. La musique, ce sont les bruits de la salle.|J. Cage, 1952
+musique|Les records musicaux|Le disque le plus vendu|Le single « White Christmas » de Bing Crosby se serait vendu à plus de 50 millions d'exemplaires.|Guinness World Records

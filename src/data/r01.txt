@@ -1,0 +1,70 @@
+langage|Les homonymes|Même son, sens différent|Les homonymes se prononcent pareil mais n'ont pas le même sens : verre, vers, vert, ver et vair.|Grammaire française
+langage|Les homonymes|Homophones et homographes|Les homophones ont le même son (sang, cent). Les homographes ont la même écriture (un avocat, le fruit ou le juriste).|Grammaire française
+langage|Les homonymes|La pantoufle de Cendrillon|On débat depuis longtemps : était-elle de « verre » ou de « vair », une fourrure ? Perrault a bien écrit « verre ».|C. Perrault, 1697
+langage|Les homonymes|Les calembours|Les homonymes nourrissent les jeux de mots : « Mieux vaut être ivre de vin que de vers », pour un poète.|Jeux de langage
+langage|Les homonymes|Le contexte décide|Malgré tous ces homonymes, on se comprend car la phrase et la situation indiquent le bon sens.|Linguistique
+langage|Les synonymes|Des mots presque pareils|Les synonymes ont un sens proche : maison, demeure, logis. Mais ils ne sont presque jamais parfaitement interchangeables.|Linguistique
+langage|Les synonymes|Les nuances|« Bâtir » et « construire » sont proches, mais « bâtir » sonne plus noble. Chaque synonyme a sa couleur.|Linguistique
+langage|Les synonymes|Les registres|Voiture, automobile, bagnole : même objet, mais trois niveaux de langue différents.|Linguistique
+langage|Les synonymes|Les dictionnaires des synonymes|Ils aident à éviter les répétitions et à trouver le mot juste, au plus près de sa pensée.|Lexicographie
+langage|Les synonymes|Les antonymes|Les antonymes expriment l'opposé : grand et petit, ouvrir et fermer. Ils aident à préciser le sens.|Linguistique
+langage|Les verbes|Le cœur de la phrase|Le verbe exprime une action ou un état. Il change de forme selon la personne et le temps.|Grammaire française
+langage|Les verbes|Trois groupes|En français, on classe les verbes en trois groupes : -er comme chanter, -ir comme finir, et les irréguliers.|Grammaire française
+langage|Les verbes|Les nouveaux verbes en -er|Presque tous les verbes inventés finissent en -er : googler, liker, scroller. C'est le groupe le plus simple à conjuguer.|Linguistique
+langage|Les verbes|Les verbes irréguliers|Être, avoir, aller, faire : les verbes les plus utilisés sont souvent les plus irréguliers. L'usage fréquent préserve les formes anciennes.|Linguistique historique
+langage|Les verbes|Le passé simple|On l'utilise surtout à l'écrit, dans les récits. À l'oral, il a presque disparu au profit du passé composé.|Grammaire française
+langage|Les temps et les modes|Situer dans le temps|Les temps du verbe situent l'action : passé, présent, futur. Le français en compte de nombreux.|Grammaire française
+langage|Les temps et les modes|L'imparfait et le passé composé|L'imparfait décrit un décor ou une habitude ; le passé composé raconte un événement ponctuel.|Grammaire française
+langage|Les temps et les modes|Le subjonctif|Il exprime le souhait, le doute ou l'obligation : « il faut que tu viennes ». Il est bien vivant à l'oral.|Grammaire française
+langage|Les temps et les modes|Le conditionnel|Il exprime une hypothèse ou une politesse : « je voudrais un café ». Les journalistes l'utilisent pour une info non confirmée.|Grammaire française
+langage|Les temps et les modes|Le futur proche|« Je vais partir » remplace de plus en plus « je partirai » dans la conversation.|Linguistique
+langage|Le genre des mots|Masculin ou féminin|En français, chaque nom a un genre, même les objets. Une table est féminine, un bureau masculin, sans raison logique.|Grammaire française
+langage|Le genre des mots|Les pièges|On dit « un pétale », « une oasis », « un tentacule », « une espèce ». Beaucoup de gens hésitent.|Grammaire française
+langage|Le genre des mots|Des genres qui changent|« Amour », « délice » et « orgue » sont masculins au singulier mais souvent féminins au pluriel en langue soutenue.|Grammaire française
+langage|Le genre des mots|D'autres langues|L'allemand a trois genres, avec le neutre. L'anglais n'en a presque plus. Le finnois n'en a pas du tout.|Linguistique comparée
+langage|Le genre des mots|Le soleil et la lune|En français, le soleil est masculin et la lune féminine. En allemand, c'est l'inverse.|Linguistique comparée
+langage|Les accords|Accorder les mots|En français, adjectifs et participes s'accordent avec le nom : un chat noir, des chattes noires.|Grammaire française
+langage|Les accords|Le participe passé avec avoir|Il s'accorde avec le complément d'objet s'il est placé avant : « les pommes que j'ai mangées ».|Grammaire française
+langage|Les accords|La règle de proximité|Autrefois, on accordait parfois avec le nom le plus proche : « les jours et les nuits entières ». Certains proposent de la rétablir.|E. Viennot, 2014
+langage|Les accords|Le masculin l'emporte|Cette règle s'est imposée au XVIIe siècle. Un grammairien jugeait alors le masculin « plus noble ».|Abbé Bouhours, 1675
+langage|Les accords|Des accords à l'oreille|Beaucoup d'accords ne s'entendent pas à l'oral : « il mange » et « ils mangent » se prononcent pareil.|Linguistique
+langage|Les pronoms|Remplacer le nom|Les pronoms évitent les répétitions : « Marie arrive. Elle est en retard. »|Grammaire française
+langage|Les pronoms|Le « on » polyvalent|« On » peut vouloir dire « nous », « quelqu'un » ou « les gens ». À l'oral, il remplace souvent « nous ».|Linguistique
+langage|Les pronoms|Tu ou vous ?|Le vouvoiement marque le respect ou la distance. L'anglais a perdu cette distinction, le français la garde.|Sociolinguistique
+langage|Les pronoms|« En » et « y »|Ces petits pronoms sont redoutables pour les étrangers : « j'en veux », « j'y vais ».|Didactique du français
+langage|Les pronoms|« Iel »|Ce pronom, mêlant « il » et « elle », est apparu pour désigner une personne sans préciser son genre. Le Robert l'a ajouté en 2021.|Le Robert, 2021
+langage|La phrase|Sujet, verbe, complément|La phrase de base en français suit l'ordre sujet, verbe, complément : « Le chat mange la souris ».|Grammaire française
+langage|La phrase|D'autres ordres|Le japonais et le turc mettent le verbe à la fin : « le chat la souris mange ».|Linguistique comparée
+langage|La phrase|Les phrases longues|Proust a écrit des phrases de plusieurs centaines de mots. La plus longue d'« À la recherche du temps perdu » en compte plus de 800.|M. Proust
+langage|La phrase|La phrase nominale|Sans verbe, une phrase peut tout dire : « Défense de fumer », « Quel temps ! ».|Grammaire française
+langage|La phrase|La phrase la plus courte|« Va ! » est une phrase complète. Un seul mot peut porter tout un ordre.|Grammaire française
+langage|La négation|Ne… pas|En français, la négation se fait en deux morceaux autour du verbe : « je ne sais pas ».|Grammaire française
+langage|La négation|Un ancien « pas »|À l'origine, « pas » renforçait la négation, comme « je ne marche pas d'un pas ». Il est devenu indispensable.|Linguistique historique
+langage|La négation|Le « ne » qui disparaît|À l'oral, on supprime souvent le « ne » : « je sais pas ». C'est peut-être l'avenir de la langue.|Linguistique
+langage|La négation|Le ne explétif|« Je crains qu'il ne pleuve » ne signifie pas qu'il ne pleuvra pas. Ce « ne » n'est pas négatif.|Grammaire française
+langage|La négation|La double négation|En français standard, deux négations ne s'annulent pas toujours : « personne n'est venu » est une seule négation.|Grammaire française
+langage|Les questions|Trois façons de demander|« Tu viens ? », « Est-ce que tu viens ? », « Viens-tu ? » : trois registres pour une même question.|Grammaire française
+langage|Les questions|L'intonation|À l'oral, une phrase devient question simplement en faisant monter la voix à la fin.|Phonétique
+langage|Les questions|Le point d'interrogation|Il serait né de l'abréviation latine « qo », pour « quaestio », dont le q s'est enroulé au-dessus du o.|Histoire de l'écriture
+langage|Les questions|L'espagnol à l'envers|En espagnol, on ouvre une question par un point d'interrogation à l'envers : « ¿Vienes? ».|Real Academia Española
+langage|Les questions|Les questions rhétoriques|« Qui n'a jamais rêvé de voler ? » n'attend pas de réponse : c'est une façon d'affirmer.|Rhétorique
+langage|L'oral et l'écrit|Deux langues différentes|On n'écrit pas comme on parle. L'oral se sert d'hésitations, de répétitions et d'intonations que l'écrit n'a pas.|Linguistique
+langage|L'oral et l'écrit|Les liaisons|Dans « les amis », on prononce le s. Certaines liaisons sont obligatoires, d'autres interdites, d'autres facultatives.|Phonétique
+langage|L'oral et l'écrit|Les lettres muettes|Beaucoup de lettres françaises ne se prononcent pas : le t de « chat », le s de « tapis ».|Orthographe
+langage|L'oral et l'écrit|L'écrit des SMS|L'écriture des messages se rapproche de l'oral : abréviations, phrases courtes, émojis à la place du ton.|Linguistique
+langage|L'oral et l'écrit|La lecture à voix haute|Pendant des siècles, on lisait à voix haute. Saint Augustin s'étonnait de voir un évêque lire en silence.|Saint Augustin, Confessions
+langage|Les noms de lieux|Raconter l'histoire|Les noms de lieux, ou toponymes, gardent la trace des peuples passés : celtes, latins, germaniques.|Toponymie
+langage|Les noms de lieux|Les villes gauloises|Paris vient des Parisii, une tribu gauloise. Beaucoup de villes portent le nom d'un ancien peuple.|Toponymie
+langage|Les noms de lieux|Les « -ac » et « -y »|Les noms en -ac au sud et en -y au nord viennent souvent du même suffixe gallo-romain, signifiant « domaine de ».|Toponymie
+langage|Les noms de lieux|Les noms d'arbres|Chênaie, Fresnes, Le Verger : beaucoup de lieux tirent leur nom de la végétation.|Toponymie
+langage|Les noms de lieux|Le plus long nom|Un village gallois porte un nom de 58 lettres : Llanfairpwllgwyngyll…, qu'on abrège heureusement.|Toponymie
+langage|Les prénoms|Une histoire de modes|Les prénoms suivent des modes. Ceux des grands-parents reviennent souvent avec les arrière-petits-enfants.|INSEE
+langage|Les prénoms|Le sens des prénoms|Pierre signifie « rocher », Sophie « sagesse », Philippe « qui aime les chevaux ».|Onomastique
+langage|Les prénoms|Le calendrier des saints|Longtemps, on choisissait en France un prénom parmi les saints. La liberté de choix totale date de 1993.|Loi du 8 janvier 1993
+langage|Les prénoms|Les prénoms refusés|Un juge peut refuser un prénom contraire à l'intérêt de l'enfant, comme « Nutella » en 2015.|Tribunal de Valenciennes, 2015
+langage|Les prénoms|Le prénom et l'avenir|Des études montrent que des CV identiques reçoivent moins de réponses selon le prénom. C'est une discrimination.|DARES, 2016
+langage|Les néologismes célèbres|Des mots inventés par des écrivains|Certains auteurs ont créé des mots qui sont restés : Rabelais nous a donné « pantagruélique ».|F. Rabelais
+langage|Les néologismes célèbres|Bovarysme|Le philosophe Jules de Gaultier forge en 1892 ce mot, tiré de l'héroïne de Flaubert, pour désigner le fait de rêver une vie autre que la sienne.|J. de Gaultier, 1892
+langage|Les néologismes célèbres|Utopie|Thomas More invente en 1516 ce mot à partir du grec : « le lieu de nulle part ».|T. More, 1516
+langage|Les néologismes célèbres|Courriel|Le mot « courriel » a été proposé au Québec dans les années 1990 pour remplacer « e-mail ».|Office québécois de la langue française
+langage|Les néologismes célèbres|Sérendipité|L'écrivain Horace Walpole invente en 1754 ce mot pour désigner une découverte faite par hasard.|H. Walpole, 1754

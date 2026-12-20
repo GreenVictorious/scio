@@ -1,0 +1,70 @@
+mytho|Achille|Presque invulnérable|Sa mère, la nymphe Thétis, plonge le bébé Achille dans le Styx pour le rendre invulnérable. Seul le talon par lequel elle le tient reste fragile.|Stace, Achilléide
+mytho|Achille|Caché parmi les filles|Pour lui éviter la guerre de Troie, Thétis le cache déguisé en jeune fille. Ulysse le démasque par une ruse.|Apollodore, Bibliothèque
+mytho|Achille|Achille se retire|Agamemnon lui ayant pris sa captive Briséis, Achille refuse de combattre. Sans lui, les Grecs subissent défaite sur défaite.|Homère, Iliade
+mytho|Achille|Patrocle|Son ami Patrocle est tué par Hector. Fou de douleur, Achille retourne au combat et tue Hector.|Homère, Iliade
+mytho|Achille|Le talon d'Achille|Pâris, guidé par Apollon, le tue d'une flèche au talon. L'expression désigne aujourd'hui un point faible.|Ovide, Métamorphoses
+mytho|Ulysse le rusé|Le roi d'Ithaque|Ulysse règne sur une petite île grecque. Il est célèbre pour son intelligence plus que pour sa force.|Homère, Odyssée
+mytho|Ulysse le rusé|Le faux fou|Pour éviter la guerre, il fait semblant d'être fou en labourant la plage avec un âne et un bœuf. On pose son fils devant la charrue.|Hygin, Fables
+mytho|Ulysse le rusé|Personne|Face au cyclope Polyphème, Ulysse dit s'appeler « Personne ». Blessé, le géant crie : « Personne me tue ! » et nul ne vient l'aider.|Homère, Odyssée
+mytho|Ulysse le rusé|Le sac des vents|Le dieu Éole offre à Ulysse un sac contenant tous les vents contraires. Ses marins, curieux, l'ouvrent en vue d'Ithaque, et la tempête les renvoie au loin.|Homère, Odyssée
+mytho|Ulysse le rusé|Le mendiant|De retour à Ithaque après vingt ans, il se déguise en mendiant pour surprendre les prétendants qui courtisent sa femme.|Homère, Odyssée
+mytho|Pénélope|L'épouse fidèle|Pendant les vingt ans d'absence d'Ulysse, Pénélope résiste aux prétendants qui veulent l'épouser et prendre le trône.|Homère, Odyssée
+mytho|Pénélope|Le linceul de Laërte|Pénélope promet de se remarier quand elle aura tissé le linceul de son beau-père. Chaque nuit, elle défait en secret le travail du jour.|Homère, Odyssée
+mytho|Pénélope|L'épreuve de l'arc|Elle propose d'épouser celui qui bandera l'arc d'Ulysse et tirera à travers douze haches. Seul Ulysse y parvient.|Homère, Odyssée
+mytho|Pénélope|Le secret du lit|Pour vérifier qu'il s'agit bien d'Ulysse, elle évoque le lit qu'il a taillé dans un olivier enraciné. Lui seul connaît ce secret.|Homère, Odyssée
+mytho|Pénélope|Le travail de Pénélope|L'expression désigne une tâche qui semble ne jamais finir, toujours recommencée.|Expression française
+mytho|Les Amazones|Des femmes guerrières|Selon les Grecs, les Amazones sont un peuple de femmes guerrières vivant aux confins du monde connu.|Hérodote, Histoires
+mytho|Les Amazones|Penthésilée|Leur reine vient au secours de Troie. Achille la tue, puis tombe amoureux d'elle en voyant son visage.|Quintus de Smyrne
+mytho|Les Amazones|La ceinture d'Hippolyte|L'un des travaux d'Héraclès consiste à rapporter la ceinture de la reine des Amazones.|Apollodore, Bibliothèque
+mytho|Les Amazones|Une réalité ?|Des tombes de femmes scythes enterrées avec arcs et flèches suggèrent que le mythe s'inspire de vraies guerrières.|A. Mayor, 2014
+mytho|Les Amazones|Le fleuve Amazone|L'explorateur espagnol Orellana affirme avoir combattu des femmes guerrières en 1542. Il donne leur nom au fleuve.|Histoire des explorations
+mytho|Les centaures|Mi-homme, mi-cheval|Les centaures ont le buste humain et le corps d'un cheval. Ils vivent dans les montagnes de Thessalie.|Mythologie grecque
+mytho|Les centaures|Sauvages et violents|Invités à un mariage, les centaures s'enivrent et tentent d'enlever la mariée. Une grande bataille éclate.|Ovide, Métamorphoses
+mytho|Les centaures|Chiron le sage|Exception parmi eux, le centaure Chiron est savant et bon. Il éduque Achille, Jason et Asclépios.|Mythologie grecque
+mytho|Les centaures|La constellation du Sagittaire|Le Sagittaire est représenté comme un centaure archer.|Astronomie
+mytho|Les centaures|D'où vient le mythe ?|Des peuples qui ne connaissaient pas le cheval auraient pu prendre les premiers cavaliers pour des êtres hybrides.|Histoire des mythes
+mytho|Pandore|La première femme|Pour punir les hommes du vol du feu, Zeus fait façonner Pandore, la première femme, dotée de tous les dons par les dieux.|Hésiode, Théogonie
+mytho|Pandore|Façonnée dans l'argile|Héphaïstos modèle Pandore dans l'argile, Athéna l'habille, Aphrodite la rend désirable et Hermès lui donne la ruse.|Hésiode, Les Travaux et les Jours
+mytho|Pandore|La jarre|À l'origine, Pandore ouvre une grande jarre, et non une boîte. L'erreur vient d'une traduction de la Renaissance.|Érasme
+mytho|Pandore|L'espoir au fond|Quand elle referme la jarre, il ne reste que l'espoir. On débat encore : est-ce un cadeau ou un mal de plus ?|Hésiode, Les Travaux et les Jours
+mytho|Pandore|Ouvrir la boîte de Pandore|L'expression signifie déclencher une suite de problèmes qu'on ne pourra plus arrêter.|Expression française
+mytho|Les Parques|Les fileuses du destin|Les Moires grecques, Parques romaines, sont trois sœurs qui décident de la vie de chaque humain.|Hésiode, Théogonie
+mytho|Les Parques|Trois rôles|Clotho file le fil de la vie, Lachésis le mesure, Atropos le coupe.|Mythologie grecque
+mytho|Les Parques|Même Zeus|Dans certains récits, même Zeus ne peut s'opposer à ce qu'ont décidé les fileuses du destin.|Homère, Iliade
+mytho|Les Parques|Les Nornes nordiques|Les Nordiques ont aussi trois femmes qui tissent le destin au pied de l'arbre du monde.|Edda poétique
+mytho|Les Parques|Ne tenir qu'à un fil|L'expression « sa vie ne tient qu'à un fil » rappelle ce fil que les Parques peuvent couper à tout instant.|Expression française
+mytho|Dionysos|Le dieu du vin|Dionysos, Bacchus chez les Romains, est le dieu du vin, de l'ivresse et de la fête.|Mythologie grecque
+mytho|Dionysos|Né deux fois|Sa mère meurt avant sa naissance. Zeus le coud dans sa cuisse jusqu'au terme : il naît une seconde fois.|Euripide, Les Bacchantes
+mytho|Dionysos|Les Bacchantes|Ses fidèles, des femmes en transe, dansent dans les montagnes et peuvent déchirer un animal à mains nues.|Euripide, Les Bacchantes
+mytho|Dionysos|Le théâtre|Le théâtre grec est né des fêtes en l'honneur de Dionysos, où l'on chantait et jouait des pièces.|Histoire du théâtre
+mytho|Dionysos|Les pirates changés en dauphins|Capturé par des pirates, Dionysos fait pousser de la vigne sur le navire. Les marins sautent à l'eau et deviennent dauphins.|Hymne homérique à Dionysos
+mytho|Hermès|Le messager|Hermès, Mercure chez les Romains, porte les messages des dieux avec ses sandales ailées.|Mythologie grecque
+mytho|Hermès|Le bébé voleur|Le jour de sa naissance, il vole les vaches d'Apollon en les faisant marcher à reculons pour brouiller les traces.|Hymne homérique à Hermès
+mytho|Hermès|L'inventeur de la lyre|Avec une carapace de tortue et des boyaux, il fabrique la première lyre et l'offre à Apollon pour se faire pardonner.|Hymne homérique à Hermès
+mytho|Hermès|Le guide des morts|Il accompagne les âmes des défunts jusqu'aux Enfers.|Mythologie grecque
+mytho|Hermès|Le caducée|Son bâton entouré de deux serpents est souvent confondu avec celui d'Asclépios, symbole de la médecine, qui n'en a qu'un.|Histoire des symboles
+mytho|Poséidon|Le dieu des mers|Frère de Zeus, Poséidon règne sur les océans. Il frappe le sol de son trident pour provoquer les tremblements de terre.|Mythologie grecque
+mytho|Poséidon|La dispute pour Athènes|Poséidon et Athéna veulent la ville. Il offre une source salée, elle un olivier. Les habitants choisissent Athéna.|Hérodote
+mytho|Poséidon|Le père des chevaux|Poséidon aurait créé le cheval. On lui sacrifiait parfois des chevaux en les noyant.|Mythologie grecque
+mytho|Poséidon|La colère contre Ulysse|Parce qu'Ulysse a aveuglé son fils, le cyclope, Poséidon l'empêche de rentrer chez lui pendant dix ans.|Homère, Odyssée
+mytho|Poséidon|Neptune|Chez les Romains, il devient Neptune, qui a donné son nom à la huitième planète.|Mythologie romaine
+mytho|Héra|La reine des dieux|Épouse et sœur de Zeus, Héra protège le mariage et les femmes mariées.|Mythologie grecque
+mytho|Héra|La jalouse|Les infidélités de Zeus provoquent sa colère. Elle persécute ses maîtresses et leurs enfants, comme Héraclès.|Mythologie grecque
+mytho|Héra|Le lait d'Héra|Selon un mythe, du lait jaillit du sein d'Héra quand elle repousse le bébé Héraclès. Il forme la Voie lactée.|Ératosthène
+mytho|Héra|Le paon|Son animal est le paon. Elle aurait placé sur ses plumes les cent yeux du géant Argos.|Ovide, Métamorphoses
+mytho|Héra|Junon et le mois de juin|Chez les Romains, elle devient Junon. Le mois de juin lui doit peut-être son nom.|Ovide, Fastes
+mytho|Hadès|Le maître des morts|Frère de Zeus et Poséidon, Hadès règne sous terre sur le royaume des morts. Il n'est pas un démon maléfique.|Mythologie grecque
+mytho|Hadès|L'enlèvement de Perséphone|Hadès enlève la jeune Perséphone, fille de Déméter, pour en faire sa reine.|Hymne homérique à Déméter
+mytho|Hadès|L'origine des saisons|Déméter, déesse des moissons, pleure sa fille et la terre devient stérile. Perséphone revient sur terre une partie de l'année : c'est le printemps.|Hymne homérique à Déméter
+mytho|Hadès|Les graines de grenade|Perséphone a mangé quelques graines de grenade aux Enfers. Elle est condamnée à y retourner chaque année.|Hymne homérique à Déméter
+mytho|Hadès|Le dieu riche|Les Romains l'appelaient Pluton, « le riche », car il possède les richesses du sous-sol.|Mythologie romaine
+mytho|Le Golem|Une créature d'argile|Dans les légendes juives, le golem est un être façonné dans l'argile et animé par des mots sacrés.|Folklore juif
+mytho|Le Golem|Le golem de Prague|Au XVIe siècle, le rabbin Loew aurait créé un golem pour protéger les Juifs de Prague contre les persécutions.|Légende de Prague
+mytho|Le Golem|Le mot « emet »|On écrit sur son front « emet », vérité. En effaçant la première lettre, on obtient « met », mort, et il redevient poussière.|Folklore juif
+mytho|Le Golem|Une créature qui échappe|Dans certaines versions, le golem grandit et devient incontrôlable, comme une machine qui se retourne contre son créateur.|Folklore juif
+mytho|Le Golem|Les héritiers|Le mythe du golem a inspiré Frankenstein, les robots de science-fiction et les réflexions sur l'IA.|Histoire des mythes
+mytho|Les vampires|Les revenants|Dans les légendes d'Europe de l'Est, des morts sortent de leur tombe pour boire le sang des vivants.|Folklore slave
+mytho|Les vampires|Le comte de Transylvanie|En 1897, l'Irlandais Bram Stoker publie un roman où un aristocrate des Carpates vient semer la terreur à Londres.|B. Stoker, 1897
+mytho|Les vampires|Les protections|Ail, crucifix, eau bénite, pieu dans le cœur : le folklore a de nombreux remèdes contre les vampires.|Folklore européen
+mytho|Les vampires|Une explication médicale ?|Des corps exhumés gonflés et ensanglantés, à cause de la décomposition, ont pu nourrir la croyance aux vampires.|P. Barber, 1988
+mytho|Les vampires|Les chauves-souris vampires|Trois espèces de chauves-souris d'Amérique se nourrissent réellement de sang. Elles ont reçu leur nom des légendes.|Biologie

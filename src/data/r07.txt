@@ -1,0 +1,70 @@
+maths|Les fractions|Partager en parts égales|Une fraction comme 3/4 signifie qu'on coupe un tout en 4 parts égales et qu'on en prend 3.|Programme de mathématiques
+maths|Les fractions|Numérateur et dénominateur|Le nombre du bas, le dénominateur, dit en combien de parts on coupe. Celui du haut, le numérateur, combien on en prend.|Programme de mathématiques
+maths|Les fractions|Simplifier|6/8 et 3/4 représentent la même quantité. On simplifie en divisant le haut et le bas par le même nombre.|Programme de mathématiques
+maths|Les fractions|Additionner|Pour ajouter 1/2 et 1/3, on les met au même dénominateur : 3/6 + 2/6 = 5/6.|Programme de mathématiques
+maths|Les fractions|Les fractions égyptiennes|Les anciens Égyptiens n'utilisaient que des fractions de numérateur 1. Pour 2/5, ils écrivaient 1/3 + 1/15.|Papyrus Rhind
+maths|Les nombres décimaux|Après la virgule|Dans 3,25, le 2 vaut deux dixièmes et le 5 cinq centièmes. Chaque rang vaut dix fois moins que le précédent.|Programme de mathématiques
+maths|Les nombres décimaux|Simon Stevin|En 1585, ce mathématicien flamand publie un petit livre qui popularise les nombres décimaux en Europe.|S. Stevin, 1585
+maths|Les nombres décimaux|Virgule ou point|En France, on écrit 3,14. Dans les pays anglophones, on écrit 3.14 : un point remplace la virgule.|Normes internationales
+maths|Les nombres décimaux|1/3 sans fin|Un tiers s'écrit 0,333…, avec une infinité de 3. Certaines fractions n'ont pas d'écriture décimale finie.|Programme de mathématiques
+maths|Les nombres décimaux|0,999… = 1|Le nombre 0,999… avec une infinité de 9 est exactement égal à 1. Le paradoxe déroute beaucoup de gens.|Analyse mathématique
+maths|La division|Partager équitablement|Diviser 20 bonbons entre 4 enfants, c'est en donner 5 à chacun. La division est l'opération du partage.|Programme de mathématiques
+maths|La division|Le reste|23 divisé par 5 donne 4, et il reste 3. Le reste est toujours plus petit que le diviseur.|Programme de mathématiques
+maths|La division|Les fractions et la division|Une fraction est une division en attente : 3/4, c'est 3 divisé par 4, soit 0,75.|Programme de mathématiques
+maths|La division|Les critères de divisibilité|Un nombre est divisible par 3 si la somme de ses chiffres l'est. 123 : 1 + 2 + 3 = 6, donc oui.|Arithmétique
+maths|La division|La division posée|La technique de la division posée, chiffre après chiffre, n'est apparue en Europe qu'à la Renaissance.|Histoire des mathématiques
+maths|La multiplication|Une addition répétée|3 × 4, c'est 4 + 4 + 4. La multiplication est une façon rapide d'additionner plusieurs fois le même nombre.|Programme de mathématiques
+maths|La multiplication|L'ordre ne compte pas|3 × 4 = 4 × 3. Un rectangle de 3 sur 4 contient autant de carreaux qu'un rectangle de 4 sur 3.|Programme de mathématiques
+maths|La multiplication|Les tables|Apprendre les tables de multiplication permet de calculer vite. Celle de 9 a une astuce : les chiffres du résultat font toujours 9.|Calcul mental
+maths|La multiplication|La multiplication par les doigts|Une ancienne méthode permet de multiplier de 6 à 10 avec les doigts, en ne connaissant que les petites tables.|Calcul mental
+maths|La multiplication|La multiplication égyptienne|Les Égyptiens multipliaient en doublant. Pour 13 × 7, ils additionnaient 7, 28 et 56, car 13 = 1 + 4 + 8.|Papyrus Rhind
+maths|Le théorème de Pythagore|L'énoncé|Dans un triangle qui a un angle droit, le carré du côté le plus long égale la somme des carrés des deux autres : a² + b² = c².|Euclide
+maths|Le théorème de Pythagore|3, 4, 5|Un triangle de côtés 3, 4 et 5 est rectangle, car 9 + 16 = 25. Les bâtisseurs l'utilisaient avec une corde à nœuds.|Histoire des mathématiques
+maths|Le théorème de Pythagore|Connu avant Pythagore|Une tablette babylonienne d'environ 1800 avant J.-C. donne déjà des listes de triangles rectangles.|Tablette Plimpton 322
+maths|Le théorème de Pythagore|Des centaines de preuves|On connaît plus de 300 démonstrations de ce théorème, dont une d'un président américain, James Garfield.|E. Loomis, 1927
+maths|Le théorème de Pythagore|Calculer une distance|Il sert partout : un écran de 16 sur 9 a une diagonale d'environ 18,4. La taille des téléviseurs se mesure ainsi.|Géométrie
+maths|Le théorème de Thalès|Des droites parallèles|Thalès relie les longueurs de deux triangles emboîtés quand des droites sont parallèles : leurs côtés sont proportionnels.|Euclide
+maths|Le théorème de Thalès|La hauteur des pyramides|Selon la légende, Thalès mesure la pyramide de Khéops en comparant son ombre à celle d'un bâton.|Plutarque
+maths|Le théorème de Thalès|Mesurer un arbre|Avec un bâton et son ombre, on peut calculer la hauteur d'un arbre sans y grimper.|Géométrie pratique
+maths|Le théorème de Thalès|Thalès de Milet|Ce savant grec du VIe siècle avant J.-C. aurait prédit une éclipse de Soleil en 585 avant J.-C.|Hérodote
+maths|Le théorème de Thalès|Agrandir et réduire|Thalès explique les agrandissements : un plan à l'échelle, une photocopie agrandie gardent les mêmes proportions.|Géométrie
+maths|Les symétries|L'axe de symétrie|Une figure a un axe de symétrie si on peut la plier le long d'une ligne pour que les deux moitiés se superposent exactement.|Géométrie
+maths|Les symétries|Le visage n'est pas symétrique|Une photo avec deux moitiés gauches du visage paraît étrange : nos visages sont légèrement asymétriques.|Psychologie de la perception
+maths|Les symétries|La symétrie centrale|Une figure symétrique par rapport à un point reste la même après un demi-tour, comme certaines cartes à jouer.|Géométrie
+maths|Les symétries|Les frises et pavages|Les décorations de l'Alhambra utilisent les 17 types de symétries possibles pour un motif qui se répète sur un plan.|Géométrie
+maths|Les symétries|La symétrie en physique|Les grandes lois de la physique sont liées à des symétries. Emmy Noether l'a démontré en 1918.|E. Noether, 1918
+maths|Les pavages|Couvrir sans trou|Un pavage recouvre une surface avec des formes, sans trou ni chevauchement, comme un carrelage.|Géométrie
+maths|Les pavages|Trois polygones réguliers|Seuls les triangles, carrés et hexagones réguliers peuvent paver seuls un plan. Les abeilles ont choisi l'hexagone.|Géométrie
+maths|Les pavages|Les pavages des artistes|Des mosaïques romaines aux carreaux de faïence portugais, les artisans ont inventé une infinité de motifs qui couvrent les murs sans trou.|M. C. Escher
+maths|Les pavages|Des pavages sans répétition|Dans les années 1970, on découvre qu'avec seulement deux formes de tuiles, on peut couvrir un plan sans jamais que le motif se répète.|R. Penrose, 1974
+maths|Les pavages|Le chapeau|En 2023, des chercheurs trouvent une seule tuile, surnommée « le chapeau », qui pave le plan sans jamais se répéter.|D. Smith et al., 2023
+maths|Les cercles|Tous les points à même distance|Un cercle est l'ensemble des points situés à la même distance d'un centre. Cette distance est le rayon.|Géométrie
+maths|Les cercles|Le compas|Cet outil, connu depuis l'Antiquité, permet de tracer des cercles parfaits.|Instruments de géométrie
+maths|Les cercles|La roue|La roue est ronde car son axe reste toujours à la même hauteur du sol. Le cercle assure un roulement régulier.|Mécanique
+maths|Les cercles|Le cercle et pi|Le périmètre d'un cercle vaut 2 × pi × rayon. Une roue de vélo de 35 cm de rayon parcourt environ 2,2 m par tour.|F. von Lindemann, 1882
+maths|Les cercles|Les plaques d'égout|Elles sont rondes car un cercle ne peut pas tomber dans un trou de même forme, quel que soit l'angle.|Géométrie pratique
+maths|Les triangles|La forme la plus solide|Un triangle ne se déforme pas, contrairement à un carré. Les ponts et les grues sont faits de triangles.|Mécanique des structures
+maths|Les triangles|Équilatéral, isocèle, rectangle|Trois côtés égaux, deux côtés égaux, ou un angle droit : on classe les triangles selon leurs côtés et leurs angles.|Programme de mathématiques
+maths|Les triangles|La triangulation|Au XVIIIe siècle, les Cassini mesurent la France en la découpant en triangles, pour dresser la première carte précise du pays.|IGN
+maths|Les triangles|Le triangle de Sierpiński|En retirant sans fin le triangle central de chaque triangle, on obtient une figure fractale célèbre.|W. Sierpiński, 1915
+maths|Les triangles|Le triangle et les angles|Connaître deux angles d'un triangle suffit pour trouver le troisième, puisque la somme fait 180 degrés.|Géométrie
+maths|La moyenne et la médiane|Calculer une moyenne|On additionne toutes les valeurs et on divise par leur nombre. Les notes 10, 12 et 14 donnent 12 de moyenne.|Statistique
+maths|La moyenne et la médiane|La valeur du milieu|On range les valeurs dans l'ordre et on prend celle du centre : autant de valeurs au-dessus qu'en dessous.|Statistique
+maths|La moyenne et la médiane|Le piège des extrêmes|Si un milliardaire entre dans un bar, le revenu moyen explose, mais la médiane bouge à peine.|Statistique
+maths|La moyenne et la médiane|Le salaire médian|En France, le salaire médian est nettement inférieur au salaire moyen, tiré vers le haut par les hauts revenus.|INSEE
+maths|La moyenne et la médiane|Le mode|C'est la valeur la plus fréquente. Pour un vendeur de chaussures, c'est la pointure à commander en priorité.|Statistique
+maths|Les graphiques|Représenter les données|Un bon graphique montre en un coup d'œil ce qu'un tableau de chiffres cache.|Statistique
+maths|Les graphiques|Florence Nightingale|Infirmière et statisticienne, elle invente en 1858 un diagramme en rose pour montrer les morts évitables pendant la guerre de Crimée.|F. Nightingale, 1858
+maths|Les graphiques|L'axe qui ne part pas de zéro|Un axe tronqué peut faire paraître énorme une petite différence. C'est une manipulation fréquente.|D. Huff, 1954
+maths|Les graphiques|Le camembert|Le diagramme circulaire montre des parts d'un tout. Au-delà de quelques parts, il devient difficile à lire.|Statistique
+maths|Les graphiques|La marche de Napoléon|La carte de Minard de 1869 montre la fonte de l'armée de Napoléon en Russie. On la dit le meilleur graphique jamais réalisé.|E. Tufte, 1983
+maths|Le calcul des probabilités célèbres|Le problème des anniversaires|Dans un groupe de 23 personnes, il y a plus d'une chance sur deux que deux aient le même anniversaire.|Probabilités
+maths|Le calcul des probabilités célèbres|Le problème de Monty Hall|Trois portes, une voiture. Après qu'on vous montre une chèvre, changer de porte double vos chances de gagner.|M. vos Savant, 1990
+maths|Le calcul des probabilités célèbres|Les probabilités du dé|Avec deux dés, le 7 est le total le plus fréquent : 6 combinaisons sur 36. Le 2 et le 12 n'en ont qu'une chacun.|FDJ
+maths|Le calcul des probabilités célèbres|Pile ou face truqué ?|Une pièce lancée à la main retombe un peu plus souvent sur la face de départ : environ 51 % des fois, selon une étude sur 350 000 lancers.|F. Bartoš et al., 2023
+maths|Le calcul des probabilités célèbres|Pascal et Fermat|En 1654, une question de jeu posée par le chevalier de Méré conduit Pascal et Fermat à fonder le calcul des probabilités.|Correspondance Pascal-Fermat, 1654
+maths|Les clés de contrôle|Détecter les erreurs|Beaucoup de numéros contiennent un chiffre calculé à partir des autres. S'il ne correspond pas, c'est qu'il y a une faute de frappe.|Théorie des codes
+maths|Les clés de contrôle|Le code-barres|Le dernier chiffre d'un code-barres EAN-13 est une clé : les chiffres sont pondérés par 1 et 3, et le total doit tomber sur une dizaine.|GS1
+maths|Les clés de contrôle|La carte bancaire|Le numéro d'une carte bancaire respecte l'algorithme de Luhn, inventé en 1954. Il repère presque toutes les erreurs d'un seul chiffre.|H. P. Luhn, 1954
+maths|Les clés de contrôle|Le RIB|Les deux derniers chiffres d'un RIB sont une clé calculée par une division par 97. Ils évitent de virer de l'argent au mauvais compte.|Banque de France
+maths|Les clés de contrôle|Le numéro de sécurité sociale|Ses deux derniers chiffres sont une clé : 97 moins le reste de la division du numéro par 97.|Assurance maladie
