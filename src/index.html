@@ -631,7 +631,7 @@ const openShared=()=>{if(!/^#m=/.test(location.hash))return;const k=findShared()
 addEventListener('hashchange',()=>{openShared();openAmi()});
 
 /* potes : une boîte aux lettres entre amis (Worker Cloudflare, server/worker.js) ; seuls des identifiants de micas circulent */
-const API='';
+const API='https://scio.loron.workers.dev';
 const PALS=!!API&&self===top;
 const CODE=/^[23456789A-HJKMNP-Z]{8}$/;
 const qrM=s=>{const N=33,b=[...new TextEncoder().encode(s)];if(b.length>62)return null;const bits=[],put=(v,n)=>{for(let i=n-1;i>=0;i--)bits.push(v>>i&1)};put(4,4);put(b.length,8);b.forEach(x=>put(x,8));put(0,Math.min(4,512-bits.length));while(bits.length%8)bits.push(0);
