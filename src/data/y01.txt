@@ -1,0 +1,85 @@
+langage|Les expressions imagées|Poser un lapin|Au XIXe siècle, « poser un lapin » voulait dire partir sans payer une femme qui avait accordé ses faveurs. Le sens s'est adouci : ne pas venir au rendez-vous.|A. Rey, Dictionnaire des expressions
+langage|Les expressions imagées|Tomber dans les pommes|L'expression viendrait de « tomber dans les pâmes », c'est-à-dire s'évanouir, se pâmer. Le mot oublié s'est transformé en pommes.|Étymologie
+langage|Les expressions imagées|Avoir un poil dans la main|La main du paresseux travaille si peu qu'un poil aurait le temps d'y pousser. L'image est volontairement absurde.|Étymologie
+langage|Les expressions imagées|Mettre la puce à l'oreille|Au Moyen Âge, l'expression évoquait un désir amoureux qui démange. Aujourd'hui, elle signifie éveiller un soupçon.|Étymologie
+langage|Les expressions imagées|Chaque langue ses images|Quand il pleut beaucoup, le Français dit « il pleut des cordes », l'Anglais « il pleut des chats et des chiens », le Portugais « il pleut des couteaux ».|Linguistique comparée
+langage|Les proverbes|La sagesse en une phrase|Un proverbe est une phrase courte, transmise par la tradition, qui exprime une vérité générale ou un conseil.|Parémiologie
+langage|Les proverbes|Des rimes pour retenir|Beaucoup de proverbes riment ou ont un rythme marqué : « Qui vole un œuf vole un bœuf. » La forme aide à les mémoriser.|Parémiologie
+langage|Les proverbes|Des proverbes contradictoires|« Qui ne risque rien n'a rien », mais « Prudence est mère de sûreté ». Les proverbes se contredisent souvent : chacun choisit celui qui l'arrange.|Parémiologie
+langage|Les proverbes|D'autres cultures|En swahili : « Lentement, lentement, on va loin. » En chinois : « Un voyage de mille lieues commence par un pas. » Les idées voyagent.|Proverbes du monde
+langage|Les proverbes|Le détournement|« Qui vole un œuf est un gourmand » : détourner un proverbe est un procédé comique très utilisé dans la publicité.|Stylistique
+langage|Les jeux de mots|Le calembour|Le calembour joue sur des mots qui se prononcent pareil mais n'ont pas le même sens : « Un ver de terre et un verre de bière. »|Rhétorique
+langage|Les jeux de mots|Le palindrome|Un palindrome se lit dans les deux sens : « Ésope reste ici et se repose. » Georges Perec en a écrit un de plus de 1 000 mots.|G. Perec, 1969
+langage|Les jeux de mots|L'anagramme|Une anagramme mélange les lettres d'un mot pour en former un autre. « Marie » devient « aimer ». Les auteurs s'en servent pour des pseudonymes.|Jeux de langue
+langage|Les jeux de mots|Le lipogramme|Écrire sans utiliser une lettre : Georges Perec a écrit un roman entier, « La Disparition », sans aucun « e ».|G. Perec, 1969
+langage|Les jeux de mots|La contrepèterie|On échange des sons pour faire apparaître un sens caché, souvent coquin. Le Canard enchaîné en publie chaque semaine.|Le Canard enchaîné
+langage|Les emojis|Nés au Japon|Les premiers emojis sont créés en 1999 par Shigetaka Kurita pour un opérateur japonais. « Emoji » signifie « image » et « caractère » en japonais.|S. Kurita, 1999
+langage|Les emojis|Une norme mondiale|Pour qu'un emoji s'affiche sur tous les téléphones, il doit être approuvé par le consortium Unicode, qui en ajoute chaque année.|Unicode Consortium
+langage|Les emojis|Un sens qui varie|Un même emoji n'est pas compris pareil par tous. Le pouce levé peut sembler froid, voire agressif, à certains jeunes.|Sociolinguistique
+langage|Les emojis|Le mot de l'année|En 2015, le dictionnaire d'Oxford choisit comme « mot de l'année » l'emoji visage avec des larmes de joie.|Oxford Dictionaries, 2015
+langage|Les emojis|Remplacer le ton|À l'écrit, on ne voit ni le visage ni n'entend la voix. Les emojis aident à indiquer si une phrase est sérieuse, ironique ou affectueuse.|Sociolinguistique
+langage|Le langage d'internet|Les abréviations|« mdr », « stp », « jsp » : les abréviations accélèrent l'écriture sur clavier. Elles existaient déjà dans les télégrammes.|Sociolinguistique
+langage|Le langage d'internet|Les mèmes|Un mème est une image ou une phrase reprise et détournée par des milliers d'internautes. Le mot a été inventé par le biologiste Richard Dawkins en 1976.|R. Dawkins, 1976
+langage|Le langage d'internet|L'orthographe en ligne|Les études montrent que les adolescents qui écrivent beaucoup en abrégé ne perdent pas forcément leur orthographe. Ils changent de registre.|Sociolinguistique
+langage|Le langage d'internet|Le point final agressif|Dans les messages courts, terminer par un point peut paraître froid ou fâché. La ponctuation prend de nouveaux sens.|Gunraj et al., 2016
+langage|Le langage d'internet|Les anglicismes du web|Liker, streamer, follower : internet fait entrer beaucoup de mots anglais. La Commission d'enrichissement propose des équivalents comme « courriel ».|Commission d'enrichissement de la langue française
+langage|La langue de bois|Parler sans rien dire|La langue de bois utilise des formules toutes faites et vagues pour éviter de répondre clairement. Elle est fréquente en politique.|Analyse du discours
+langage|La langue de bois|Les euphémismes|On dit « plan de sauvegarde de l'emploi » pour un plan de licenciements. L'euphémisme adoucit la réalité.|Analyse du discours
+langage|La langue de bois|Le jeu du pipotron|Des générateurs combinent au hasard des expressions creuses : « optimiser les synergies transversales ». Le résultat ressemble étonnamment à de vrais discours.|Humour
+langage|La langue de bois|La novlangue|Dans « 1984 », Orwell imagine une langue appauvrie pour empêcher de penser contre le pouvoir. Le mot sert à dénoncer les langages manipulateurs.|G. Orwell, 1949
+langage|La langue de bois|Le jargon|Chaque métier a son vocabulaire technique. Utile entre spécialistes, il peut exclure ceux qui ne le connaissent pas.|Sociolinguistique
+langage|Les accents et signes écrits|Les trois accents|En français, l'accent aigu, l'accent grave et l'accent circonflexe changent la prononciation ou distinguent des mots : « a » et « à ».|Orthographe française
+langage|Les accents et signes écrits|Le circonflexe, trace d'un s|Souvent, l'accent circonflexe remplace un s disparu : « forêt » vient de « forest », comme le montre encore « forestier ».|Histoire de l'orthographe
+langage|Les accents et signes écrits|La cédille|La cédille, venue de l'espagnol, permet de prononcer « s » un c devant a, o, u : « garçon ». Elle apparaît en français au XVIe siècle.|Histoire de l'orthographe
+langage|Les accents et signes écrits|Le tréma|Le tréma indique qu'on prononce séparément deux voyelles : « naïf », « maïs ».|Orthographe française
+langage|Les accents et signes écrits|Les majuscules accentuées|L'Académie française recommande d'accentuer les majuscules : « ÉCOLE ». Ne pas le faire peut créer des ambiguïtés.|Académie française
+langage|L'écriture inclusive|Le masculin qui l'emporte|La règle « le masculin l'emporte sur le féminin » s'impose au XVIIe siècle. Avant, on accordait souvent avec le nom le plus proche.|É. Viennot
+langage|L'écriture inclusive|Les noms de métiers|Autrice, cheffe, professeure : la féminisation des noms de métiers est recommandée par l'Académie française depuis 2019.|Académie française, 2019
+langage|L'écriture inclusive|Le point médian|Écrire « les étudiant·es » est une forme très discutée. Ses défenseurs y voient de l'égalité, ses opposants une gêne pour la lecture.|Débat linguistique
+langage|L'écriture inclusive|Citoyennes et citoyens|Dire « les citoyennes et les citoyens » est une autre façon d'inclure. De Gaulle l'utilisait déjà : « Françaises, Français ».|Analyse du discours
+langage|L'écriture inclusive|Ce que montre la recherche|Des études montrent qu'un masculin dit « générique » fait surtout penser à des hommes. Le débat porte sur la meilleure solution.|Gygax et al., 2008
+langage|Les créoles|Des langues nées du contact|Les créoles sont nés de la rencontre forcée entre des langues, souvent dans le contexte de l'esclavage dans les colonies.|Linguistique
+langage|Les créoles|Des langues à part entière|Un créole n'est pas du « mauvais français » : il a sa propre grammaire, ses règles et sa littérature.|Linguistique
+langage|Les créoles|Le créole haïtien|Parlé par environ 12 millions de personnes, le créole haïtien est la langue créole la plus parlée au monde. Il est langue officielle d'Haïti.|Constitution d'Haïti, 1987
+langage|Les créoles|Mi, ou, li|En créole antillais, on dit « mwen » pour je. Les verbes ne se conjuguent pas : on ajoute de petits mots pour le temps, comme « ka » pour l'action en cours.|Linguistique créole
+langage|Les créoles|Patrick Chamoiseau|L'écrivain martiniquais obtient le prix Goncourt en 1992 avec « Texaco », un roman qui mêle français et créole.|P. Chamoiseau, 1992
+langage|Les faux amis|Des mots trompeurs|Les faux amis ressemblent à un mot d'une autre langue mais n'ont pas le même sens. Ils piègent les apprenants.|Didactique des langues
+langage|Les faux amis|Actually|« Actually » en anglais ne veut pas dire « actuellement » mais « en fait ». « Actuellement » se dit « currently ».|Didactique des langues
+langage|Les faux amis|Embarazada|En espagnol, « embarazada » ne veut pas dire « embarrassée » mais « enceinte ». Une erreur classique et gênante.|Didactique des langues
+langage|Les faux amis|Library|Une « library » est une bibliothèque, pas une librairie, qui se dit « bookshop ».|Didactique des langues
+langage|Les faux amis|Une origine commune|Les faux amis viennent souvent d'un même mot latin dont le sens a évolué différemment dans chaque langue.|Étymologie
+langage|Le latin vivant|Une langue morte ?|Plus personne n'apprend le latin comme langue maternelle, mais il survit dans les langues romanes et dans le vocabulaire scientifique.|Linguistique historique
+langage|Le latin vivant|Les expressions latines|Nous utilisons encore : « a priori », « in extremis », « grosso modo », « et cetera », « alibi », qui signifie « ailleurs ».|Lexicologie
+langage|Le latin vivant|Le Vatican|Le latin est la langue officielle du Vatican. Un distributeur de billets y propose même des instructions en latin.|Vatican
+langage|Le latin vivant|Les noms scientifiques|Chaque espèce a un nom latin en deux mots, comme « Homo sapiens ». Ce système, fixé par Linné, est compris dans le monde entier.|C. von Linné, 1758
+langage|Le latin vivant|Les devises|« Fluctuat nec mergitur », il est battu par les flots mais ne sombre pas : c'est la devise de Paris.|Ville de Paris
+langage|Le grec caché|Des mots savants|Beaucoup de mots scientifiques sont construits avec du grec : « téléphone », c'est « loin » et « voix ».|Étymologie
+langage|Le grec caché|Les phobies|« Phobie » vient du grec « phobos », la peur. Arachnophobie : peur des araignées. Claustrophobie mélange latin et grec.|Étymologie
+langage|Le grec caché|Les mots en -logie|« Logos » signifie parole, étude. Biologie, géologie, psychologie : autant d'études de la vie, de la terre, de l'âme.|Étymologie
+langage|Le grec caché|Le préfixe auto-|« Autos » signifie « soi-même » en grec. Une automobile se meut toute seule, une autobiographie raconte sa propre vie.|Étymologie
+langage|Le grec caché|Le ph et le y|Le « ph » et le « y » de nombreux mots français signalent souvent une origine grecque : « physique », « rythme ».|Histoire de l'orthographe
+langage|Les langues régionales de France|Une France multilingue|Breton, basque, occitan, alsacien, corse, catalan, flamand, créoles : la France compte de nombreuses langues régionales.|Délégation générale à la langue française
+langage|Les langues régionales de France|Interdites à l'école|Pendant longtemps, des élèves étaient punis pour avoir parlé breton ou occitan en classe, avec parfois un objet humiliant, le « symbole ».|Histoire de l'éducation
+langage|Les langues régionales de France|Les écoles immersives|Des écoles comme Diwan en Bretagne ou les ikastola au Pays basque enseignent en langue régionale pour la transmettre.|Diwan
+langage|Les langues régionales de France|Dans la Constitution|Depuis 2008, la Constitution précise que « les langues régionales appartiennent au patrimoine de la France ».|Constitution, article 75-1
+langage|Les langues régionales de France|L'occitan|Langue des troubadours, l'occitan était parlé dans tout le sud de la France. Il a donné « oc », d'où le nom de la région Languedoc.|Linguistique historique
+langage|Les sigles et acronymes|Sigle ou acronyme ?|Un sigle se lit lettre par lettre, comme SNCF. Un acronyme se prononce comme un mot, comme Unesco ou ovni.|Lexicologie
+langage|Les sigles et acronymes|Devenus des mots|Certains acronymes sont devenus des mots ordinaires : « laser », « radar », « sida ». On oublie qu'ils étaient des sigles.|Lexicologie
+langage|Les sigles et acronymes|Le jargon des sigles|Administrations et entreprises abusent des sigles. Ils font gagner du temps aux initiés mais excluent les autres.|Lexicologie
+langage|Les sigles et acronymes|Les rétroacronymes|Parfois, on invente une signification après coup. « SOS » ne veut pas dire « Save Our Souls » : c'était juste un signal facile en morse.|Histoire des télécommunications
+langage|Les sigles et acronymes|Ovni et UFO|Un même objet a des sigles différents selon les langues : « ovni » en français, « UFO » en anglais.|Lexicologie
+langage|Les onomatopées|Imiter les sons|Les onomatopées imitent un bruit : « boum », « miaou », « tic-tac ». Elles semblent naturelles, mais varient selon les langues.|Linguistique
+langage|Les onomatopées|Le coq international|Le coq fait « cocorico » en français, « cock-a-doodle-doo » en anglais et « kikiriki » en allemand.|Linguistique comparée
+langage|Les onomatopées|Des mots nés d'un bruit|Certains mots viennent d'onomatopées : « chuchoter », « ronronner », « glouglou ».|Étymologie
+langage|Les onomatopées|Les bulles de BD|La bande dessinée a popularisé de nombreuses onomatopées, souvent empruntées à l'anglais : « bang », « splash », « crash ».|Histoire de la bande dessinée
+langage|Les onomatopées|Le japonais en regorge|Le japonais utilise des milliers d'onomatopées, même pour des choses silencieuses : « shiin » exprime le silence, « kira kira » ce qui brille.|Linguistique japonaise
+langage|Les virelangues|Des phrases qui font trébucher|Un virelangue est une phrase difficile à prononcer vite : « Les chaussettes de l'archiduchesse sont-elles sèches, archi-sèches ? »|Phonétique
+langage|Les virelangues|Pourquoi c'est dur|Les virelangues alternent des sons proches, comme « s » et « ch ». La langue doit changer de position très vite et se trompe.|Phonétique
+langage|Les virelangues|Un exercice d'acteur|Comédiens et présentateurs utilisent les virelangues pour s'entraîner à articuler avant de parler en public.|Diction
+langage|Les virelangues|Dans toutes les langues|En anglais : « She sells seashells by the seashore. » Chaque langue a les siens, selon ses sons difficiles.|Phonétique comparée
+langage|Les virelangues|Les lapsus|Quand la langue trébuche dans la conversation, on fait un lapsus. Freud y voyait parfois la trace d'un désir caché.|S. Freud, 1901
+langage|Les dictionnaires|Le premier dictionnaire de l'Académie|L'Académie française publie la première édition de son dictionnaire en 1694. La neuvième a été achevée en 2024.|Académie française
+langage|Les dictionnaires|Littré|Au XIXe siècle, Émile Littré passe des décennies à écrire un dictionnaire riche en citations et en étymologies.|É. Littré
+langage|Les dictionnaires|Les nouveaux mots|Chaque année, les dictionnaires ajoutent des mots, comme « divulgâcher » ou « écoanxiété ». Leur entrée est très attendue.|Le Robert, Larousse
+langage|Les dictionnaires|Pierre Larousse|« Je sème à tout vent » : la devise de Larousse accompagne le dessin d'une semeuse qui souffle sur un pissenlit.|Larousse
+langage|Les dictionnaires|Décrire ou prescrire ?|Un dictionnaire peut décrire la langue telle qu'on la parle ou dire comment il faut parler. Les dictionnaires modernes décrivent surtout l'usage.|Lexicographie

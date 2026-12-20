@@ -1,0 +1,85 @@
+medecine|La fièvre|Une défense, pas une maladie|La fièvre est une réaction du corps à une infection. En élevant sa température, l'organisme gêne la multiplication de certains microbes et stimule ses défenses.|Physiologie
+medecine|La fièvre|Le thermostat du cerveau|Une petite zone du cerveau, l'hypothalamus, règle la température. Face à une infection, des molécules montent son réglage de quelques degrés.|Physiologie
+medecine|La fièvre|Frissonner pour chauffer|Quand la fièvre monte, on a froid et on frissonne : le corps contracte ses muscles pour produire de la chaleur et atteindre la nouvelle consigne.|Physiologie
+medecine|La fièvre|Quand s'inquiéter ?|On parle de fièvre au-dessus de 38 °C. Chez un nourrisson de moins de 3 mois, ou si elle s'accompagne de signes graves, il faut consulter rapidement.|Assurance maladie
+medecine|La fièvre|Faut-il la faire baisser ?|Le paracétamol sert surtout à soulager l'inconfort. Faire baisser la fièvre à tout prix n'est pas nécessaire si l'on supporte bien.|HAS
+medecine|Le rhume et la grippe|Deux maladies différentes|Le rhume est une infection légère du nez et de la gorge. La grippe arrive brutalement, avec forte fièvre, courbatures et grande fatigue.|Assurance maladie
+medecine|Le rhume et la grippe|Plus de 200 virus|Le rhume peut être causé par plus de 200 virus différents. C'est pourquoi on peut en attraper plusieurs par an et qu'il n'existe pas de vaccin.|Virologie
+medecine|Le rhume et la grippe|Un vaccin chaque année|Le virus de la grippe change en permanence. Le vaccin est donc mis à jour chaque année selon les souches qui circulent.|OMS
+medecine|Le rhume et la grippe|Se protéger simplement|Se laver les mains, tousser dans son coude et aérer les pièces réduisent la transmission des virus de l'hiver.|Santé publique France
+medecine|Le rhume et la grippe|La grippe aviaire|Certains virus de la grippe circulent chez les oiseaux. Les autorités surveillent leur passage vers les mammifères, qui pourrait mener à une pandémie.|OMS
+medecine|La résistance aux antibiotiques|Une sélection naturelle|Quand on prend un antibiotique, les bactéries sensibles meurent, mais les quelques résistantes survivent et se multiplient.|OMS
+medecine|La résistance aux antibiotiques|Fleming l'avait prévu|Dès 1945, dans son discours du prix Nobel, Alexander Fleming avertit qu'un mauvais usage de la pénicilline rendra les bactéries résistantes.|A. Fleming, 1945
+medecine|La résistance aux antibiotiques|Finir son traitement ?|On a longtemps conseillé de toujours finir la boîte. Aujourd'hui, la durée est adaptée à chaque infection : il faut suivre l'avis du médecin.|BMJ, 2017
+medecine|La résistance aux antibiotiques|Dans l'élevage|Une grande partie des antibiotiques du monde est utilisée pour les animaux d'élevage. L'Europe a interdit leur usage pour faire grossir les animaux.|Union européenne, 2006
+medecine|La résistance aux antibiotiques|Une menace mondiale|Les infections résistantes causent plus d'un million de morts directs par an dans le monde. L'OMS en fait l'une des grandes menaces sanitaires.|Lancet, 2022
+medecine|Les nutriments|Glucides, lipides, protéines|Ces trois familles fournissent l'énergie et les matériaux du corps. Les glucides servent surtout de carburant, les protéines de briques.|ANSES
+medecine|Les nutriments|Les minéraux|Fer, calcium, magnésium, iode : le corps a besoin de petites quantités de minéraux. Le fer transporte l'oxygène dans le sang.|ANSES
+medecine|Les nutriments|Le scorbut|Les marins des longs voyages mouraient du scorbut, faute de vitamine C. En 1747, James Lind montre que les agrumes les guérissent.|J. Lind, 1747
+medecine|Les nutriments|La vitamine D|Notre peau fabrique la vitamine D au soleil. Elle aide à fixer le calcium dans les os. En hiver, beaucoup de gens en manquent.|ANSES
+medecine|Les nutriments|L'eau, premier nutriment|Notre corps est composé d'environ 60 % d'eau. On en perd chaque jour par la respiration, la sueur et l'urine, qu'il faut compenser en buvant.|ANSES
+medecine|Le tabac|La première cause de mort évitable|Le tabac tue environ 75 000 personnes par an en France et plus de 8 millions dans le monde.|Santé publique France, OMS
+medecine|Le tabac|La nicotine|La nicotine atteint le cerveau en quelques secondes et crée une forte dépendance. Ce sont surtout les goudrons et autres produits de la combustion qui provoquent les cancers.|INCa
+medecine|Le tabac|Arrêter, ça vaut le coup|Vingt minutes après la dernière cigarette, le rythme cardiaque baisse. Après un an, le risque d'infarctus est déjà réduit de moitié.|Tabac info service
+medecine|Le tabac|Le tabagisme passif|Respirer la fumée des autres augmente aussi les risques de maladies, notamment pour les enfants.|OMS
+medecine|Le tabac|Les preuves de Doll|Dans les années 1950, les médecins britanniques Richard Doll et Austin Bradford Hill démontrent le lien entre cigarette et cancer du poumon.|Doll et Hill, 1950
+medecine|L'alcool|Un verre standard|Un verre standard contient environ 10 grammes d'alcool pur, qu'il s'agisse d'un demi de bière, d'un verre de vin ou d'un petit verre d'alcool fort.|Santé publique France
+medecine|L'alcool|Les repères|Les autorités françaises recommandent de ne pas dépasser 10 verres par semaine, pas plus de 2 par jour, et d'avoir des jours sans alcool.|Santé publique France
+medecine|L'alcool|Le foie travaille|Le foie élimine environ un verre par heure. Ni le café ni la douche froide n'accélèrent ce processus.|Hépatologie
+medecine|L'alcool|L'adolescent plus fragile|Le cerveau se développe jusqu'à environ 25 ans. L'alcool consommé jeune peut le perturber et augmente le risque de dépendance.|INSERM
+medecine|L'alcool|Pendant la grossesse|L'alcool passe au bébé à travers le placenta. Aucune consommation n'est conseillée pendant la grossesse.|Santé publique France
+medecine|L'AVC|Une attaque cérébrale|Un accident vasculaire cérébral survient quand une artère du cerveau se bouche ou se rompt. Les neurones privés de sang meurent vite.|INSERM
+medecine|L'AVC|Reconnaître les signes|Un visage qui s'affaisse, un bras qui ne se lève pas, une parole troublée : ce sont des signes d'AVC. Il faut appeler le 15 immédiatement.|Ministère de la Santé
+medecine|L'AVC|Le temps, c'est du cerveau|À chaque minute d'AVC non traité, environ deux millions de neurones meurent. La rapidité de la prise en charge change tout.|J. Saver, 2006
+medecine|L'AVC|Déboucher l'artère|Des médicaments peuvent dissoudre le caillot, ou un médecin peut le retirer avec un petit outil passé dans les artères depuis l'aine.|Neurologie
+medecine|L'AVC|La rééducation|Après un AVC, kinésithérapie et orthophonie aident le cerveau à réapprendre, grâce à sa plasticité.|Rééducation fonctionnelle
+medecine|La grossesse|Neuf mois|Une grossesse dure environ 40 semaines à partir des dernières règles. Les médecins comptent en semaines d'aménorrhée.|Obstétrique
+medecine|La grossesse|Le placenta|Cet organe temporaire fait passer l'oxygène et les nutriments de la mère au bébé et filtre une partie des substances nocives.|Obstétrique
+medecine|La grossesse|Le cœur bat tôt|Vers six semaines de grossesse, une activité cardiaque peut déjà être vue à l'échographie.|Obstétrique
+medecine|La grossesse|Le bébé entend|Dès le troisième trimestre, le fœtus perçoit les sons. Après la naissance, les bébés préfèrent la voix de leur mère.|DeCasper et Fifer, 1980
+medecine|La grossesse|Les prématurés|Un bébé né avant 37 semaines est prématuré. Grâce aux soins modernes, des bébés nés vers 24 semaines peuvent survivre.|Néonatologie
+medecine|L'effet placebo|Un médicament sans substance|Un placebo est un traitement sans principe actif, comme une pilule de sucre. Il peut pourtant améliorer certains symptômes.|Pharmacologie
+medecine|L'effet placebo|Le pouvoir des attentes|L'effet placebo vient de nos attentes et du contexte de soin. Il agit surtout sur la douleur, la fatigue ou les nausées.|Pharmacologie
+medecine|L'effet placebo|La couleur compte|Des pilules de couleurs différentes n'ont pas le même effet perçu : les rouges semblent plus stimulantes, les bleues plus calmantes.|de Craen et al., 1996
+medecine|L'effet placebo|L'effet nocebo|À l'inverse, s'attendre à des effets secondaires peut les faire apparaître. Lire une notice peut rendre malade.|Pharmacologie
+medecine|L'effet placebo|Le placebo honnête|Même en sachant qu'on prend un placebo, certains patients se sentent mieux. Le rituel de soin semble compter.|Kaptchuk et al., 2010
+medecine|Les maladies rares|Rares mais nombreuses|Une maladie est dite rare si elle touche moins d'une personne sur 2 000. Mais il en existe plus de 7 000 : au total, des millions de malades.|Orphanet
+medecine|Les maladies rares|L'errance diagnostique|Beaucoup de malades attendent des années avant de connaître le nom de leur maladie, en passant de médecin en médecin.|Fondation maladies rares
+medecine|Les maladies rares|Souvent génétiques|Environ 80 % des maladies rares ont une origine génétique. Beaucoup apparaissent dès l'enfance.|Orphanet
+medecine|Les maladies rares|Les médicaments orphelins|Peu rentables, les traitements des maladies rares sont encouragés par des aides spéciales. On les appelle médicaments orphelins.|Agence européenne du médicament
+medecine|Les maladies rares|Le Téléthon|Depuis 1987, le Téléthon collecte des dons pour la recherche sur les maladies rares, notamment les myopathies.|AFM-Téléthon
+medecine|Les greffes|Remplacer un organe|Une greffe remplace un organe malade par celui d'un donneur. On greffe des reins, des cœurs, des foies, des poumons ou des cornées.|Agence de la biomédecine
+medecine|Les greffes|Le rejet|Le système immunitaire attaque l'organe étranger. Les greffés prennent des médicaments qui affaiblissent leurs défenses, souvent à vie.|Immunologie
+medecine|Les greffes|La première greffe de cœur|En 1967, en Afrique du Sud, le chirurgien Christiaan Barnard réalise la première greffe de cœur humain. Le patient survit 18 jours.|C. Barnard, 1967
+medecine|Les greffes|Le donneur vivant|On peut donner un rein ou une partie de son foie de son vivant, souvent à un proche. Le foie restant repousse.|Agence de la biomédecine
+medecine|Les greffes|Le consentement présumé|En France, toute personne est considérée comme donneuse après sa mort, sauf si elle a exprimé son refus. Il est conseillé d'en parler à ses proches.|Loi Caillavet, 1976
+medecine|Le paludisme|Transmis par un moustique|Le paludisme est causé par un parasite transmis par la piqûre de moustiques femelles, les anophèles. Il sévit surtout en Afrique.|OMS
+medecine|Le paludisme|Un tueur d'enfants|Le paludisme tue encore plus de 600 000 personnes par an, en grande majorité des enfants de moins de cinq ans en Afrique.|OMS
+medecine|Le paludisme|La quinine|L'écorce du quinquina, utilisée par les peuples des Andes, contient de la quinine, longtemps le seul traitement du paludisme. On en met dans le tonic.|Histoire de la médecine
+medecine|Le paludisme|Une découverte de prix Nobel|En 1880, le médecin militaire français Alphonse Laveran observe le parasite dans le sang d'un malade en Algérie. Il obtient le prix Nobel en 1907.|A. Laveran
+medecine|Le paludisme|Des vaccins enfin|Après des décennies de recherche, l'OMS recommande en 2021 un premier vaccin contre le paludisme pour les enfants, puis un deuxième en 2023.|OMS, 2021
+medecine|Les urgences|Le 15 et le 112|En France, le 15 joint le SAMU pour une urgence médicale. Le 112 est le numéro d'urgence européen, valable partout dans l'Union.|Ministère de la Santé
+medecine|Les urgences|Le tri|Aux urgences, on ne passe pas par ordre d'arrivée mais selon la gravité. Une infirmière évalue chaque patient à son arrivée.|Médecine d'urgence
+medecine|Les urgences|Le SAMU français|Créé en 1968, le SAMU envoie des médecins sur le lieu de l'urgence. Ce modèle de « médecine qui vient au patient » est particulier à la France.|SAMU de France
+medecine|Les urgences|L'heure d'or|Pour les blessés graves, la première heure après l'accident est décisive. Plus vite ils sont soignés, plus leurs chances augmentent.|Médecine d'urgence
+medecine|Les urgences|Le défibrillateur pour tous|En cas d'arrêt cardiaque, un défibrillateur automatique guide pas à pas. N'importe qui peut l'utiliser sans formation.|Fédération française de cardiologie
+medecine|Les essais cliniques|Tester un traitement|Avant d'être autorisé, un médicament est testé sur des volontaires, en plusieurs phases, pour vérifier qu'il est sûr et efficace.|ANSM
+medecine|Les essais cliniques|La randomisation|Les patients sont répartis au hasard entre le nouveau traitement et un traitement de comparaison. Cela évite que les groupes soient différents dès le départ.|Méthodologie clinique
+medecine|Les essais cliniques|Le double aveugle|Ni le patient ni le médecin ne savent qui reçoit quoi. Ainsi, leurs attentes n'influencent pas les résultats.|Méthodologie clinique
+medecine|Les essais cliniques|La thalidomide|Dans les années 1950-1960, ce médicament contre les nausées de grossesse provoque des malformations chez des milliers de bébés. Les règles des essais sont renforcées.|Histoire de la pharmacologie
+medecine|Les essais cliniques|Publier tous les résultats|Les essais qui échouent sont moins souvent publiés. Pour éviter ce biais, ils doivent être enregistrés avant de commencer.|OMS
+medecine|L'odorat et le goût|Le goût évolue avec l'âge|Les enfants sont plus sensibles à l'amertume, ce qui explique en partie qu'ils boudent les endives ou le brocoli. Le goût s'éduque en goûtant souvent.|Physiologie sensorielle
+medecine|L'odorat et le goût|L'odorat fait le goût|Une grande partie de ce qu'on appelle le goût vient en réalité de l'odorat. Avec le nez bouché, une pomme et un oignon se ressemblent.|Physiologie sensorielle
+medecine|L'odorat et le goût|Mille milliards d'odeurs ?|Une étude a estimé que nous pourrions distinguer plus de mille milliards d'odeurs. Le chiffre est discuté, mais notre odorat est meilleur qu'on ne croit.|Bushdid et al., 2014
+medecine|L'odorat et le goût|L'anosmie|Perdre l'odorat, comme lors du Covid-19, affecte l'appétit, le plaisir de manger et la détection des dangers comme le gaz.|ORL
+medecine|L'odorat et le goût|L'odeur et les souvenirs|Les odeurs passent directement par des zones du cerveau liées aux émotions et à la mémoire. Elles réveillent des souvenirs très vifs.|Neurosciences
+medecine|Les petits réflexes du corps|Le hoquet|Le hoquet est une contraction brusque du diaphragme, suivie de la fermeture des cordes vocales, qui produit le « hic ».|Physiologie
+medecine|Les petits réflexes du corps|Le bâillement|On bâille quand on est fatigué ou qu'on s'ennuie, peut-être pour refroidir le cerveau. Le bâillement est contagieux.|A. Gallup, 2007
+medecine|Les petits réflexes du corps|L'éternuement|Un éternuement expulse l'air à grande vitesse pour chasser les irritants du nez. Certaines personnes éternuent en regardant le soleil.|ORL
+medecine|Les petits réflexes du corps|La chair de poule|Les petits muscles à la base des poils se contractent sous l'effet du froid ou de l'émotion. Chez nos ancêtres poilus, cela gonflait la fourrure.|Physiologie
+medecine|Les petits réflexes du corps|Le réflexe rotulien|Un petit coup sous le genou fait lever la jambe. Le message fait un aller-retour par la moelle épinière, sans passer par le cerveau.|Neurologie
+medecine|L'hypertension|Le tueur silencieux|L'hypertension artérielle ne donne souvent aucun symptôme. Pourtant, elle abîme les artères et augmente le risque d'AVC et d'infarctus.|Fédération française de cardiologie
+medecine|L'hypertension|Deux chiffres|La tension s'exprime en deux nombres : la pression quand le cœur se contracte, puis quand il se relâche. 12/8 est une valeur normale.|Cardiologie
+medecine|L'hypertension|Très répandue|Environ un adulte sur trois est hypertendu en France, et beaucoup l'ignorent.|Santé publique France
+medecine|L'hypertension|Le sel|Trop de sel fait monter la tension chez beaucoup de personnes. La plus grande partie vient du pain, des plats préparés et de la charcuterie.|OMS
+medecine|L'hypertension|Se mesurer|L'automesure à domicile, au calme et plusieurs jours de suite, donne une image plus fiable que la mesure chez le médecin, où l'on est parfois stressé.|HAS

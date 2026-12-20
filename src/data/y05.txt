@@ -1,0 +1,85 @@
+economie|Adam Smith|Le père de l'économie|L'Écossais Adam Smith publie en 1776 « La Richesse des nations ». Il est souvent considéré comme le fondateur de l'économie moderne.|A. Smith, 1776
+economie|Adam Smith|La manufacture d'épingles|Smith observe qu'en divisant la fabrication d'une épingle en 18 opérations, dix ouvriers produisent des dizaines de milliers d'épingles par jour.|A. Smith, 1776
+economie|Adam Smith|Le boucher et le boulanger|« Ce n'est pas de la bienveillance du boucher que nous attendons notre dîner, mais du soin qu'il apporte à ses intérêts. »|A. Smith, 1776
+economie|Adam Smith|La main invisible|Pour Smith, en cherchant leur propre intérêt, les individus contribuent souvent sans le vouloir à l'intérêt général, comme guidés par une main invisible.|A. Smith, 1776
+economie|Adam Smith|Un moraliste|Avant d'être économiste, Smith était philosophe. Dans un autre livre, il explique que nous jugeons nos actions par la sympathie envers les autres.|Théorie des sentiments moraux, 1759
+economie|Keynes|Un économiste de crise|Le Britannique John Maynard Keynes révolutionne l'économie après la crise de 1929, en expliquant pourquoi le chômage peut durer.|J. M. Keynes, 1936
+economie|Keynes|La demande avant tout|Pour Keynes, quand les gens et les entreprises dépensent moins, la production baisse et le chômage monte. La demande fait tourner l'économie.|J. M. Keynes, 1936
+economie|Keynes|L'État doit relancer|En période de crise, Keynes recommande à l'État de dépenser, par exemple en grands travaux, pour relancer l'activité.|J. M. Keynes, 1936
+economie|Keynes|Le multiplicateur|Quand l'État dépense un euro, celui qui le reçoit en dépense une partie, et ainsi de suite. L'effet total peut dépasser la dépense initiale.|J. M. Keynes, 1936
+economie|Keynes|« À long terme, nous serons tous morts »|Keynes critiquait ceux qui attendaient que l'économie se répare d'elle-même. Il faut agir face aux problèmes présents.|J. M. Keynes, 1923
+economie|Les assurances|Partager les risques|L'assurance repose sur la mutualisation : beaucoup de personnes paient un peu, pour aider les rares qui subissent un sinistre.|Économie de l'assurance
+economie|Les assurances|Les marchands de Gênes|Les premiers contrats d'assurance maritime apparaissent au XIVe siècle dans les ports italiens, pour protéger les cargaisons.|Histoire économique
+economie|Les assurances|Lloyd's|À la fin du XVIIe siècle, dans le café d'Edward Lloyd à Londres, marchands et armateurs négocient l'assurance des navires. Le marché Lloyd's en est issu.|Lloyd's of London
+economie|Les assurances|L'aléa moral|Une fois assuré, on peut devenir moins prudent. Les franchises, ces sommes laissées à la charge de l'assuré, limitent ce risque.|K. Arrow, 1963
+economie|Les assurances|Le changement climatique|Avec la multiplication des catastrophes, certaines zones deviennent difficiles à assurer, ou à des prix très élevés.|Fédération France Assureurs
+economie|Le pétrole et les matières premières|Les matières premières|Pétrole, blé, cuivre, café : ces produits bruts s'échangent sur des marchés mondiaux, avec des prix qui varient fortement.|Économie internationale
+economie|Le pétrole et les matières premières|Les chocs pétroliers|En 1973 et 1979, le prix du pétrole explose. Les pays importateurs connaissent inflation et chômage.|Histoire économique
+economie|Le pétrole et les matières premières|L'OPEP|Créée en 1960, l'Organisation des pays exportateurs de pétrole coordonne la production de ses membres pour influencer les prix.|OPEP
+economie|Le pétrole et les matières premières|La malédiction des ressources|Des pays riches en matières premières connaissent pourtant une faible croissance, de la corruption ou des conflits. On parle de malédiction des ressources.|J. Sachs et A. Warner, 1995
+economie|Le pétrole et les matières premières|Le baril|Le pétrole se mesure en barils de 159 litres environ, une unité héritée des tonneaux utilisés en Pennsylvanie au XIXe siècle.|Histoire du pétrole
+economie|L'économie agricole|Une part qui recule|En France, l'agriculture employait environ un actif sur trois en 1950. Aujourd'hui, c'est environ 2 %, mais la production a fortement augmenté.|INSEE
+economie|L'économie agricole|La PAC|La politique agricole commune européenne, créée en 1962, soutient les agriculteurs. Elle reste l'un des premiers postes du budget de l'UE.|Commission européenne
+economie|L'économie agricole|Des prix instables|La météo fait varier les récoltes, et donc les prix. Une bonne récolte peut paradoxalement faire baisser le revenu des agriculteurs.|Économie agricole
+economie|L'économie agricole|Des rendements multipliés|Dans les années 1960-1970, de nouvelles semences de blé et de riz, avec engrais et irrigation, ont fait bondir les récoltes en Inde et au Mexique. Les sols et les nappes en ont souffert.|N. Borlaug
+economie|L'économie agricole|Le revenu paysan|Beaucoup d'agriculteurs gagnent peu, car ils pèsent peu face à la grande distribution et à l'industrie agroalimentaire.|INSEE
+economie|Le tourisme|1,5 milliard de voyages|Avant 2020, on comptait environ 1,5 milliard d'arrivées internationales par an. Le tourisme pèse lourd dans l'emploi de nombreux pays.|Organisation mondiale du tourisme
+economie|Le tourisme|La France en tête|La France est souvent le pays le plus visité au monde, avec près de 100 millions de touristes étrangers par an.|Atout France
+economie|Le tourisme|Trop de visiteurs|Certaines villes très visitées limitent les paquebots, plafonnent les locations de courte durée ou instaurent une taxe d'entrée pour les visiteurs à la journée.|Organisation mondiale du tourisme
+economie|Le tourisme|Les congés payés|En 1936, le Front populaire instaure deux semaines de congés payés en France. Des milliers d'ouvriers découvrent la mer pour la première fois.|Histoire sociale
+economie|Le tourisme|La dépendance|Certaines îles vivent presque entièrement du tourisme. Une crise, comme la pandémie de 2020, peut ruiner leur économie.|Banque mondiale
+economie|L'économie chinoise|Les réformes de 1978|Deng Xiaoping ouvre l'économie chinoise au marché et aux investissements étrangers. Commence une croissance spectaculaire.|Histoire de la Chine
+economie|L'économie chinoise|L'usine du monde|Grâce à une main-d'œuvre nombreuse, la Chine devient le premier exportateur de biens manufacturés au monde.|OMC
+economie|L'économie chinoise|Sortir de la pauvreté|Depuis 1980, environ 800 millions de Chinois sont sortis de l'extrême pauvreté, selon la Banque mondiale.|Banque mondiale, 2022
+economie|L'économie chinoise|Les zones économiques spéciales|Shenzhen, petit village de pêcheurs en 1980, devient une zone ouverte aux investisseurs. C'est aujourd'hui une métropole de plus de 17 millions d'habitants.|Histoire de la Chine
+economie|L'économie chinoise|Les défis|Vieillissement rapide de la population, endettement, immobilier en crise : la croissance chinoise ralentit nettement.|FMI
+economie|L'euro|Une monnaie commune|L'euro est lancé en 1999 pour les marchés, puis en pièces et billets le 1er janvier 2002. Il est utilisé par 20 pays de l'Union européenne.|Banque centrale européenne
+economie|L'euro|Les billets sans visages|Les billets en euros montrent des fenêtres, des portes et des ponts imaginaires, de styles architecturaux différents, pour ne favoriser aucun pays.|BCE
+economie|L'euro|Les pièces nationales|Une face des pièces est commune, l'autre propre à chaque pays. Toutes sont utilisables dans toute la zone euro.|BCE
+economie|L'euro|Avantages et contraintes|L'euro facilite les échanges et supprime les frais de change. Mais les pays ne peuvent plus ajuster seuls leur taux d'intérêt ou dévaluer leur monnaie.|Économie monétaire
+economie|L'euro|La crise de l'euro|En 2010, la Grèce ne peut plus rembourser sa dette. La zone euro traverse une crise grave, et des plans d'aide sont mis en place.|Histoire économique
+economie|Les syndicats|Défendre les salariés|Un syndicat regroupe des salariés pour défendre leurs intérêts : salaires, conditions de travail, emploi.|Code du travail
+economie|Les syndicats|Légalisés en 1884|En France, la loi Waldeck-Rousseau autorise les syndicats en 1884. Avant, ils étaient interdits.|Loi du 21 mars 1884
+economie|Les syndicats|Peu d'adhérents en France|Environ 10 % des salariés français sont syndiqués, l'un des taux les plus bas d'Europe. Pourtant, les accords négociés couvrent presque tous les salariés.|DARES
+economie|Les syndicats|La négociation collective|Syndicats et patronat négocient des accords sur les salaires ou le temps de travail, qui s'appliquent à toute une branche.|Code du travail
+economie|Les syndicats|Le modèle nordique|En Suède ou au Danemark, une majorité de salariés sont syndiqués, notamment parce que les syndicats gèrent souvent l'assurance chômage.|OCDE
+economie|La publicité|Créer le désir|La publicité cherche à faire connaître un produit et à donner envie de l'acheter, souvent en l'associant à des émotions.|Marketing
+economie|La publicité|Les réclames d'autrefois|Au XIXe siècle, les affiches colorées envahissent les murs des villes. Des artistes comme Toulouse-Lautrec en dessinent.|Histoire de la publicité
+economie|La publicité|Le ciblage publicitaire|Les réseaux sociaux affichent des publicités choisies selon nos clics, nos likes et notre localisation. Les annonceurs paient plus cher ce ciblage précis.|Économie numérique
+economie|La publicité|La publicité pour enfants|Les jeunes enfants ne distinguent pas toujours la publicité d'un programme. Plusieurs pays l'encadrent dans les émissions pour enfants.|ARCOM
+economie|La publicité|La loi Évin|En France, la loi Évin de 1991 interdit la publicité pour le tabac et encadre strictement celle pour l'alcool.|Loi Évin, 1991
+economie|L'économie circulaire|Fini le jetable|L'économie circulaire veut remplacer le modèle « extraire, fabriquer, jeter » par un modèle où l'on réutilise et recycle les ressources.|ADEME
+economie|L'économie circulaire|Réparer plutôt que jeter|Depuis 2021, en France, un indice de réparabilité indique si un appareil électronique est facile à réparer.|Loi AGEC, 2020
+economie|L'économie circulaire|Un délit en France|Depuis 2015, raccourcir volontairement la durée de vie d'un produit pour pousser à en racheter un est puni par la loi française. Le prouver reste très difficile.|Loi de transition énergétique, 2015
+economie|L'économie circulaire|L'économie de la fonctionnalité|Plutôt que de vendre un objet, on vend son usage : location de vélos, de machines ou d'éclairage. Le fabricant a intérêt à ce qu'il dure.|ADEME
+economie|L'économie circulaire|La seconde main|Vêtements, téléphones, meubles : le marché de l'occasion explose, porté par les plateformes en ligne.|ADEME
+economie|Le microcrédit|Prêter aux plus pauvres|Le microcrédit consiste à prêter de petites sommes à des personnes exclues des banques, pour lancer une activité.|Microfinance
+economie|Le microcrédit|Muhammad Yunus|En 1976, l'économiste bangladais Muhammad Yunus prête 27 dollars à des femmes d'un village. Il fonde ensuite la Grameen Bank.|M. Yunus
+economie|Le microcrédit|Un prix Nobel de la paix|En 2006, Yunus et la Grameen Bank reçoivent le prix Nobel de la paix.|Fondation Nobel, 2006
+economie|Le microcrédit|Des femmes surtout|La majorité des emprunteurs du microcrédit sont des femmes, qui remboursent très souvent leurs prêts.|Microfinance
+economie|Le microcrédit|Un bilan nuancé|Des études rigoureuses montrent que le microcrédit aide certains entrepreneurs, mais réduit rarement la pauvreté de façon massive.|Banerjee et al., 2015
+economie|Les paradis fiscaux|Des pays peu taxés|Un paradis fiscal impose très peu les entreprises ou les fortunes et garde le secret sur les comptes. Les capitaux y affluent.|OCDE
+economie|Les paradis fiscaux|L'optimisation fiscale|Des multinationales déclarent leurs bénéfices dans les pays où l'impôt est faible, parfois légalement, grâce à des montages complexes.|OCDE
+economie|Les paradis fiscaux|Les Panama Papers|En 2016, des journalistes du monde entier révèlent des millions de documents sur des sociétés cachées dans des paradis fiscaux.|ICIJ, 2016
+economie|Les paradis fiscaux|L'impôt minimum mondial|En 2021, environ 140 pays s'accordent sur un taux d'impôt minimum de 15 % pour les grandes multinationales.|OCDE, 2021
+economie|Les paradis fiscaux|Combien d'argent caché ?|L'économiste Gabriel Zucman estime qu'environ 8 % de la richesse financière des ménages dans le monde est détenue dans des paradis fiscaux.|G. Zucman, 2013
+economie|Fixer un prix|Le coût de revient|Pour fixer un prix, l'entreprise doit d'abord couvrir ses coûts : matières, salaires, loyer, transport.|Gestion
+economie|Fixer un prix|Les prix en 9|9,99 € paraît bien moins cher que 10 €, car on lit d'abord le premier chiffre. Ce petit effet est utilisé partout.|Thomas et Morwitz, 2005
+economie|Fixer un prix|Le prix dynamique|Billets d'avion, hôtels, VTC : les prix varient selon la demande en temps réel, grâce aux algorithmes.|Économie numérique
+economie|Fixer un prix|Le prix d'appel|Un magasin vend un produit à perte pour attirer des clients qui achèteront autre chose. En France, la revente à perte est encadrée.|Code de commerce
+economie|Fixer un prix|Le leurre|Ajouter une option chère que personne n'achète fait paraître l'option moyenne plus raisonnable. C'est l'effet de leurre.|D. Ariely, 2008
+economie|L'économie informelle|Le travail non déclaré|L'économie informelle regroupe les activités non déclarées à l'État : petits boulots, ventes de rue, travail au noir.|OIT
+economie|L'économie informelle|Majoritaire dans le monde|Selon l'Organisation internationale du travail, environ 60 % des travailleurs du monde ont un emploi informel.|OIT, 2018
+economie|L'économie informelle|Sans protection|Les travailleurs informels n'ont souvent ni assurance maladie, ni retraite, ni protection en cas d'accident.|OIT
+economie|L'économie informelle|Le travail domestique|Le travail à la maison, cuisine, ménage, soins aux enfants, n'est pas compté dans le PIB, alors qu'il représente une valeur énorme.|INSEE
+economie|L'économie informelle|Le PIB et la drogue|Depuis 2018, l'INSEE intègre une estimation du trafic de drogue dans le PIB, pour suivre les règles européennes.|INSEE, 2018
+economie|Le prix Nobel d'économie|Le prix de la banque de Suède|Le prix d'économie a été créé en 1968 par la Banque de Suède pour ses 300 ans. Il est remis avec les autres Nobel, mais Alfred Nobel ne l'avait pas prévu.|Fondation Nobel
+economie|Le prix Nobel d'économie|Esther Duflo|En 2019, la Française Esther Duflo reçoit le prix avec Abhijit Banerjee et Michael Kremer, pour leurs expériences contre la pauvreté.|Fondation Nobel, 2019
+economie|Le prix Nobel d'économie|Daniel Kahneman|En 2002, le psychologue Daniel Kahneman reçoit le prix d'économie pour ses travaux sur les biais de décision.|Fondation Nobel, 2002
+economie|Le prix Nobel d'économie|Claudia Goldin|En 2023, Claudia Goldin est récompensée pour ses travaux sur l'histoire du travail des femmes et les écarts de salaire.|Fondation Nobel, 2023
+economie|Le prix Nobel d'économie|Une majorité d'Américains|Une grande partie des lauréats travaillent aux États-Unis. Peu de femmes ont reçu ce prix : Ostrom, Duflo et Goldin.|Fondation Nobel
+economie|Les enchères|Vendre au plus offrant|Une enchère met des acheteurs en concurrence : le bien revient à celui qui propose le prix le plus élevé.|Théorie des enchères
+economie|Les enchères|L'enchère hollandaise|Aux Pays-Bas, les fleurs se vendent avec un prix qui descend sur une horloge. Le premier qui appuie sur son bouton emporte le lot.|Royal FloraHolland
+economie|Les enchères|Drouot et Christie's|Les grandes maisons de ventes font monter les prix des tableaux. En 2017, un tableau attribué à Léonard de Vinci est vendu 450 millions de dollars.|Christie's, 2017
+economie|Les enchères|La malédiction du vainqueur|Celui qui gagne une enchère est souvent celui qui a le plus surestimé la valeur du bien. Il risque donc d'avoir payé trop cher.|R. Thaler, 1988
+economie|Les enchères|Les fréquences mobiles|Les États vendent aux enchères les fréquences de téléphonie mobile. Ces ventes, conçues par des économistes, rapportent des milliards.|Prix Nobel 2020, Milgrom et Wilson

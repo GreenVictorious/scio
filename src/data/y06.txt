@@ -1,0 +1,85 @@
+cuisine|Les sauces mères|Cinq sauces de base|Le chef Auguste Escoffier classe les sauces françaises autour de cinq sauces mères, d'où dérivent des dizaines d'autres.|A. Escoffier, 1903
+cuisine|Les sauces mères|La béchamel|Lait épaissi par un roux, mélange de beurre et de farine cuits ensemble. Elle nappe les lasagnes et le croque-monsieur.|Larousse gastronomique
+cuisine|Les sauces mères|Le velouté|Un bouillon clair, de volaille ou de poisson, lié avec un roux blond. Il donne une sauce douce et soyeuse.|Larousse gastronomique
+cuisine|Les sauces mères|L'espagnole|Un fond brun de veau, lié et longuement réduit avec des légumes et de la tomate. C'est la base de la sauce demi-glace.|A. Escoffier, 1903
+cuisine|Les sauces mères|La hollandaise et la tomate|Les deux dernières : une émulsion de jaunes d'œufs et de beurre, et une sauce tomate cuisinée avec du lard et des aromates.|A. Escoffier, 1903
+cuisine|Les champignons|Ni plante ni animal|Les champignons forment un règne à part. Ce que l'on mange n'est que le fruit d'un vaste réseau souterrain de filaments.|Biologie
+cuisine|Les champignons|Le champignon de Paris|Il est cultivé depuis le XVIIe siècle dans les anciennes carrières souterraines autour de Paris, à l'abri de la lumière.|Histoire agricole
+cuisine|Les champignons|Ne jamais laver à grande eau|Les champignons absorbent l'eau comme une éponge. Mieux vaut les brosser ou les essuyer, pour qu'ils dorent au lieu de bouillir.|Techniques culinaires
+cuisine|Les champignons|La cueillette prudente|Certains champignons mortels ressemblent à des espèces comestibles. En France, les pharmaciens peuvent aider à identifier une récolte.|ANSES
+cuisine|Les champignons|La truffe|Ce champignon souterrain se cherche avec des chiens ou des cochons. La truffe noire du Périgord peut dépasser 1 000 € le kilo.|Histoire agricole
+cuisine|Les fruits de mer|Mollusques et crustacés|Les fruits de mer regroupent les coquillages, comme huîtres et moules, et les crustacés, comme crevettes, crabes et homards.|Larousse gastronomique
+cuisine|Les fruits de mer|L'ostréiculture|La France est le premier producteur d'huîtres d'Europe. Elles grandissent environ trois ans en mer avant d'être vendues.|Comité national de la conchyliculture
+cuisine|Les fruits de mer|Les mois en « r »|Le vieux dicton conseillait de manger les huîtres seulement les mois en « r ». En été, elles sont laiteuses et se conservaient mal sans réfrigération.|Ifremer
+cuisine|Les fruits de mer|Les moules de bouchot|Elles poussent accrochées à des pieux de bois plantés en mer. Cette technique serait née en Charente au XIIIe siècle.|Ifremer
+cuisine|Les fruits de mer|Pourquoi le homard rougit|Sa carapace contient un pigment rouge lié à une protéine qui le rend bleu-gris. La chaleur libère le pigment, et le homard devient rouge.|Chimie alimentaire
+cuisine|Les soupes|La plus vieille recette|Dès qu'on a su faire des récipients résistant au feu, on a fait bouillir de l'eau avec des aliments. La soupe est l'un des plats les plus anciens.|Histoire de l'alimentation
+cuisine|Les soupes|Le gaspacho|Cette soupe andalouse se mange froide : tomates, poivron, concombre, ail, huile d'olive et pain, mixés ensemble.|Cuisine espagnole
+cuisine|Les soupes|Le pho|Cette soupe vietnamienne associe un bouillon de bœuf parfumé à l'anis étoilé, des nouilles de riz et des herbes fraîches.|Cuisine vietnamienne
+cuisine|Les soupes|La soupe à l'oignon|Oignons longuement caramélisés, bouillon, pain et fromage gratiné : un classique des bistrots parisiens.|Cuisine française
+cuisine|Les soupes|Le bortsch|Cette soupe d'Europe de l'Est doit sa couleur rouge vif à la betterave. Sa tradition ukrainienne est inscrite au patrimoine de l'Unesco.|Unesco, 2022
+cuisine|Les sandwichs|Le croque-monsieur|Pain de mie, jambon, fromage et béchamel, dorés au four ou à la poêle. Il apparaît sur les cartes des cafés parisiens vers 1910.|Histoire de l'alimentation
+cuisine|Les sandwichs|Le jambon-beurre|La France en vend plus d'un milliard par an. Une baguette, du beurre et du jambon : rien de plus.|Gira Conseil
+cuisine|Les sandwichs|Le banh mi|Ce sandwich vietnamien unit la baguette héritée de la colonisation française, la coriandre, les légumes marinés et la viande grillée.|Cuisine vietnamienne
+cuisine|Les sandwichs|Le hamburger|Le steak haché dans un pain rond se popularise aux États-Unis au début du XXe siècle, avant de conquérir le monde.|Histoire de l'alimentation
+cuisine|Les sandwichs|Le pan bagnat|À Nice, ce pain rond est garni de thon, d'œuf, de tomate, d'olives et d'huile d'olive. Son nom signifie « pain mouillé ».|Cuisine niçoise
+cuisine|La cuisine chinoise|Huit grandes cuisines|La Chine distingue traditionnellement huit cuisines régionales, comme celles du Sichuan, du Guangdong ou du Shandong.|Cuisine chinoise
+cuisine|La cuisine chinoise|Le wok|Cette poêle profonde chauffe très fort. On y fait sauter les aliments coupés petits en quelques minutes, en remuant sans cesse.|Techniques culinaires
+cuisine|La cuisine chinoise|Le poivre du Sichuan|Ce n'est pas un vrai poivre. Il provoque un étrange picotement qui engourdit les lèvres, associé au piment dans le goût « ma la ».|Cuisine chinoise
+cuisine|La cuisine chinoise|Le dim sum|À Canton, on partage au petit déjeuner de petites bouchées cuites à la vapeur, servies dans des paniers en bambou, avec du thé.|Cuisine chinoise
+cuisine|La cuisine chinoise|Manger avec des baguettes|Utilisées depuis plus de 3 000 ans en Chine, elles se sont répandues au Japon, en Corée et au Vietnam. Les aliments arrivent donc déjà coupés.|Histoire de l'alimentation
+cuisine|La cuisine du Maghreb|Le couscous|Semoule de blé dur roulée à la main, cuite à la vapeur. Le savoir-faire du couscous est inscrit au patrimoine de l'Unesco depuis 2020.|Unesco, 2020
+cuisine|La cuisine du Maghreb|Le tajine|C'est à la fois un plat et le récipient en terre au couvercle conique où il mijote. La vapeur retombe sur les aliments et les garde moelleux.|Cuisine marocaine
+cuisine|La cuisine du Maghreb|Le sucré-salé|Agneau aux pruneaux, pastilla au pigeon et à la cannelle : la cuisine marocaine aime mêler sucre et viande.|Cuisine marocaine
+cuisine|La cuisine du Maghreb|Le ras el-hanout|Son nom signifie « la tête de l'épicerie » : c'est le meilleur mélange du marchand, qui peut contenir plus de vingt épices.|Cuisine marocaine
+cuisine|La cuisine du Maghreb|Le thé à la menthe|Thé vert, menthe fraîche et beaucoup de sucre, versé de haut pour faire mousser. On l'offre en signe d'hospitalité.|Cuisine maghrébine
+cuisine|La cuisine libanaise|Le mezzé|Au Liban, le repas commence par une multitude de petits plats partagés : houmous, taboulé, falafels, caviar d'aubergine.|Cuisine libanaise
+cuisine|La cuisine libanaise|Le vrai taboulé|Au Liban, c'est surtout un plat de persil, avec un peu de boulgour, de tomate, de citron et d'huile. Pas une salade de semoule.|Cuisine libanaise
+cuisine|La cuisine libanaise|La moutabal|Aubergines grillées sur la flamme jusqu'à être fumées, puis écrasées avec du tahini et du citron. Le goût fumé fait tout.|Cuisine libanaise
+cuisine|La cuisine libanaise|Le zaatar|Mélange de thym sauvage, de sumac et de sésame, étalé sur une galette avec de l'huile d'olive au petit déjeuner.|Cuisine libanaise
+cuisine|La cuisine libanaise|Le sumac|Cette baie rouge séchée et moulue apporte une acidité citronnée. Elle remplaçait le citron avant son arrivée dans la région.|Cuisine du Proche-Orient
+cuisine|La cuisine américaine|Le Thanksgiving|Le quatrième jeudi de novembre, les Américains partagent une dinde rôtie, de la purée et une tarte à la citrouille.|Histoire des États-Unis
+cuisine|La cuisine américaine|Le barbecue lent|Dans le sud des États-Unis, le barbecue consiste à fumer la viande pendant des heures à basse température, jusqu'à ce qu'elle s'effiloche.|Cuisine américaine
+cuisine|La cuisine américaine|La cuisine cajun|Descendants des Acadiens francophones, les Cajuns de Louisiane ont créé le gumbo et le jambalaya, plats riches et épicés.|Cuisine de Louisiane
+cuisine|La cuisine américaine|Le beurre de cacahuète|Il devient populaire aux États-Unis au début du XXe siècle. Le sandwich beurre de cacahuète et confiture est un classique des écoliers.|Histoire de l'alimentation
+cuisine|La cuisine américaine|Les pancakes|Épaisses et moelleuses grâce à la levure chimique, ces crêpes se servent au petit déjeuner avec du sirop d'érable.|Cuisine américaine
+cuisine|La cuisine espagnole|Les tapas|En Espagne, on grignote de petites portions dans les bars : olives, jambon, croquettes. Elles se partagent debout, entre amis.|Cuisine espagnole
+cuisine|La cuisine espagnole|La paella|Née près de Valence, elle se cuisait dans une grande poêle plate au feu de bois. La vraie paella valencienne contient poulet, lapin et haricots.|Cuisine espagnole
+cuisine|La cuisine espagnole|Le jambon ibérique|Les meilleurs proviennent de porcs noirs nourris aux glands en liberté. Il sèche parfois plus de trois ans.|Cuisine espagnole
+cuisine|La cuisine espagnole|La tortilla|Omelette épaisse aux pommes de terre et souvent à l'oignon. En Espagne, le débat « avec ou sans oignon » divise.|Cuisine espagnole
+cuisine|La cuisine espagnole|Les horaires|En Espagne, on déjeune souvent vers 14 heures et on dîne vers 21 ou 22 heures, bien plus tard que dans le reste de l'Europe.|INE Espagne
+cuisine|La cuisine coréenne|Le kimchi|Chou fermenté avec piment, ail et gingembre. Chaque famille coréenne a sa recette, et le kimjang, sa préparation collective, est à l'Unesco.|Unesco, 2013
+cuisine|La cuisine coréenne|Le bibimbap|Un bol de riz garni de légumes, de viande, d'un œuf et de pâte de piment, qu'on mélange juste avant de manger.|Cuisine coréenne
+cuisine|La cuisine coréenne|Les banchan|Le repas coréen s'accompagne de nombreux petits plats d'accompagnement, servis gratuitement et souvent resservis.|Cuisine coréenne
+cuisine|La cuisine coréenne|Le barbecue coréen|La viande marinée grille au centre de la table. On l'enveloppe dans une feuille de laitue avec de la sauce et de l'ail.|Cuisine coréenne
+cuisine|La cuisine coréenne|Le gochujang|Cette pâte de piment fermentée, à base de riz gluant et de soja, est sucrée, salée et piquante à la fois.|Cuisine coréenne
+cuisine|Les desserts du monde|Le tiramisu|Biscuits trempés dans le café, crème au mascarpone et cacao. Son nom signifie « remonte-moi » en italien.|Cuisine italienne
+cuisine|Les desserts du monde|Le mochi|Au Japon, le riz gluant est pilé jusqu'à former une pâte élastique, souvent fourrée de purée de haricots rouges.|Cuisine japonaise
+cuisine|Les desserts du monde|Le baklava|Feuilles de pâte très fines, fruits secs et sirop de miel : ce dessert est apprécié de la Turquie à la Grèce.|Cuisine ottomane
+cuisine|Les desserts du monde|La pavlova|Meringue croquante dehors, moelleuse dedans, garnie de crème et de fruits. Australiens et Néo-Zélandais se disputent son invention.|Cuisine océanienne
+cuisine|Les desserts du monde|Le gulab jamun|En Inde, ces boulettes de lait frites trempent dans un sirop parfumé à la rose et à la cardamome.|Cuisine indienne
+cuisine|Les fruits exotiques|La banane|Les bananes que l'on mange sont presque toutes d'une seule variété, la Cavendish. Une maladie pourrait la menacer.|FAO
+cuisine|Les fruits exotiques|L'ananas|Il met près de deux ans à pousser. Il contient une enzyme, la bromélaïne, qui attendrit la viande et picote la langue.|Botanique
+cuisine|Les fruits exotiques|La mangue|Originaire d'Inde, c'est l'un des fruits les plus consommés au monde. L'Inde en reste le premier producteur.|FAO
+cuisine|Les fruits exotiques|Le kiwi|Originaire de Chine, il s'appelait « groseille de Chine ». Les Néo-Zélandais l'ont rebaptisé du nom de leur oiseau national.|Histoire agricole
+cuisine|Les fruits exotiques|Le fruit du dragon|Le pitaya pousse sur un cactus. Sa chair blanche ou rose est parsemée de petites graines noires.|Botanique
+cuisine|Les noix et graines|Ce ne sont pas toujours des noix|La cacahuète est une légumineuse qui pousse sous terre. L'amande est le noyau d'un fruit proche de la pêche.|Botanique
+cuisine|Les noix et graines|La noix de cajou|Elle pousse sous un faux fruit appelé pomme de cajou. Sa coque contient une substance irritante, d'où un décorticage délicat.|Botanique
+cuisine|Les noix et graines|La graine de sésame|Cultivé depuis l'Antiquité, le sésame donne de l'huile et du tahini. Sa capsule s'ouvre d'un coup à maturité : « Sésame, ouvre-toi ».|Botanique
+cuisine|Les noix et graines|Torréfier pour plus de goût|Faire griller noix et graines à sec quelques minutes développe des arômes grâce à la réaction de Maillard.|Chimie alimentaire
+cuisine|Les noix et graines|Les allergies|L'arachide et les fruits à coque font partie des allergènes que les restaurants doivent obligatoirement signaler en Europe.|Règlement UE 1169/2011
+cuisine|Le barbecue|Cuire sur les braises|La cuisson au barbecue se fait sur des braises et non sur des flammes, qui brûleraient la surface avant que l'intérieur ne cuise.|Techniques culinaires
+cuisine|Le barbecue|Cuisson directe et indirecte|Directe, l'aliment est au-dessus des braises. Indirecte, il est à côté, couvercle fermé, comme dans un four.|Techniques culinaires
+cuisine|Le barbecue|L'asado|En Argentine, l'asado est un rituel : des quantités de viande grillent lentement au feu de bois, pendant des heures.|Cuisine argentine
+cuisine|Le barbecue|Le braai|En Afrique du Sud, le braai est si important qu'un jour national lui est consacré, le 24 septembre.|Afrique du Sud
+cuisine|Le barbecue|Attention au carbonisé|Les parties noircies contiennent des composés potentiellement cancérigènes. Mieux vaut éviter que la graisse ne coule sur les braises.|ANSES
+cuisine|Le service à table|Le service à la française|Jusqu'au XIXe siècle, tous les plats étaient posés en même temps sur la table, et chacun se servait.|Histoire de la table
+cuisine|Le service à table|Le service à la russe|Introduit en France vers 1810, il sert les plats les uns après les autres, chauds. C'est notre ordre entrée, plat, dessert.|Histoire de la table
+cuisine|Le service à table|La fourchette|Venue de Byzance par l'Italie, la fourchette se répand lentement en France. Longtemps, on mangeait avec un couteau et les doigts.|Histoire de la table
+cuisine|Le service à table|L'ordre des verres|Sur une table dressée, les verres se placent du plus grand au plus petit : eau, vin rouge, vin blanc. On les utilise de l'extérieur vers l'intérieur.|Art de la table
+cuisine|Le service à table|Le restaurant|Les premiers restaurants modernes apparaissent à Paris à la fin du XVIIIe siècle. Le mot désignait d'abord un bouillon qui « restaure ».|Histoire de la gastronomie
+cuisine|Les grands chefs|Carême, roi des chefs|Au début du XIXe siècle, Antonin Carême cuisine pour Talleyrand et les rois. Il réalise des pièces montées en forme de monuments.|Histoire de la gastronomie
+cuisine|Les grands chefs|Escoffier|Auguste Escoffier organise la cuisine en brigade, avec un chef par poste. Ce système est toujours utilisé dans les restaurants.|Histoire de la gastronomie
+cuisine|Les grands chefs|Paul Bocuse|Figure de la nouvelle cuisine, il garde trois étoiles Michelin pendant plus de 50 ans. Un concours mondial porte son nom.|Bocuse d'Or
+cuisine|Les grands chefs|Des assiettes plus légères|Dans les années 1970, des chefs français allègent les sauces, raccourcissent les cuissons et soignent le dressage. On parle de nouvelle cuisine.|Gault et Millau, 1973
+cuisine|Les grands chefs|Le guide Michelin|Créé en 1900 par le fabricant de pneus pour encourager les voyages en voiture, il attribue des étoiles aux restaurants depuis 1926.|Michelin

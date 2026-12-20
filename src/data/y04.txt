@@ -1,0 +1,85 @@
+cinema|Charlie Chaplin|Le vagabond|En 1914, Charlie Chaplin invente Charlot, le vagabond au chapeau melon, à la canne et aux grandes chaussures. Il devient la figure la plus célèbre du muet.|C. Chaplin
+cinema|Charlie Chaplin|Une enfance misérable|Né à Londres en 1889, Chaplin grandit dans la pauvreté, entre orphelinats et une mère internée. Cette enfance nourrit la tendresse de ses films.|Biographie de Chaplin
+cinema|Charlie Chaplin|Les Temps modernes|En 1936, Charlot est broyé par les machines d'une usine. Le film critique le travail à la chaîne et la crise économique.|C. Chaplin, 1936
+cinema|Charlie Chaplin|Le Dictateur|En 1940, Chaplin ridiculise Hitler dans son premier vrai film parlant. Il termine par un long discours pour la paix et la démocratie.|C. Chaplin, 1940
+cinema|Charlie Chaplin|Tout contrôler|Chaplin écrivait, réalisait, jouait, produisait et composait la musique de ses films. Il pouvait refaire une scène des centaines de fois.|Biographie de Chaplin
+cinema|Stanley Kubrick|Un perfectionniste|Stanley Kubrick refaisait parfois une prise des dizaines de fois. Il a réalisé seulement 13 longs métrages en près de 50 ans.|S. Kubrick
+cinema|Stanley Kubrick|2001, l'Odyssée de l'espace|En 1968, Kubrick raconte l'histoire de l'humanité, des singes à l'espace. Le film, presque sans dialogues, impressionne encore par ses images.|S. Kubrick, 1968
+cinema|Stanley Kubrick|HAL 9000|Dans « 2001 », l'ordinateur de bord HAL, à la voix calme, finit par se retourner contre l'équipage. Il incarne la peur des machines intelligentes.|S. Kubrick, 1968
+cinema|Stanley Kubrick|Des bougies pour filmer|Pour « Barry Lyndon », en 1975, Kubrick tourne des scènes éclairées uniquement à la bougie, grâce à des objectifs conçus pour la NASA.|S. Kubrick, 1975
+cinema|Stanley Kubrick|Tous les genres|Guerre, science-fiction, horreur avec « Shining », film historique, comédie noire : Kubrick a exploré presque tous les genres.|Filmographie de Kubrick
+cinema|Steven Spielberg|Le blockbuster d'été|En 1975, « Les Dents de la mer » attire les foules en plein été. Le film invente le modèle du blockbuster.|S. Spielberg, 1975
+cinema|Steven Spielberg|Le jeune prodige|Spielberg réalise des films en super 8 dès l'adolescence. À 26 ans, il signe déjà son premier long métrage pour le cinéma.|Biographie de Spielberg
+cinema|Steven Spielberg|E.T.|En 1982, l'histoire d'un enfant et d'un extraterrestre perdu devient l'un des plus grands succès de l'histoire du cinéma.|S. Spielberg, 1982
+cinema|Steven Spielberg|La Liste de Schindler|En 1993, Spielberg raconte en noir et blanc comment un industriel allemand a sauvé plus d'un millier de Juifs.|S. Spielberg, 1993
+cinema|Steven Spielberg|Jurassic Park|En 1993, les dinosaures en images de synthèse de Jurassic Park révolutionnent les effets spéciaux.|S. Spielberg, 1993
+cinema|Miyazaki|La naissance de Ghibli|En 1985, Hayao Miyazaki et Isao Takahata fondent le studio Ghibli, au Japon. Ses films dessinés à la main sont admirés dans le monde entier.|Studio Ghibli
+cinema|Miyazaki|Mon voisin Totoro|En 1988, deux sœurs découvrent un esprit de la forêt géant et doux. Totoro devient le logo du studio.|H. Miyazaki, 1988
+cinema|Miyazaki|Princesse Mononoké|En 1997, ce film oppose des humains qui exploitent la forêt aux dieux animaux qui la protègent. Il bat alors des records au Japon.|H. Miyazaki, 1997
+cinema|Miyazaki|La nature et la guerre|Les films de Miyazaki parlent souvent du respect de la nature, de la folie de la guerre et d'héroïnes courageuses.|Studio Ghibli
+cinema|Miyazaki|Le goût du vol|Fils d'un fabricant de pièces d'avion, Miyazaki fait voler ses personnages dans presque tous ses films.|H. Miyazaki
+cinema|Pixar|Le premier long en synthèse|En 1995, « Toy Story » est le premier long métrage entièrement réalisé en images de synthèse.|Pixar, 1995
+cinema|Pixar|Steve Jobs et Pixar|Steve Jobs rachète en 1986 la division graphique de Lucasfilm et la transforme en studio : Pixar.|Histoire de Pixar
+cinema|Pixar|Des émotions pour adultes|Les films Pixar parlent aussi aux adultes : le deuil dans « Là-haut », les souvenirs dans « Vice-versa », la mort dans « Coco ».|Pixar
+cinema|Pixar|La lampe|Le logo de Pixar, une petite lampe qui saute, vient d'un court métrage de 1986, « Luxo Jr. ».|Pixar, 1986
+cinema|Pixar|Des années de travail|Un film Pixar demande environ quatre à cinq ans de travail et des centaines d'artistes. Chaque image peut prendre des heures de calcul.|Pixar
+cinema|L'âge d'or d'Hollywood|Le système des studios|Des années 1920 aux années 1950, quelques grands studios contrôlent tout : acteurs sous contrat, production, et même les salles.|Histoire du cinéma
+cinema|L'âge d'or d'Hollywood|Fabriquer des stars|Les studios fabriquent des vedettes, choisissent leurs noms, leur image et parfois leur vie privée.|Histoire du cinéma
+cinema|L'âge d'or d'Hollywood|Le code Hays|De 1934 aux années 1960, un code interdit de montrer certaines choses à l'écran : baisers trop longs, crimes impunis, nudité.|Code Hays, 1934
+cinema|L'âge d'or d'Hollywood|Le Magicien d'Oz|En 1939, le film passe du sépia à la couleur quand Dorothy arrive au pays d'Oz. Sa chanson « Over the Rainbow » devient un classique.|V. Fleming, 1939
+cinema|L'âge d'or d'Hollywood|Casablanca|En 1942, ce film tourné en pleine guerre devient un classique, avec des répliques restées célèbres.|M. Curtiz, 1942
+cinema|Les super-héros|Des comics à l'écran|Superman apparaît en 1938 dans les bandes dessinées américaines. Le cinéma l'adapte dès les années 1940, puis avec succès en 1978.|DC Comics
+cinema|Les super-héros|Un univers partagé|Depuis 2008, Marvel relie ses films dans un même univers, où les héros se croisent. Une méthode inspirée des séries télévisées.|Marvel Studios
+cinema|Les super-héros|Avengers: Endgame|En 2019, ce film devient brièvement le plus gros succès de l'histoire du box-office mondial.|Box Office Mojo
+cinema|Les super-héros|La fatigue des super-héros|Après des années de domination, certains films de super-héros font moins d'entrées. Les critiques parlent de lassitude du public.|Industrie du cinéma
+cinema|Les super-héros|Des mythes modernes|Comme les héros grecs, les super-héros incarnent des valeurs et des peurs de leur époque : la puissance, la responsabilité, la différence.|Analyse culturelle
+cinema|Le cinéma de Hong Kong|Le kung-fu à l'écran|Dans les années 1970, Hong Kong produit des films d'arts martiaux qui conquièrent le monde.|Histoire du cinéma
+cinema|Le cinéma de Hong Kong|Bruce Lee, l'icône|Avec « La Fureur du dragon » ou « Opération Dragon », Bruce Lee devient une star mondiale. Il meurt en 1973 à 32 ans.|B. Lee
+cinema|Le cinéma de Hong Kong|Jackie Chan|Jackie Chan mêle kung-fu et comédie burlesque. Il réalise lui-même ses cascades et s'est blessé de nombreuses fois.|J. Chan
+cinema|Le cinéma de Hong Kong|John Woo|Ce réalisateur invente un style d'action très chorégraphié, avec des fusillades au ralenti et des colombes.|J. Woo
+cinema|Le cinéma de Hong Kong|In the Mood for Love|En 2000, Wong Kar-wai filme un amour retenu dans le Hong Kong des années 1960, avec des couleurs et une musique envoûtantes.|Wong Kar-wai, 2000
+cinema|Le cinéma africain|Ousmane Sembène|Le Sénégalais Ousmane Sembène est souvent appelé le père du cinéma africain. « La Noire de… », en 1966, est un film fondateur.|O. Sembène, 1966
+cinema|Le cinéma africain|Le Fespaco|Créé en 1969 à Ouagadougou, au Burkina Faso, le Fespaco est le plus grand festival de cinéma africain.|Fespaco
+cinema|Le cinéma africain|Nollywood|Le Nigeria produit des centaines de films par an, souvent à petit budget. Nollywood est l'une des plus grandes industries de films au monde en nombre de titres.|UNESCO
+cinema|Le cinéma africain|Timbuktu|En 2015, « Timbuktu » du Mauritanien Abderrahmane Sissako remporte sept César, dont celui du meilleur film.|César, 2015
+cinema|Le cinéma africain|Raconter son histoire|Les cinéastes africains veulent montrer l'Afrique par leurs propres yeux, loin des clichés des films occidentaux.|Histoire du cinéma
+cinema|Le cinéma iranien|Un cinéma reconnu|Malgré la censure, le cinéma iranien remporte des prix dans les plus grands festivals du monde.|Histoire du cinéma
+cinema|Le cinéma iranien|Abbas Kiarostami|Ses films, simples et poétiques, brouillent la frontière entre fiction et documentaire. Il obtient la Palme d'or en 1997.|Festival de Cannes, 1997
+cinema|Le cinéma iranien|Les enfants|Beaucoup de films iraniens ont des enfants pour héros, comme « Les Enfants du ciel », parfois pour échapper à la censure.|Histoire du cinéma
+cinema|Le cinéma iranien|Une séparation|En 2012, le film d'Asghar Farhadi remporte l'Oscar du meilleur film étranger. Il raconte un divorce qui tourne au drame moral.|A. Farhadi, 2011
+cinema|Le cinéma iranien|Tourner malgré tout|Interdit de tourner, Jafar Panahi a réalisé des films clandestinement, dont un dans un taxi, filmé avec une petite caméra.|J. Panahi, 2015
+cinema|Les Oscars|Depuis 1929|La première cérémonie des Oscars, en 1929, dure à peine un quart d'heure. Aujourd'hui, elle est retransmise dans le monde entier.|Académie des Oscars
+cinema|Les Oscars|La statuette|Haute de 34 centimètres, la statuette représente un chevalier tenant une épée, debout sur une bobine de film.|Académie des Oscars
+cinema|Les Oscars|Les records|« Ben-Hur », « Titanic » et « Le Retour du roi » partagent le record de 11 Oscars chacun.|Académie des Oscars
+cinema|Les Oscars|Une Palme et un Oscar|« Parasite », de Bong Joon-ho, remporte la Palme d'or en 2019 puis l'Oscar du meilleur film en 2020, un doublé très rare.|Académie des Oscars, 2020
+cinema|Les Oscars|L'erreur de 2017|En 2017, on annonce par erreur « La La Land » comme meilleur film. Le vrai gagnant était « Moonlight ». Une enveloppe avait été inversée.|Cérémonie des Oscars, 2017
+cinema|Les suites et remakes|Pourquoi tant de suites ?|Une suite rassure les producteurs : le public connaît déjà les personnages. Le risque financier est plus faible.|Économie du cinéma
+cinema|Les suites et remakes|La suite meilleure ?|Certaines suites dépassent l'original, comme « Le Parrain II », premier sequel à gagner l'Oscar du meilleur film.|Académie des Oscars, 1975
+cinema|Les suites et remakes|Le remake|Un remake est une nouvelle version d'un film existant. Hollywood refait souvent des films étrangers pour le public américain.|Industrie du cinéma
+cinema|Les suites et remakes|Les franchises|Une franchise exploite un univers sur de nombreux films, jeux et produits dérivés, comme Star Wars ou Harry Potter.|Économie du cinéma
+cinema|Les suites et remakes|Le préquel|Un préquel raconte ce qui s'est passé avant le film original. Le mot est formé sur « sequel », la suite.|Industrie du cinéma
+cinema|Le doublage et les sous-titres|Deux traditions|La France, l'Allemagne et l'Italie doublent beaucoup les films. Les pays nordiques et le Portugal préfèrent les sous-titres.|Industrie du cinéma
+cinema|Le doublage et les sous-titres|La voix française|Certains comédiens doublent toujours le même acteur pendant des décennies. Le public associe leur voix à la star.|Doublage
+cinema|Le doublage et les sous-titres|Synchroniser les lèvres|Les adaptateurs choisissent des mots qui correspondent aux mouvements de lèvres de l'acteur à l'écran.|Doublage
+cinema|Le doublage et les sous-titres|Des sous-titres courts|Un sous-titre doit être lu vite : on condense souvent le dialogue, avec environ 40 caractères par ligne au maximum.|Sous-titrage
+cinema|Le doublage et les sous-titres|Apprendre avec les sous-titres|Regarder des films en version originale sous-titrée aide à progresser en langues étrangères, surtout pour l'écoute.|Didactique des langues
+cinema|La censure au cinéma|Interdit aux mineurs|En France, une commission classe les films : tous publics, ou interdits aux moins de 12, 16 ou 18 ans.|CNC
+cinema|La censure au cinéma|Les sentiers de la gloire|Ce film de Kubrick sur la Première Guerre mondiale, critique envers l'armée française, n'est pas diffusé en France pendant près de vingt ans.|S. Kubrick, 1957
+cinema|La censure au cinéma|La censure politique|Dans les dictatures, les films sont contrôlés avant leur sortie. Des réalisateurs sont emprisonnés ou contraints à l'exil.|Histoire du cinéma
+cinema|La censure au cinéma|L'autocensure|Pour être distribués sur certains marchés, des studios modifient parfois leurs films en retirant des scènes ou des symboles.|Industrie du cinéma
+cinema|La censure au cinéma|La liste noire d'Hollywood|Dans les années 1950, des scénaristes soupçonnés de communisme ne peuvent plus travailler. Certains écrivent sous des faux noms.|Maccarthysme
+cinema|Les salles de cinéma|Le Grand Café|La première projection publique payante des frères Lumière a lieu le 28 décembre 1895 au Grand Café, à Paris.|Institut Lumière
+cinema|Les salles de cinéma|Les palais du cinéma|Dans les années 1920-1930, on construit d'immenses salles décorées comme des palais. Le Grand Rex à Paris compte environ 2 700 places.|Le Grand Rex
+cinema|Les salles de cinéma|Le multiplexe|À partir des années 1990, des complexes de plusieurs salles s'installent en périphérie des villes.|Histoire du cinéma
+cinema|Les salles de cinéma|Le pop-corn|Le pop-corn arrive dans les cinémas américains pendant la crise de 1929 : bon marché, il rapporte beaucoup aux salles.|Histoire du cinéma
+cinema|Les salles de cinéma|La France, pays de cinémas|La France possède l'un des plus grands parcs de salles d'Europe, avec plus de 6 000 écrans, grâce notamment à des aides publiques.|CNC
+cinema|Les films de guerre|Montrer la guerre|Le film de guerre peut glorifier l'héroïsme ou dénoncer l'horreur des combats. Beaucoup de grands films sont antimilitaristes.|Histoire du cinéma
+cinema|Les films de guerre|À l'Ouest, rien de nouveau|Dès 1930, ce film américain montre la Première Guerre mondiale du point de vue de jeunes soldats allemands.|L. Milestone, 1930
+cinema|Les films de guerre|Le débarquement|Les vingt premières minutes d'« Il faut sauver le soldat Ryan », en 1998, montrent le débarquement de façon très réaliste.|S. Spielberg, 1998
+cinema|Les films de guerre|Apocalypse Now|Le tournage de ce film sur la guerre du Viêt Nam, aux Philippines, est un chaos : typhon, crise cardiaque de l'acteur principal, budget dépassé.|F. F. Coppola, 1979
+cinema|Les films de guerre|Le tournage en plan-séquence|« 1917 », de Sam Mendes, donne l'illusion d'un seul long plan qui suit deux soldats à travers les tranchées.|S. Mendes, 2019
+cinema|Les cascadeurs|Le métier|Les cascadeurs réalisent les scènes dangereuses : chutes, combats, accidents de voiture. Ils doublent souvent les acteurs.|Métiers du cinéma
+cinema|Les cascadeurs|La façade qui tombe|L'acteur du muet faisait ses cascades lui-même. Dans une scène, une façade de maison tombe sur lui ; il passe par une fenêtre ouverte.|B. Keaton, 1928
+cinema|Les cascadeurs|Préparer une chute|Une cascade se prépare pendant des semaines : calculs, matelas, harnais, répétitions. Le spectaculaire est très contrôlé.|Métiers du cinéma
+cinema|Les cascadeurs|Les acteurs qui cascadent|Certaines stars tiennent à faire leurs cascades, comme Tom Cruise accroché à un avion ou sautant en moto d'une falaise.|Industrie du cinéma
+cinema|Les cascadeurs|Une reconnaissance tardive|Il n'existe pas d'Oscar pour les cascadeurs. Beaucoup réclament une catégorie pour reconnaître leur travail.|Industrie du cinéma

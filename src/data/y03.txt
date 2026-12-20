@@ -1,0 +1,85 @@
+musique|Bach|Une famille de musiciens|Jean-Sébastien Bach, né en 1685, vient d'une famille où l'on est musicien depuis des générations. Plusieurs de ses vingt enfants le deviennent aussi.|J. S. Bach
+musique|Bach|Préludes et fugues|Bach écrit deux recueils de préludes et fugues dans les 24 tonalités, pour montrer qu'un nouveau mode d'accord du clavier permet de jouer dans toutes.|J. S. Bach, 1722
+musique|Bach|Une cantate par semaine|À Leipzig, Bach doit composer et diriger de la musique pour les offices chaque dimanche. Il écrit des centaines de cantates.|Biographie de Bach
+musique|Bach|400 km à pied|Jeune, Bach aurait marché environ 400 kilomètres pour aller écouter l'organiste Buxtehude à Lübeck.|Biographie de Bach
+musique|Bach|Redécouvert|Après sa mort, Bach est en partie oublié du grand public. En 1829, le jeune Mendelssohn dirige sa Passion selon saint Matthieu et relance son œuvre.|F. Mendelssohn, 1829
+musique|Mozart|L'enfant prodige|À 6 ans, Mozart joue devant l'impératrice d'Autriche. Son père l'emmène en tournée dans toute l'Europe.|Biographie de Mozart
+musique|Mozart|Le Miserere recopié|À 14 ans, à Rome, Mozart entend un Miserere dont la partition est secrète. Il le retranscrit de mémoire après l'avoir écouté.|Biographie de Mozart
+musique|Mozart|Plus de 600 œuvres|En 35 ans de vie, Mozart compose plus de 600 œuvres : opéras, symphonies, concertos, musique de chambre.|Catalogue Köchel
+musique|Mozart|La Flûte enchantée|Ce dernier opéra, en allemand, mêle conte merveilleux, humour et symboles maçonniques. L'air de la Reine de la nuit est célèbre pour ses aigus.|La Flûte enchantée, 1791
+musique|Mozart|Une mort précoce|Mozart meurt en 1791, à 35 ans, sans doute d'une maladie. Il est enterré dans une fosse commune, selon l'usage viennois de l'époque.|Biographie de Mozart
+musique|Beethoven|Entre deux époques|Ludwig van Beethoven fait le pont entre la musique classique de Mozart et le romantisme. Il donne à la musique une intensité nouvelle.|Histoire de la musique
+musique|Beethoven|La surdité|Vers 30 ans, Beethoven commence à perdre l'ouïe. Il continue à composer en entendant la musique dans sa tête.|Testament de Heiligenstadt, 1802
+musique|Beethoven|La Cinquième Symphonie|Ses quatre premières notes, « ta-ta-ta-taaa », sont parmi les plus célèbres de la musique. On les compare au destin qui frappe à la porte.|Symphonie n° 5, 1808
+musique|Beethoven|L'Hymne à la joie|Dans sa Neuvième Symphonie, Beethoven ajoute un chœur sur un poème de Schiller. Ce passage est l'hymne de l'Union européenne.|Symphonie n° 9, 1824
+musique|Beethoven|Un artiste libre|Beethoven refuse d'être un serviteur des princes. Il vit de ses œuvres et du soutien de mécènes, une indépendance nouvelle pour un compositeur.|Histoire de la musique
+musique|Les Beatles|Quatre garçons de Liverpool|John Lennon, Paul McCartney, George Harrison et Ringo Starr forment les Beatles au début des années 1960. Ils deviennent le groupe le plus influent de la pop.|The Beatles
+musique|Les Beatles|La Beatlemania|En 1964, leur passage à la télévision américaine est vu par 73 millions de personnes. Les fans crient si fort que le groupe ne s'entend plus jouer.|The Ed Sullivan Show, 1964
+musique|Les Beatles|Les années studio|À partir de 1966, les Beatles arrêtent les concerts et expérimentent en studio : bandes à l'envers, sitar indien, orchestre.|Abbey Road Studios
+musique|Les Beatles|Sgt. Pepper|L'album « Sgt. Pepper's Lonely Hearts Club Band », en 1967, est souvent cité parmi les plus importants de l'histoire du rock.|The Beatles, 1967
+musique|Les Beatles|La fin des Beatles|Les Beatles se séparent en 1970, après moins de dix ans d'existence. Chacun poursuit une carrière solo.|The Beatles
+musique|Le reggae|Né en Jamaïque|Le reggae apparaît à la fin des années 1960 en Jamaïque, héritier du ska et du rocksteady. Son rythme insiste sur les temps faibles.|Histoire de la musique jamaïcaine
+musique|Le reggae|Bob Marley|Bob Marley fait connaître le reggae dans le monde entier. Ses chansons parlent de paix, de spiritualité et de révolte contre l'oppression.|B. Marley
+musique|Le reggae|Le rastafarisme|Beaucoup de musiciens reggae sont rastafaris, un mouvement religieux né en Jamaïque dans les années 1930.|Religions
+musique|Le reggae|Le dub|Les ingénieurs du son jamaïcains retravaillent les morceaux avec de l'écho et en isolant basse et batterie. Le dub influence la musique électronique.|King Tubby
+musique|Le reggae|Patrimoine de l'humanité|En 2018, l'Unesco inscrit le reggae de Jamaïque au patrimoine culturel immatériel de l'humanité.|Unesco, 2018
+musique|Les musiques latines|La salsa|Née à New York dans les années 1960-1970 parmi les immigrés cubains et portoricains, la salsa mêle rythmes cubains, jazz et cuivres puissants.|Histoire de la musique
+musique|Les musiques latines|La clave|Ce motif rythmique de cinq coups, joué avec deux bâtons de bois, organise toute la musique afro-cubaine.|Musicologie
+musique|Les musiques latines|Le tango|Né à Buenos Aires et Montevideo vers 1900, dans les quartiers populaires, le tango a d'abord été jugé indécent avant de conquérir Paris.|Unesco, 2009
+musique|Les musiques latines|La bossa nova|À la fin des années 1950, à Rio, João Gilberto et Antônio Carlos Jobim inventent une samba douce et jazzy : la bossa nova.|Histoire de la musique brésilienne
+musique|Les musiques latines|Le reggaeton|Né au Panama et à Porto Rico, le reggaeton mêle reggae, hip-hop et rythmes latins. « Despacito » a été l'une des vidéos les plus vues de YouTube.|Industrie musicale
+musique|La K-pop|Une industrie très organisée|En Corée du Sud, des agences recrutent des adolescents et les forment pendant des années au chant, à la danse et aux langues.|Industrie musicale
+musique|La K-pop|Les groupes|La K-pop repose souvent sur des groupes nombreux, avec des chorégraphies millimétrées et des clips spectaculaires.|Industrie musicale
+musique|La K-pop|BTS|Le groupe BTS est devenu en quelques années l'un des plus populaires au monde. En 2018, il s'exprime à la tribune de l'ONU.|ONU, 2018
+musique|La K-pop|Le soft power|La Corée du Sud soutient sa musique, ses séries et ses films pour rayonner dans le monde. On parle de « vague coréenne », ou hallyu.|Géopolitique culturelle
+musique|La K-pop|Les fandoms|Les fans de K-pop s'organisent en communautés très actives, capables de faire grimper un clip ou une cause sur les réseaux.|Sociologie
+musique|Le métal|Né du hard rock|À la fin des années 1960, des groupes comme Black Sabbath durcissent le rock : guitares saturées, riffs lourds, ambiance sombre.|Histoire du rock
+musique|Le métal|Une famille de genres|Heavy, thrash, death, black, power, doom : le métal se divise en dizaines de sous-genres, chacun avec ses codes.|Musicologie
+musique|Le métal|Le Hellfest|Chaque année à Clisson, en Loire-Atlantique, le Hellfest accueille des centaines de milliers de festivaliers sur plusieurs jours.|Hellfest
+musique|Le métal|Wacken|Dans un village allemand de 2 000 habitants, le festival de Wacken réunit chaque année environ 85 000 fans.|Wacken Open Air
+musique|Le métal|Plus calmes qu'on ne croit|Des chercheurs ont montré qu'écouter de la musique énergique aide souvent les amateurs de métal à apaiser leur colère.|Sharman et Dingle, 2015
+musique|Le punk|Trois accords et la rage|Au milieu des années 1970, le punk rejette le rock trop sophistiqué. Morceaux courts, rapides, simples : tout le monde peut jouer.|Histoire du rock
+musique|Le punk|Les Ramones|Ces New-Yorkais jouent des chansons de deux minutes à toute vitesse. Ils sont considérés comme l'un des premiers groupes punks.|Ramones
+musique|Le punk|Les Sex Pistols|En 1977, à Londres, ce groupe provoque scandale sur scandale. Leur version de « God Save the Queen » est censurée.|Sex Pistols
+musique|Le punk|Do It Yourself|Le punk prône le « fais-le toi-même » : créer son label, ses fanzines et ses concerts sans passer par les grandes maisons de disques.|Culture punk
+musique|Le punk|Une mode|Épingles à nourrice, crêtes colorées et vestes cloutées : la mode punk choque, puis est récupérée par les créateurs.|V. Westwood
+musique|Le disco et le funk|Le funk|À la fin des années 1960, James Brown met l'accent sur le premier temps et sur des rythmes saccadés de guitare et de basse : le funk est né.|J. Brown
+musique|Le disco et le funk|Le disco|Au milieu des années 1970, le disco fait danser les clubs avec un rythme régulier, des violons et une grosse caisse sur chaque temps.|Histoire de la musique
+musique|Le disco et le funk|Le Studio 54|Cette boîte de nuit new-yorkaise, ouverte en 1977, devient le symbole de l'époque disco, où se mêlent stars et anonymes.|Studio 54
+musique|Le disco et le funk|La nuit anti-disco|En 1979, à Chicago, des milliers de disques disco sont détruits dans un stade de baseball. Le rejet du disco avait aussi des relents homophobes et racistes.|Disco Demolition Night, 1979
+musique|Le disco et le funk|Il renaît sans cesse|La house, la french touch et la pop actuelle doivent beaucoup au disco. Daft Punk en a fait une source d'inspiration majeure.|Histoire de la musique électronique
+musique|La musique de film|Les films muets n'étaient pas muets|Dès les débuts du cinéma, un pianiste ou un orchestre jouait dans la salle pendant la projection.|Histoire du cinéma
+musique|La musique de film|Un thème par personnage|Un thème musical associé à un personnage revient à chaque apparition. John Williams l'utilise pour Dark Vador ou le requin des « Dents de la mer ».|J. Williams
+musique|La musique de film|Deux notes suffisent|Le thème des « Dents de la mer », en 1975, alterne deux notes de plus en plus vite. Il fait monter l'angoisse avant même que le requin apparaisse.|J. Williams, 1975
+musique|La musique de film|Morricone, 400 films|Le compositeur italien a écrit plus de 400 musiques de films, avec des sons inattendus : sifflets, guimbardes, cris.|E. Morricone
+musique|La musique de film|Musique dans le film ou par-dessus|On distingue la musique que les personnages entendent, comme une radio, de celle ajoutée pour le spectateur seul.|Analyse filmique
+musique|La musique de jeu vidéo|Les bips des débuts|Les premières consoles ne pouvaient produire que quelques sons simultanés. Les compositeurs créaient des mélodies très efficaces avec ces contraintes.|Histoire du jeu vidéo
+musique|La musique de jeu vidéo|Koji Kondo|Le thème de « Super Mario Bros. », composé en 1985 par Koji Kondo, est l'un des airs les plus reconnus au monde.|Nintendo, 1985
+musique|La musique de jeu vidéo|La musique adaptative|Dans beaucoup de jeux, la musique change selon l'action : elle s'emballe au combat et se calme lors de l'exploration.|Conception de jeux
+musique|La musique de jeu vidéo|En concert|Des orchestres symphoniques jouent aujourd'hui des musiques de jeux vidéo dans des salles pleines.|Industrie musicale
+musique|La musique de jeu vidéo|Le chiptune|Des musiciens composent encore avec les puces sonores des vieilles consoles. Ce style s'appelle le chiptune.|Culture numérique
+musique|Les festivals|Woodstock|En août 1969, près de 400 000 personnes se réunissent dans une ferme de l'État de New York pour trois jours de musique, de pluie et de boue.|Woodstock, 1969
+musique|Les festivals|La Fête de la musique|Créée en France en 1982, la Fête de la musique a lieu chaque 21 juin. Elle est aujourd'hui célébrée dans plus de 120 pays.|Ministère de la Culture
+musique|Les festivals|Les Vieilles Charrues|Né en 1992 d'une fête entre amis en Bretagne, ce festival est devenu l'un des plus grands de France.|Vieilles Charrues
+musique|Les festivals|Glastonbury|Ce festival anglais, créé en 1970, attire plus de 200 000 personnes. Il fait une pause certaines années pour laisser la terre se reposer.|Glastonbury Festival
+musique|Les festivals|L'économie des concerts|Avec la baisse des ventes de disques, les concerts et festivals sont devenus la principale source de revenus de beaucoup d'artistes.|Industrie musicale
+musique|Stradivarius et la lutherie|Le métier de luthier|Un luthier fabrique et répare les instruments à cordes : violons, altos, violoncelles, guitares.|Lutherie
+musique|Stradivarius et la lutherie|Antonio Stradivari|À Crémone, au XVIIe et XVIIIe siècles, Stradivari fabrique plus de 1 000 instruments. Environ 650 existent encore.|Musée du violon de Crémone
+musique|Stradivarius et la lutherie|Le secret des Stradivarius|Bois, vernis, climat de l'époque ? Le secret de leur son est discuté. Dans des tests à l'aveugle, des solistes ne les distinguent pas toujours des violons modernes.|Fritz et al., 2014
+musique|Stradivarius et la lutherie|L'âme du violon|À l'intérieur d'un violon, une petite tige de bois, l'âme, relie le dessus et le dos. Elle transmet les vibrations et influence beaucoup le son.|Lutherie
+musique|Stradivarius et la lutherie|Des millions d'euros|Certains Stradivarius se vendent plus de 15 millions de dollars. Beaucoup sont prêtés à de grands solistes par des fondations.|Marché des instruments
+musique|La comédie musicale|Broadway|À New York, les théâtres de Broadway présentent des comédies musicales depuis le début du XXe siècle. Certaines restent à l'affiche des décennies.|Broadway League
+musique|La comédie musicale|Les Misérables en chansons|Créée en français en 1980, puis adaptée à Londres en 1985, « Les Misérables » est l'une des comédies musicales les plus jouées au monde.|Boublil et Schönberg
+musique|La comédie musicale|West Side Story|En 1957, Leonard Bernstein transpose Roméo et Juliette dans les rues de New York, entre gangs rivaux.|L. Bernstein, 1957
+musique|La comédie musicale|Hamilton|En 2015, Lin-Manuel Miranda raconte la vie d'un père fondateur américain en hip-hop. Le spectacle bouleverse le genre.|L.-M. Miranda, 2015
+musique|La comédie musicale|Chanter, danser, jouer|Les artistes de comédie musicale doivent maîtriser trois disciplines à la fois. En anglais, on les appelle les « triple threat ».|Arts du spectacle
+musique|Le chant choral|Chanter ensemble|Une chorale réunit des voix réparties par hauteur : sopranos, altos, ténors et basses. Il n'y a besoin que de sa voix pour participer.|Chant choral
+musique|Le chant choral|Des cœurs qui battent ensemble|Quand on chante ensemble, les rythmes cardiaques des choristes tendent à se synchroniser.|Vickhoff et al., 2013
+musique|Le chant choral|Le chant grégorien|Au Moyen Âge, les moines chantent à l'unisson des mélodies sans accompagnement. C'est l'une des plus anciennes traditions notées de l'Occident.|Histoire de la musique
+musique|Le chant choral|Le gospel|Né dans les églises afro-américaines, le gospel mêle ferveur religieuse, chœurs puissants et rythmes du blues.|Histoire de la musique
+musique|Le chant choral|La polyphonie corse|En Corse, le paghjella réunit trois voix d'hommes qui chantent a cappella. Il est inscrit au patrimoine immatériel de l'Unesco.|Unesco, 2009
+musique|Apprendre un instrument|Il n'y a pas d'âge|On peut apprendre un instrument à tout âge. Les adultes progressent souvent vite grâce à leur motivation et leur compréhension.|Pédagogie musicale
+musique|Apprendre un instrument|La pratique délibérée|Progresser demande de travailler ses difficultés, lentement et avec attention, plutôt que de rejouer ce qu'on sait déjà.|K. A. Ericsson, 1993
+musique|Apprendre un instrument|Peu mais souvent|Quinze minutes chaque jour valent mieux que deux heures une fois par semaine : le cerveau consolide pendant le sommeil.|Pédagogie musicale
+musique|Apprendre un instrument|Jouer avec d'autres|Jouer en groupe motive, entraîne l'écoute et fait progresser le rythme. On n'a pas besoin d'être très avancé pour commencer.|Pédagogie musicale
+musique|Apprendre un instrument|Les bienfaits sur le cerveau|La pratique musicale renforce l'attention, la mémoire et la coordination. Les effets sur l'intelligence générale restent cependant discutés.|Sala et Gobet, 2017

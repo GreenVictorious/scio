@@ -1,0 +1,85 @@
+geo|L'Europe|Un petit continent|L'Europe est l'un des plus petits continents, mais compte près de 750 millions d'habitants et une cinquantaine de pays.|Nations unies
+geo|L'Europe|Où s'arrête-t-elle ?|À l'est, la limite avec l'Asie est une convention : on la place souvent sur l'Oural, le Caucase et le Bosphore.|Géographie physique
+geo|L'Europe|Des côtes découpées|Péninsules, îles et fjords donnent à l'Europe un littoral très long par rapport à sa surface. Peu de régions sont loin de la mer.|Géographie physique
+geo|L'Europe|Le Gulf Stream|Ce courant chaud venu des Caraïbes adoucit le climat de l'Europe de l'Ouest. Paris est à la même latitude que Terre-Neuve, bien plus froide.|Climatologie
+geo|L'Europe|Le Danube|Ce fleuve traverse ou longe dix pays, de l'Allemagne à la mer Noire, et quatre capitales : Vienne, Bratislava, Budapest et Belgrade.|Commission du Danube
+geo|L'Amérique du Sud|L'épine des Andes|La cordillère des Andes longe tout l'ouest du continent sur 7 000 km. C'est la plus longue chaîne de montagnes du monde.|Géographie physique
+geo|L'Amérique du Sud|L'Amazonie|La plus grande forêt tropicale du monde s'étend sur neuf pays, surtout au Brésil. On y trouve une part immense des espèces connues.|WWF
+geo|L'Amérique du Sud|Le Pantanal|À cheval sur le Brésil, la Bolivie et le Paraguay, c'est la plus grande zone humide tropicale du monde, inondée chaque saison des pluies.|WWF
+geo|L'Amérique du Sud|Langues du continent|La plupart des pays parlent espagnol, mais le Brésil, le plus grand, parle portugais. C'est l'héritage du traité de Tordesillas de 1494.|Traité de Tordesillas
+geo|L'Amérique du Sud|La Patagonie|À l'extrême sud, cette région de steppes, de glaciers et de vents violents est partagée entre l'Argentine et le Chili.|Géographie physique
+geo|L'Amérique du Nord|Trois grands pays|Le Canada, les États-Unis et le Mexique occupent l'essentiel du continent, prolongé par l'Amérique centrale et les Caraïbes.|Nations unies
+geo|L'Amérique du Nord|Les Grands Lacs|Ces cinq lacs entre le Canada et les États-Unis contiennent environ un cinquième de l'eau douce de surface de la planète.|EPA
+geo|L'Amérique du Nord|Les Rocheuses|Ces montagnes s'étendent du Canada au Nouveau-Mexique. Elles séparent les eaux qui coulent vers le Pacifique de celles qui vont vers l'Atlantique.|Géographie physique
+geo|L'Amérique du Nord|Le Grand Canyon|Le fleuve Colorado a creusé ce canyon sur près de 1 800 m de profondeur, dévoilant près de 2 milliards d'années de roches.|National Park Service
+geo|L'Amérique du Nord|Le Canada, géant vide|Le deuxième plus grand pays du monde compte moins de 40 millions d'habitants, surtout près de la frontière sud.|Statistique Canada
+geo|L'Océanie|Un continent d'îles|L'Océanie regroupe l'Australie, la Nouvelle-Zélande et des milliers d'îles du Pacifique, réparties en Mélanésie, Micronésie et Polynésie.|Géographie
+geo|L'Océanie|L'Outback|L'intérieur de l'Australie est un immense espace sec et peu peuplé. Près de 9 Australiens sur 10 vivent dans les villes, surtout sur les côtes.|Australian Bureau of Statistics
+geo|L'Océanie|Le Pacifique immense|Le Pacifique couvre près d'un tiers de la surface terrestre. Les îles d'Océanie y sont dispersées sur des distances gigantesques.|NOAA
+geo|L'Océanie|La Nouvelle-Zélande|Deux îles principales aux paysages variés : volcans, fjords, glaciers. Les Maoris y sont arrivés vers le XIIIe siècle.|Te Ara
+geo|L'Océanie|Les îles menacées|Des pays comme Tuvalu ou Kiribati culminent à quelques mètres. La montée des océans menace leur existence même.|GIEC
+geo|Le Moyen-Orient|Un carrefour|Entre Méditerranée, Asie et Afrique, le Moyen-Orient est un carrefour de routes commerciales depuis l'Antiquité.|Géographie
+geo|Le Moyen-Orient|Le berceau des villes|Entre le Tigre et l'Euphrate, des cités comme Uruk ou Ur comptaient des dizaines de milliers d'habitants il y a plus de 5 000 ans.|Histoire ancienne
+geo|Le Moyen-Orient|Les réserves d'énergie|Le sous-sol autour du golfe Persique renferme une grande part des réserves mondiales de pétrole et de gaz, ce qui attire l'attention des grandes puissances.|Energy Institute
+geo|Le Moyen-Orient|L'eau rare|Dans cette région aride, l'eau des fleuves comme le Jourdain ou l'Euphrate est un enjeu de tensions entre pays.|FAO
+geo|Le Moyen-Orient|Le Golfe|Le golfe Persique est une mer peu profonde bordée par l'Iran et les pays de la péninsule arabique. Ses côtes concentrent ports et raffineries.|Géographie physique
+geo|La France|L'Hexagone|La France métropolitaine a une forme qui rappelle un hexagone. Elle est bordée par trois mers et un océan.|IGN
+geo|La France|Le plus grand pays de l'UE|Avec environ 550 000 km² en métropole, la France est le plus grand pays de l'Union européenne.|INSEE
+geo|La France|Les outre-mer|Guadeloupe, Martinique, Guyane, La Réunion, Mayotte et d'autres territoires font de la France un pays présent sur tous les océans.|Ministère des Outre-mer
+geo|La France|Le Massif central|Ce vaste plateau ancien, au centre du pays, abrite la chaîne des Puys, des volcans endormis depuis quelques milliers d'années.|BRGM
+geo|La France|Le Mont-Blanc|Avec environ 4 800 m, c'est le plus haut sommet des Alpes et d'Europe occidentale. Sa hauteur varie avec la neige.|IGN
+geo|Les détroits|Des passages étroits|Un détroit est un bras de mer resserré entre deux terres. Beaucoup sont stratégiques pour le commerce mondial.|Géographie
+geo|Les détroits|Gibraltar|À 14 km seulement, il sépare l'Europe de l'Afrique et relie la Méditerranée à l'Atlantique.|Géographie physique
+geo|Les détroits|Ormuz|Une grande partie du pétrole mondial transite par ce détroit entre l'Iran et la péninsule arabique.|Agence internationale de l'énergie
+geo|Les détroits|Malacca|Entre la Malaisie et l'Indonésie, ce détroit voit passer des dizaines de milliers de navires par an, vers la Chine et le Japon.|OMI
+geo|Les détroits|Le Bosphore|Il traverse Istanbul et relie la mer Noire à la Méditerranée. La ville est à cheval sur deux continents.|Géographie physique
+geo|Les canaux|Relier les mers|Un canal est une voie d'eau creusée par l'homme pour éviter un long détour ou relier des rivières.|Géographie des transports
+geo|Les canaux|Le canal de Suez|Ouvert en 1869, il relie la Méditerranée à la mer Rouge. Il évite de contourner l'Afrique.|Autorité du canal de Suez
+geo|Les canaux|Le canal de Panama|Ouvert en 1914, il traverse l'isthme de Panama. Des écluses hissent les navires à 26 mètres au-dessus de la mer.|Autorité du canal de Panama
+geo|Les canaux|Le canal du Midi|Creusé au XVIIe siècle par Pierre-Paul Riquet, il relie Toulouse à la Méditerranée. Il est classé à l'Unesco.|Unesco
+geo|Les canaux|Venise et Amsterdam|Ces deux villes sont parcourues de canaux. À Venise, on se déplace en bateau-bus, le vaporetto.|Géographie urbaine
+geo|Les zones humides|Entre terre et eau|Marais, tourbières, mangroves : les zones humides sont des milieux gorgés d'eau, riches en espèces.|Convention de Ramsar
+geo|Les zones humides|Des éponges naturelles|Elles absorbent l'eau lors des crues et la restituent en période sèche. Elles filtrent aussi les polluants.|OFB
+geo|Les zones humides|La Camargue|Ce delta du Rhône abrite flamants roses, chevaux blancs et rizières. C'est l'une des plus grandes zones humides de France.|Parc naturel régional de Camargue
+geo|Les zones humides|Les tourbières|Elles stockent énormément de carbone. Les assécher le libère dans l'atmosphère.|PNUE
+geo|Les zones humides|Une disparition rapide|Depuis 1970, environ 35 % des zones humides de la planète ont disparu, plus vite que les forêts.|Convention de Ramsar, 2018
+geo|Les rivières et deltas|Le partage des eaux|Une ligne de crête sépare deux bassins versants : la goutte de pluie qui tombe d'un côté rejoint un fleuve, celle de l'autre côté un autre.|Hydrologie
+geo|Les rivières et deltas|Les bras morts|Quand un méandre se referme, la rivière prend un raccourci. L'ancienne boucle isolée devient un bras mort, en forme de croissant.|Géomorphologie
+geo|Les rivières et deltas|Delta ou estuaire|À son embouchure, un fleuve peut former un delta, en se divisant en bras, ou un estuaire, large ouverture où la marée remonte.|Géomorphologie
+geo|Les rivières et deltas|Le delta du Nil|Sa forme triangulaire évoquait la lettre grecque delta, qui lui a donné son nom. Il nourrit l'Égypte depuis des millénaires.|Hérodote
+geo|Les rivières et deltas|Le Gange|Ce fleuve sacré des hindous forme, avec le Brahmapoutre, le plus grand delta du monde, au Bangladesh.|Géographie physique
+geo|Les plateaux|Hauts et plats|Un plateau est une étendue relativement plate située en altitude, souvent entaillée par des vallées.|Géographie physique
+geo|Les plateaux|Le Tibet|Le plateau tibétain dépasse en moyenne 4 500 m d'altitude. On le surnomme le toit du monde.|Géographie physique
+geo|Les plateaux|L'Altiplano|Dans les Andes, ce haut plateau abrite le lac Titicaca et des villes comme La Paz, à plus de 3 600 m.|Géographie physique
+geo|Les plateaux|Vivre en altitude|L'air y contient moins d'oxygène. Les populations andines et tibétaines se sont adaptées au fil des générations.|Biologie humaine
+geo|Les plateaux|Les mesas|Dans l'Ouest américain, ces plateaux isolés à sommet plat et bords abrupts sont les restes de couches de roches érodées.|Géomorphologie
+geo|Les pays enclavés|Sans accès à la mer|Un pays enclavé n'a aucune côte maritime. Il en existe plus de 40, dont la Suisse, la Bolivie ou le Mali.|Nations unies
+geo|Les pays enclavés|Un frein économique|Sans port, il faut passer par les pays voisins pour exporter. Les coûts de transport sont plus élevés.|CNUCED
+geo|Les pays enclavés|Doublement enclavés|Le Liechtenstein et l'Ouzbékistan sont entourés uniquement de pays eux-mêmes enclavés. Il faut traverser deux frontières pour voir la mer.|Géographie politique
+geo|Les pays enclavés|La marine bolivienne|La Bolivie a perdu son accès à la mer en 1884, face au Chili. Elle a pourtant gardé une marine, qui navigue sur le lac Titicaca.|Histoire de la Bolivie
+geo|Les pays enclavés|Le Kazakhstan|C'est le plus grand pays enclavé du monde, plus grand que l'Europe de l'Ouest réunie.|Nations unies
+geo|Les mégapoles|Plus de 10 millions|Une mégapole est une agglomération de plus de 10 millions d'habitants. Il en existe plus de trente.|Nations unies
+geo|Les mégapoles|Tokyo|Avec environ 37 millions d'habitants, l'agglomération de Tokyo est souvent classée comme la plus peuplée du monde.|Nations unies
+geo|Les mégapoles|Lagos|La capitale économique du Nigeria grandit à toute vitesse. Elle pourrait devenir l'une des plus grandes villes du monde.|Nations unies
+geo|Les mégapoles|Les bidonvilles|Environ un milliard de personnes vivent dans des quartiers informels, souvent sans eau courante ni assainissement.|ONU-Habitat
+geo|Les mégapoles|Les embouteillages|Dans certaines mégapoles, les habitants passent des centaines d'heures par an dans les bouchons.|TomTom Traffic Index
+geo|Les capitales|Siège du pouvoir|La capitale accueille le gouvernement d'un pays. Ce n'est pas toujours la plus grande ville.|Géographie politique
+geo|Les capitales|Des capitales créées|Brasília, Canberra ou Washington ont été construites spécialement pour être capitales, parfois pour éviter de choisir entre deux villes rivales.|Géographie urbaine
+geo|Les capitales|Plusieurs capitales|L'Afrique du Sud a trois capitales : Pretoria pour le gouvernement, Le Cap pour le Parlement, Bloemfontein pour la justice.|Afrique du Sud
+geo|Les capitales|La plus haute|La Paz, siège du gouvernement bolivien, est à environ 3 600 m d'altitude. Quito, en Équateur, est vers 2 850 m.|Géographie
+geo|Les capitales|Déménager la capitale|L'Indonésie construit une nouvelle capitale, Nusantara, sur l'île de Bornéo, car Jakarta s'enfonce et est surpeuplée.|Gouvernement indonésien
+geo|Les points extrêmes|Le point le plus haut|L'Everest culmine à 8 849 m. Mais mesuré depuis le centre de la Terre, c'est le Chimborazo en Équateur qui est le plus loin.|Géodésie
+geo|Les points extrêmes|Le plus bas sur terre|Les rives de la mer Morte, à plus de 400 m sous le niveau de la mer, sont le point le plus bas des terres émergées.|Géographie physique
+geo|Les points extrêmes|Le plus froid|En Antarctique, des satellites ont mesuré près de −94 °C à la surface de la glace.|NASA, 2013
+geo|Les points extrêmes|Le plus chaud|La Vallée de la Mort, en Californie, détient le record officiel de 56,7 °C, enregistré en 1913.|Organisation météorologique mondiale
+geo|Les points extrêmes|Le plus pluvieux|À Mawsynram, en Inde, il tombe en moyenne près de 12 mètres de pluie par an, à cause de la mousson.|Guinness World Records
+geo|L'aménagement du territoire|Organiser l'espace|L'aménagement du territoire consiste à répartir routes, logements, services et activités pour équilibrer un pays.|Géographie
+geo|L'aménagement du territoire|Paris et le désert français|En 1947, le géographe Jean-François Gravier dénonce la concentration de la France autour de Paris.|J.-F. Gravier, 1947
+geo|L'aménagement du territoire|Les villes nouvelles|Dans les années 1960-1970, la France crée des villes nouvelles autour de Paris, comme Cergy ou Marne-la-Vallée.|Histoire urbaine
+geo|L'aménagement du territoire|La diagonale du vide|Une bande de territoires peu peuplés traverse la France, des Ardennes aux Landes. Les services publics y sont plus rares.|INSEE
+geo|L'aménagement du territoire|L'étalement urbain|Les villes s'étendent sur les terres agricoles. La France veut atteindre zéro artificialisation nette des sols en 2050.|Loi Climat et résilience, 2021
+geo|La géographie des langues|Les langues véhiculaires|Une langue véhiculaire permet à des gens de langues différentes de se comprendre : le swahili en Afrique de l'Est, le malais en Asie du Sud-Est.|Linguistique
+geo|La géographie des langues|Les langues de l'Afrique|L'Afrique compte plus de 2 000 langues. Beaucoup d'Africains en parlent plusieurs au quotidien, comme le swahili en plus de leur langue locale.|Ethnologue
+geo|La géographie des langues|La francophonie|Environ 320 millions de personnes parlent français, réparties sur les cinq continents, surtout en Afrique.|OIF
+geo|La géographie des langues|Les langues en danger|Une langue disparaît en moyenne toutes les quelques semaines, souvent avec ses derniers locuteurs âgés.|Unesco
+geo|La géographie des langues|Les pays multilingues|La Suisse a quatre langues nationales, l'Inde en reconnaît 22 dans sa Constitution.|Constitutions suisse et indienne

@@ -1,0 +1,85 @@
+maths|Les pourcentages|Pour cent, c'est sur cent|20 % signifie 20 sur 100. Prendre 20 % d'un nombre revient à le multiplier par 0,20.|Mathématiques de base
+maths|Les pourcentages|Hausse puis baisse|Un prix monte de 10 %, puis baisse de 10 %. Il ne revient pas au départ : 100 devient 110, puis 99.|Mathématiques de base
+maths|Les pourcentages|Les coefficients multiplicateurs|Augmenter de 25 %, c'est multiplier par 1,25. Baisser de 25 %, c'est multiplier par 0,75. Les hausses successives se multiplient.|Mathématiques de base
+maths|Les pourcentages|Points ou pour cent ?|Un taux qui passe de 2 % à 3 % augmente d'un point de pourcentage, mais de 50 % en valeur relative. Les deux se confondent souvent.|Statistique publique
+maths|Les pourcentages|Les soldes cumulés|−30 % puis −20 % en plus ne font pas −50 %. On paie 0,7 × 0,8 = 0,56 du prix, soit une réduction de 44 %.|Mathématiques de base
+maths|La proportionnalité|Deux grandeurs liées|Deux grandeurs sont proportionnelles si l'une s'obtient en multipliant l'autre toujours par le même nombre. Ex. : prix et quantité de pommes.|Programme de mathématiques
+maths|La proportionnalité|Le passage par l'unité|Si 3 kg coûtent 6 €, 1 kg coûte 2 €, donc 5 kg coûtent 10 €. On divise d'abord, puis on multiplie.|Programme de mathématiques
+maths|La proportionnalité|Les échelles|Sur une carte au 1/25 000, 1 cm représente 25 000 cm, soit 250 m sur le terrain.|IGN
+maths|La proportionnalité|Quand ce n'est pas proportionnel|Le prix d'un taxi comprend une prise en charge fixe. Doubler la distance ne double donc pas le prix.|Programme de mathématiques
+maths|La proportionnalité|La droite qui passe par zéro|Sur un graphique, une situation proportionnelle se représente par une droite passant par l'origine.|Programme de mathématiques
+maths|Les puissances|Multiplier par soi-même|2 puissance 5, c'est 2 × 2 × 2 × 2 × 2 = 32. L'exposant dit combien de fois on multiplie.|Programme de mathématiques
+maths|Les puissances|Les puissances de deux|1, 2, 4, 8, 16, 32… Chaque terme double. Après 10 doublements, on dépasse 1 000 ; après 20, un million.|Croissance exponentielle
+maths|Les puissances|Les puissances de dix|10 puissance 6 vaut un million. On écrit ainsi facilement les très grands nombres, comme la distance des étoiles.|Notation scientifique
+maths|Les puissances|Les exposants négatifs|10 puissance −3 vaut 1/1000, soit 0,001. Un nanomètre vaut 10 puissance −9 mètre.|Système international d'unités
+maths|Les puissances|Plier une feuille|Une feuille de papier pliée 42 fois, si c'était possible, aurait une épaisseur dépassant la distance de la Terre à la Lune.|Croissance exponentielle
+maths|Les racines carrées|L'inverse du carré|La racine carrée de 49 est 7, car 7 × 7 = 49. Elle répond à la question : quel nombre multiplié par lui-même donne ce résultat ?|Programme de mathématiques
+maths|Les racines carrées|La diagonale du carré|Un carré de côté 1 a une diagonale de racine de 2, soit environ 1,414. Ce nombre a troublé les Grecs anciens.|Euclide
+maths|Les racines carrées|Un nombre sans fin|La racine de 2 a une infinité de décimales sans répétition. On ne peut pas l'écrire comme une fraction.|Mathématiques grecques
+maths|Les racines carrées|La tablette babylonienne|Une tablette d'argile vieille de près de 4 000 ans donne une valeur de racine de 2 juste à six décimales près.|Tablette YBC 7289
+maths|Les racines carrées|Le format A4|Le rapport entre la longueur et la largeur d'une feuille A4 vaut racine de 2. Pliée en deux, elle garde ainsi les mêmes proportions.|Norme ISO 216
+maths|Les équations|Trouver l'inconnue|Une équation est une égalité avec une valeur inconnue, souvent notée x. Résoudre, c'est trouver la valeur qui rend l'égalité vraie.|Programme de mathématiques
+maths|Les équations|La balance|Pour résoudre 2x + 3 = 11, on fait la même opération des deux côtés, comme sur une balance : on retire 3, puis on divise par 2. x = 4.|Programme de mathématiques
+maths|Les équations|Al-Khwarizmi|Au IXe siècle, ce savant de Bagdad décrit des méthodes pour résoudre les équations. Le mot « algèbre » vient du titre de son livre.|Histoire des mathématiques
+maths|Les équations|Le second degré|Une équation comme x² − 5x + 6 = 0 peut avoir deux solutions. Ici, x = 2 et x = 3.|Programme de mathématiques
+maths|Les équations|La formule du second degré|Pour ax² + bx + c = 0, on calcule le discriminant b² − 4ac. S'il est positif, il y a deux solutions ; nul, une ; négatif, aucune réelle.|Programme de mathématiques
+maths|Les aires et volumes|L'aire du rectangle|L'aire d'un rectangle est sa longueur fois sa largeur. Elle mesure la surface qu'il recouvre, en mètres carrés par exemple.|Programme de mathématiques
+maths|Les aires et volumes|Le triangle, demi-rectangle|Un triangle a une aire égale à la moitié de la base fois la hauteur : c'est la moitié d'un rectangle.|Programme de mathématiques
+maths|Les aires et volumes|L'aire du disque|L'aire d'un disque vaut pi fois le rayon au carré. Doubler le rayon multiplie l'aire par quatre.|Programme de mathématiques
+maths|Les aires et volumes|La pizza plus grande|Une pizza de 40 cm a quatre fois la surface d'une pizza de 20 cm, pas deux fois. Vérifiez les prix !|Géométrie
+maths|Les aires et volumes|Archimède et la sphère|Archimède a découvert que le volume d'une sphère vaut deux tiers de celui du cylindre qui l'entoure. Il en était si fier qu'il le fit graver sur sa tombe.|Archimède
+maths|Les angles|Aigu, droit, obtus|Un angle aigu mesure moins de 90 degrés, un angle droit exactement 90, un angle obtus entre 90 et 180.|Programme de mathématiques
+maths|Les angles|Les angles d'un carré|Un carré ou un rectangle a quatre angles droits de 90 degrés. Leur total fait 360 degrés, comme pour tout quadrilatère plan.|Géométrie
+maths|Les angles|Les angles d'un hexagone|Chaque angle d'un hexagone régulier mesure 120 degrés. Trois hexagones se rejoignent donc parfaitement en un point, comme dans une ruche.|Géométrie
+maths|Les angles|Le radian|En mathématiques, on mesure souvent les angles en radians : un tour complet vaut 2 pi radians.|Programme de mathématiques
+maths|Les angles|Le rapporteur|Cet outil en demi-cercle gradué sert à mesurer et tracer les angles depuis des siècles.|Instruments de géométrie
+maths|Les polyèdres|Des solides à faces planes|Un polyèdre est un solide dont toutes les faces sont des polygones : cube, pyramide, prisme.|Géométrie
+maths|Les polyèdres|Les cinq solides de Platon|Il n'existe que cinq solides réguliers aux faces identiques : tétraèdre, cube, octaèdre, dodécaèdre, icosaèdre.|Euclide, Éléments
+maths|Les polyèdres|La formule d'Euler|Pour tout polyèdre convexe, sommets − arêtes + faces = 2. Un cube : 8 − 12 + 6 = 2.|L. Euler, 1758
+maths|Les polyèdres|Le ballon de football|Le ballon classique est un icosaèdre tronqué : 12 pentagones et 20 hexagones.|Géométrie
+maths|Les polyèdres|Les dés de jeu|Les joueurs de jeux de rôle utilisent des dés à 4, 6, 8, 12 et 20 faces : ce sont les solides de Platon.|Géométrie
+maths|Pi|Un nombre universel|Petit ou grand, le tour d'un cercle mesure toujours environ 3,14 fois son diamètre. Ce nombre constant s'appelle pi.|Géométrie
+maths|Pi|Archimède encadre pi|Avec des polygones à 96 côtés, Archimède montre que pi est compris entre 3 + 10/71 et 3 + 1/7.|Archimède
+maths|Pi|Des décimales infinies|Pi a une infinité de décimales, sans motif qui se répète. On en a calculé plus de 100 000 milliards avec des ordinateurs.|Records de calcul
+maths|Pi|Une lettre grecque|Le symbole π est utilisé pour ce nombre depuis le XVIIIe siècle, popularisé par Euler. C'est la première lettre du mot grec pour « périmètre ».|Histoire des mathématiques
+maths|Pi|Trouver pi avec des aiguilles|Lancer des aiguilles sur un parquet et compter celles qui croisent une rainure permet d'estimer pi. C'est l'expérience de Buffon.|G. L. de Buffon, 1777
+maths|Le nombre d'or|Une proportion célèbre|Le nombre d'or, environ 1,618, vient d'un partage : le grand segment est au petit ce que le tout est au grand.|Euclide
+maths|Le nombre d'or|Fibonacci|Dans la suite 1, 1, 2, 3, 5, 8, 13…, le rapport entre deux termes consécutifs se rapproche du nombre d'or.|Fibonacci, 1202
+maths|Le nombre d'or|Le rectangle d'or|Si l'on retire un carré d'un rectangle d'or, il reste un rectangle d'or plus petit, et ainsi de suite.|Géométrie
+maths|Le nombre d'or|Les tournesols|Les graines de tournesol sont disposées en spirales dont les nombres sont souvent des termes de la suite de Fibonacci.|Phyllotaxie
+maths|Le nombre d'or|Le mythe du Parthénon|On dit souvent que le Parthénon suit le nombre d'or. Les mesures réelles ne le confirment pas vraiment.|G. Markowsky, 1992
+maths|Les ensembles|Une collection d'objets|Un ensemble est une collection d'éléments. On peut chercher ce qu'ils ont en commun ou les réunir.|Théorie des ensembles
+maths|Les ensembles|Les diagrammes de Venn|Des cercles qui se chevauchent montrent ce que deux ensembles ont en commun : c'est l'intersection.|J. Venn, 1880
+maths|Les ensembles|L'ensemble vide|Un ensemble peut ne contenir aucun élément. Cet ensemble vide est unique et se note par un cercle barré.|Théorie des ensembles
+maths|Les ensembles|Cantor|À la fin du XIXe siècle, Georg Cantor fonde la théorie des ensembles. Elle sert aujourd'hui de fondation à presque toutes les mathématiques.|G. Cantor
+maths|Les ensembles|Des infinis différents|Cantor prouve qu'il y a « plus » de nombres réels que de nombres entiers : certains infinis sont plus grands que d'autres.|G. Cantor, 1891
+maths|Les systèmes de numération|La base dix|Nous comptons en base dix, sans doute parce que nous avons dix doigts. Chaque position vaut dix fois la précédente.|Histoire des nombres
+maths|Les systèmes de numération|Le système hexadécimal|En informatique, on compte aussi en base 16, avec les chiffres 0 à 9 puis A à F. Les couleurs web s'écrivent ainsi, comme #FF0000 pour le rouge.|Informatique
+maths|Les systèmes de numération|Les chiffres romains|I, V, X, L, C, D, M : les Romains additionnaient les symboles. Sans zéro, les calculs étaient compliqués.|Histoire des nombres
+maths|Les systèmes de numération|L'héritage babylonien|Nos 60 minutes par heure et nos 360 degrés viennent des Babyloniens, qui comptaient en base 60. 60 se divise par 2, 3, 4, 5, 6, 10, 12…|Histoire des nombres
+maths|Les systèmes de numération|Quatre-vingts|Le « quatre-vingts » français garde la trace d'un ancien comptage par vingt, comme dans « l'hôpital des Quinze-Vingts ».|Histoire de la langue
+maths|Les inégalités mathématiques|Plus grand, plus petit|Le signe « < » signifie « strictement inférieur à ». La pointe est toujours dirigée vers le plus petit nombre.|Programme de mathématiques
+maths|Les inégalités mathématiques|Attention au signe|Multiplier une inégalité par un nombre négatif inverse son sens : si 2 < 3, alors −2 > −3.|Programme de mathématiques
+maths|Les inégalités mathématiques|L'inégalité triangulaire|Dans un triangle, un côté est toujours plus court que la somme des deux autres. La ligne droite est le plus court chemin.|Euclide
+maths|Les inégalités mathématiques|Moyenne et produit|La moyenne de deux nombres positifs est toujours au moins égale à la racine de leur produit. Les deux sont égales si les nombres le sont.|Inégalité arithmético-géométrique
+maths|Les inégalités mathématiques|Optimiser|Les inégalités servent à trouver un maximum : parmi les rectangles de même périmètre, le carré a la plus grande aire.|Optimisation
+maths|Les nombres négatifs|En dessous de zéro|Les nombres négatifs mesurent ce qui manque : une dette, une température sous zéro, une profondeur sous la mer.|Programme de mathématiques
+maths|Les nombres négatifs|Longtemps refusés|Pendant des siècles, en Europe, on jugeait absurdes les nombres « moins que rien ». Les Chinois les utilisaient déjà avec des bâtonnets rouges et noirs.|Histoire des mathématiques
+maths|Les nombres négatifs|Moins par moins|Multiplier deux négatifs donne un positif. Retirer une dette, c'est comme gagner de l'argent.|Programme de mathématiques
+maths|Les nombres négatifs|La droite graduée|On place les négatifs à gauche de zéro. −5 est plus petit que −2, même si 5 est plus grand que 2.|Programme de mathématiques
+maths|Les nombres négatifs|L'an zéro n'existe pas|Dans notre calendrier, on passe directement de l'an 1 avant J.-C. à l'an 1 après. Calculer une durée demande donc de l'attention.|Chronologie
+maths|Les nombres complexes|Une racine impossible|Aucun nombre réel au carré ne donne −1. Les mathématiciens ont pourtant inventé un nombre, i, tel que i² = −1.|Histoire des mathématiques
+maths|Les nombres complexes|Né en Italie|Au XVIe siècle, Cardan et Bombelli utilisent ces nombres « impossibles » pour résoudre des équations du troisième degré.|G. Cardano, 1545
+maths|Les nombres complexes|Un plan de nombres|Un nombre complexe a une partie réelle et une partie imaginaire. On le représente comme un point dans un plan.|C. F. Gauss
+maths|Les nombres complexes|Multiplier par i|Multiplier un nombre complexe par i revient à le faire tourner d'un quart de tour dans le plan. Les complexes décrivent les rotations.|Géométrie complexe
+maths|Les nombres complexes|Très utiles|Bien qu'« imaginaires », ces nombres servent en électricité, en traitement du signal et en mécanique quantique.|Physique
+maths|Les records de calcul|Les bouliers|Avant les calculatrices, on calculait avec des bouliers. Au Japon, des champions du soroban calculent encore plus vite qu'une calculatrice.|Soroban
+maths|Les records de calcul|Shakuntala Devi|En 1980, cette Indienne multiplie de tête deux nombres de 13 chiffres en 28 secondes, selon le livre Guinness.|Guinness World Records
+maths|Les records de calcul|Le plus grand nombre premier|Les records sont battus par des ordinateurs bénévoles. Le plus grand nombre premier connu compte plus de 41 millions de chiffres.|GIMPS, 2024
+maths|Les records de calcul|Les supercalculateurs|Les plus puissants réalisent plus d'un milliard de milliards d'opérations par seconde : c'est l'échelle de l'exaflops.|TOP500
+maths|Les records de calcul|Mémoriser pi|Des passionnés récitent des dizaines de milliers de décimales de pi, en associant les chiffres à des images et des histoires.|Records de mémoire
+maths|Les nombres figurés|Des nombres en forme|Les Pythagoriciens disposaient des cailloux en figures. Certains nombres forment des triangles, des carrés ou des pentagones.|Pythagore
+maths|Les nombres figurés|Les nombres triangulaires|1, 3, 6, 10, 15… Ce sont les nombres de billes qu'on peut ranger en triangle, comme au billard.|Pythagore
+maths|Les nombres figurés|Les nombres carrés|1, 4, 9, 16, 25… On peut les ranger en carré. Chaque carré s'obtient en ajoutant un nombre impair au précédent.|Pythagore
+maths|Les nombres figurés|Gauss écolier|Selon la légende, le jeune Gauss additionne de 1 à 100 en un instant : 50 paires de 101, soit 5 050. C'est un nombre triangulaire.|C. F. Gauss
+maths|Les nombres figurés|Les nombres cubiques|1, 8, 27, 64… On peut les empiler en cube. Leur somme cachée : 1 + 8 + 27 = 36, qui est le carré de 1 + 2 + 3.|Arithmétique

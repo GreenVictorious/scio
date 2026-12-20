@@ -1,0 +1,85 @@
+mytho|Persée|Une naissance sous la pluie d'or|Danaé est enfermée par son père, qui craint une prophétie. Zeus la rejoint sous forme de pluie d'or, et elle donne naissance à Persée.|Ovide, Métamorphoses
+mytho|Persée|La mission impossible|Le roi Polydecte, qui veut se débarrasser de Persée, lui demande de rapporter la tête de Méduse, dont le regard pétrifie.|Apollodore, Bibliothèque
+mytho|Persée|Les cadeaux des dieux|Athéna lui prête un bouclier poli comme un miroir, Hermès des sandales ailées, Hadès un casque qui rend invisible.|Apollodore, Bibliothèque
+mytho|Persée|Le reflet de Méduse|Persée regarde Méduse dans le reflet de son bouclier et lui tranche la tête. De son sang naît Pégase, le cheval ailé.|Ovide, Métamorphoses
+mytho|Persée|Andromède|Sur le retour, Persée délivre la princesse Andromède, enchaînée à un rocher pour un monstre marin. Il l'épouse.|Ovide, Métamorphoses
+mytho|Thésée|Le fils caché|Thésée grandit loin de son père, le roi d'Athènes Égée. Adulte, il soulève un rocher et retrouve l'épée et les sandales laissées pour lui.|Plutarque, Vie de Thésée
+mytho|Thésée|La route des brigands|En marchant vers Athènes, Thésée affronte des bandits, dont Procuste qui étirait ou coupait ses victimes pour les ajuster à son lit.|Plutarque, Vie de Thésée
+mytho|Thésée|Le tribut de la Crète|Chaque année, Athènes doit envoyer sept jeunes gens et sept jeunes filles au Minotaure. Thésée se porte volontaire.|Plutarque, Vie de Thésée
+mytho|Thésée|La pelote d'Ariane|Ariane, fille du roi Minos, s'éprend de Thésée. Elle lui confie une pelote : en la déroulant, il pourra ressortir du Labyrinthe après le combat.|Ovide, Métamorphoses
+mytho|Thésée|La voile noire|Thésée oublie de hisser la voile blanche promise. Croyant son fils mort, Égée se jette dans la mer, qui prend son nom.|Plutarque, Vie de Thésée
+mytho|Jason et les Argonautes|La Toison d'or|Pour récupérer le trône de son père, Jason doit rapporter la Toison d'or, une peau de bélier magique gardée en Colchide.|Apollonios de Rhodes
+mytho|Jason et les Argonautes|L'Argo|Jason fait construire le navire Argo et réunit cinquante héros, dont Héraclès et Orphée. On les appelle les Argonautes.|Apollonios de Rhodes
+mytho|Jason et les Argonautes|Les roches qui s'entrechoquent|À l'entrée de la mer Noire, deux falaises se referment sur les navires. Les Argonautes lâchent une colombe pour passer juste après elle.|Apollonios de Rhodes
+mytho|Jason et les Argonautes|Médée la magicienne|La fille du roi de Colchide tombe amoureuse de Jason. Grâce à ses potions, il dompte des taureaux crachant du feu.|Apollonios de Rhodes
+mytho|Jason et les Argonautes|Jason abandonne Médée|Revenu en Grèce, Jason délaisse Médée pour épouser une princesse de Corinthe. Euripide en a tiré une tragédie terrible.|Euripide, Médée
+mytho|Œdipe|L'oracle terrible|Un oracle annonce au roi de Thèbes que son fils le tuera et épousera sa mère. Le bébé Œdipe est abandonné dans la montagne.|Sophocle, Œdipe roi
+mytho|Œdipe|Le meurtre au carrefour|Adulte, Œdipe se dispute sur une route avec un inconnu et le tue. Il ignore qu'il s'agit de son vrai père.|Sophocle, Œdipe roi
+mytho|Œdipe|Le vainqueur de Thèbes|En délivrant Thèbes du monstre qui la terrorisait, Œdipe devient un héros. Pour le récompenser, on lui offre le trône et la main de la reine.|Sophocle, Œdipe roi
+mytho|Œdipe|La vérité éclate|Devenu roi et marié à la reine Jocaste, Œdipe découvre qu'elle est sa mère. Il se crève les yeux.|Sophocle, Œdipe roi
+mytho|Œdipe|La malédiction des enfants|Les fils d'Œdipe s'entretuent pour le trône de Thèbes. La malédiction frappe toute la famille, sur plusieurs générations.|Eschyle, Les Sept contre Thèbes
+mytho|Orphée|Le chanteur divin|Orphée joue de la lyre si bien que les animaux, les arbres et même les pierres se mettent à le suivre.|Ovide, Métamorphoses
+mytho|Orphée|Eurydice|Le jour de ses noces, sa femme Eurydice meurt mordue par un serpent. Orphée décide de descendre aux Enfers pour la ramener.|Virgile, Géorgiques
+mytho|Orphée|Charmer les Enfers|Sa musique endort Cerbère et émeut Hadès, qui accepte de libérer Eurydice, à une condition.|Ovide, Métamorphoses
+mytho|Orphée|Ne pas se retourner|Orphée ne doit pas regarder Eurydice avant d'être sorti. Juste avant la lumière, il se retourne, et la perd pour toujours.|Virgile, Géorgiques
+mytho|Orphée|Un mythe sans fin|L'histoire d'Orphée a inspiré l'un des premiers opéras, de Monteverdi en 1607, et le film « Orfeu Negro » en 1959.|C. Monteverdi, 1607
+mytho|Les Enfers grecs|Le royaume d'Hadès|Pour les Grecs, les morts vont sous terre, dans le royaume d'Hadès. Ce n'est pas un lieu de punition pour tous.|Homère, Odyssée
+mytho|Les Enfers grecs|Charon le passeur|Pour traverser le fleuve, les morts paient Charon avec une pièce. On en plaçait une dans la bouche des défunts.|Lucien de Samosate
+mytho|Les Enfers grecs|Les cinq fleuves|Le Styx, l'Achéron, le Léthé, le Cocyte et le Phlégéthon. Boire au Léthé fait tout oublier.|Virgile, Énéide
+mytho|Les Enfers grecs|Les châtiments éternels|Sisyphe pousse un rocher qui retombe sans cesse. Tantale a faim et soif, mais fruits et eau lui échappent.|Homère, Odyssée
+mytho|Les Enfers grecs|Les Champs Élysées|Les héros et les justes rejoignent un lieu de repos éternel. L'avenue parisienne porte son nom.|Virgile, Énéide
+mytho|Les dieux égyptiens|Sekhmet la lionne|Cette déesse à tête de lionne incarne la chaleur brûlante du soleil. Envoyée punir les humains, elle faillit tous les dévorer.|Mythologie égyptienne
+mytho|Les dieux égyptiens|Anubis|Ce dieu à tête de chacal veille sur les tombes et guide les morts. Il préside à la momification.|Mythologie égyptienne
+mytho|Les dieux égyptiens|Thot|Dieu à tête d'ibis, il a inventé l'écriture selon les Égyptiens. Il est le scribe des dieux.|Mythologie égyptienne
+mytho|Les dieux égyptiens|Bastet|Déesse à tête de chat, protectrice du foyer. Les chats étaient vénérés et parfois momifiés en son honneur.|Mythologie égyptienne
+mytho|Les dieux égyptiens|Horus|Dieu faucon, fils d'Isis et d'Osiris. Son œil, l'oudjat, était un puissant symbole de protection.|Mythologie égyptienne
+mytho|Les dieux nordiques|Yggdrasil|Un frêne immense relie les neuf mondes des Nordiques : celui des dieux, des humains, des géants et des morts.|Edda poétique
+mytho|Les dieux nordiques|Baldr le lumineux|Le plus aimé des dieux est tué par une flèche de gui, la seule plante qui n'avait pas juré de l'épargner. Loki avait guidé le tir.|Edda de Snorri
+mytho|Les dieux nordiques|Loki le rusé|Ni tout à fait dieu ni géant, Loki change de forme et joue des tours. Il finit par trahir les dieux.|Edda de Snorri
+mytho|Les dieux nordiques|Freyja|Déesse de l'amour et de la guerre, elle voyage sur un char tiré par des chats. Le vendredi, Friday, porterait son nom ou celui de Frigg.|Edda de Snorri
+mytho|Les dieux nordiques|Le Valhalla|Les guerriers morts au combat rejoignent la grande salle d'Odin, où ils festoient en attendant la bataille finale.|Edda poétique
+mytho|Les nymphes|Les esprits de la nature|Pour les Grecs, les nymphes sont des divinités féminines liées aux arbres, aux sources, aux montagnes ou à la mer.|Mythologie grecque
+mytho|Les nymphes|Dryades et naïades|Les dryades vivent dans les arbres, les naïades dans les sources et rivières, les néréides dans la mer.|Mythologie grecque
+mytho|Les nymphes|Une voix sans corps|La nymphe bavarde distrayait Héra pendant que Zeus s'amusait. En punition, elle ne peut plus que répéter la fin des phrases des autres.|Ovide, Métamorphoses
+mytho|Les nymphes|La source de Narcisse|Un jeune homme d'une grande beauté refuse tous ses prétendants. Une déesse le punit : il s'éprend de son reflet et une fleur pousse à sa place.|Ovide, Métamorphoses
+mytho|Les nymphes|Calypso|Cette nymphe retient Ulysse sept ans sur son île et lui offre l'immortalité. Il préfère rentrer chez lui.|Homère, Odyssée
+mytho|Les Titans|Les enfants du Ciel et de la Terre|Les Titans sont les enfants d'Ouranos, le Ciel, et de Gaïa, la Terre. Ils sont douze, la première génération divine.|Hésiode, Théogonie
+mytho|Les Titans|Une pierre dans le ventre|Pour sauver son dernier-né, Rhéa tend à son mari une pierre emmaillotée. Zeus grandit en secret en Crète, nourri par la chèvre Amalthée.|Hésiode, Théogonie
+mytho|Les Titans|La Titanomachie|Zeus et ses frères et sœurs combattent les Titans pendant dix ans. Vainqueurs, ils les enferment dans le Tartare.|Hésiode, Théogonie
+mytho|Les Titans|Atlas|Puni par Zeus, le Titan Atlas doit porter la voûte du ciel sur ses épaules. Les recueils de cartes portent son nom.|Hésiode, Théogonie
+mytho|Les Titans|Le mot « titanesque »|Le nom des Titans désigne aujourd'hui ce qui est gigantesque. Le paquebot Titanic, lancé en 1911, le portait aussi.|Étymologie
+mytho|Les Muses|Les filles de la Mémoire|Les neuf Muses sont les filles de Zeus et de Mnémosyne, la Mémoire. Elles inspirent les artistes et les savants.|Hésiode, Théogonie
+mytho|Les Muses|Une muse par art|Calliope veille sur la poésie épique, Clio sur l'histoire, Uranie sur l'astronomie, Terpsichore sur la danse.|Mythologie grecque
+mytho|Les Muses|Le mont Parnasse|Les Muses vivent sur le mont Hélicon ou sur le Parnasse, avec Apollon. Le Parnasse est devenu le symbole de la poésie.|Mythologie grecque
+mytho|Les Muses|Le musée|Le mot « musée » vient du Mouseion d'Alexandrie, un temple des Muses où travaillaient des savants.|Étymologie
+mytho|Les Muses|La musique|Le mot « musique » vient de « l'art des Muses ». Invoquer la muse est une tradition qui ouvre l'Iliade et l'Odyssée.|Homère, Iliade
+mytho|L'Énéide|Le poème de Rome|Le poète Virgile écrit l'Énéide sous l'empereur Auguste, pour raconter les origines troyennes de Rome.|Virgile, Énéide
+mytho|L'Énéide|La fuite de Troie|Pendant l'incendie de Troie, Énée s'enfuit en portant son vieux père sur son dos et en tenant son fils par la main.|Virgile, Énéide
+mytho|L'Énéide|Didon|À Carthage, la reine Didon tombe amoureuse d'Énée. Quand il repart sur ordre des dieux, elle se donne la mort.|Virgile, Énéide
+mytho|L'Énéide|La descente aux Enfers|Guidé par la Sibylle, Énée visite le monde des morts. Son père lui montre les futurs héros de Rome.|Virgile, Énéide
+mytho|L'Énéide|L'ancêtre de Romulus|Arrivé dans le Latium, Énée s'installe en Italie. Ses descendants fonderont Albe, puis Rome.|Virgile, Énéide
+mytho|Les mythes slaves|Perun, le tonnerre|Le dieu principal des Slaves anciens lance la foudre depuis le sommet d'un chêne. Il combat le dieu serpent Veles.|Mythologie slave
+mytho|Les mythes slaves|Baba Yaga|Cette sorcière vit dans la forêt, dans une cabane montée sur des pattes de poule. Elle aide ou dévore ceux qui la visitent.|Contes russes
+mytho|Les mythes slaves|Koschei l'immortel|Ce sorcier ne peut mourir, car son âme est cachée dans une aiguille, dans un œuf, dans un canard, dans un lièvre, dans un coffre.|Contes russes
+mytho|Les mythes slaves|Les roussalki|Ces esprits des eaux, souvent des jeunes filles noyées, attirent les voyageurs au bord des rivières.|Mythologie slave
+mytho|Les mythes slaves|L'oiseau de feu|Ses plumes brillent dans la nuit. Sa quête est au cœur de nombreux contes, et d'un ballet de Stravinsky.|I. Stravinsky, 1910
+mytho|Les mythes polynésiens|Maui, le farceur|Ce demi-dieu rusé est le héros de nombreuses îles du Pacifique. Il a pêché des îles avec un hameçon magique.|Mythologie polynésienne
+mytho|Les mythes polynésiens|Ralentir le Soleil|Les jours étaient trop courts. Maui attrape le Soleil avec des cordes et le force à traverser le ciel plus lentement.|Mythologie polynésienne
+mytho|Les mythes polynésiens|Le ciel et la terre séparés|Pour les Maoris, Rangi le Ciel et Papa la Terre étaient enlacés. Leurs enfants les ont séparés pour faire entrer la lumière.|Mythologie maorie
+mytho|Les mythes polynésiens|Pelé, la déesse du volcan|À Hawaï, Pelé vit dans le volcan Kīlauea. La lave serait sa colère, et emporter des pierres volcaniques porterait malheur.|Mythologie hawaïenne
+mytho|Les mythes polynésiens|La navigation par les étoiles|Les mythes polynésiens racontent les grands voyages en pirogue. Les navigateurs traversaient l'océan guidés par les étoiles et les houles.|Histoire du Pacifique
+mytho|Les fées et lutins|Le petit peuple|Le folklore européen est peuplé d'êtres magiques : fées, lutins, farfadets, korrigans. On les appelle parfois le petit peuple.|Folklore européen
+mytho|Les fées et lutins|Les korrigans bretons|Ces petits êtres dansent la nuit autour des menhirs. Gare au voyageur qui trouble leur ronde !|Folklore breton
+mytho|Les fées et lutins|Les leprechauns|En Irlande, ce petit cordonnier cache un chaudron d'or au pied de l'arc-en-ciel. Si on l'attrape, il doit exaucer des vœux.|Folklore irlandais
+mytho|Les fées et lutins|Mélusine|Cette fée se transforme chaque samedi en femme-serpent. Son mari promet de ne pas la regarder ce jour-là, mais il trahit sa promesse.|Jean d'Arras, 1393
+mytho|Les fées et lutins|Les trolls|Dans le folklore scandinave, ces géants laids vivent dans les montagnes. Exposés au soleil, ils se changent en pierre.|Folklore scandinave
+mytho|Les objets magiques|Excalibur|L'épée du roi Arthur lui est remise par la Dame du Lac. Seul le roi légitime peut la porter.|Thomas Malory, 1485
+mytho|Les objets magiques|La boîte de Pandore|Pandore ouvre une jarre que Zeus lui a confiée. Tous les maux s'en échappent ; seul l'espoir reste au fond.|Hésiode, Les Travaux et les Jours
+mytho|Les objets magiques|La bourse de Fortunatus|Dans un conte allemand du XVIe siècle, Fortunatus reçoit une bourse qui se remplit d'or sans jamais se vider, et un chapeau qui transporte où l'on veut.|Fortunatus, 1509
+mytho|Les objets magiques|La lampe d'Aladin|Frottée, elle libère un génie qui exauce les vœux. Le conte a été ajouté aux Mille et Une Nuits par Antoine Galland.|A. Galland, 1712
+mytho|Les objets magiques|Les bottes de sept lieues|Dans « Le Petit Poucet » de Perrault, ces bottes parcourent sept lieues à chaque pas, soit près de 30 km.|C. Perrault, 1697
+mytho|Les animaux sacrés|La vache en Inde|Dans l'hindouisme, la vache est sacrée, symbole de la vie et de la générosité. Elle circule librement dans les rues.|Hindouisme
+mytho|Les animaux sacrés|Le scarabée égyptien|Le bousier pousse sa boule comme le dieu Khépri pousse le Soleil. Il symbolisait la renaissance.|Mythologie égyptienne
+mytho|Les animaux sacrés|Le corbeau|Messager chez les Nordiques, créateur rusé chez les peuples du nord-ouest américain, le corbeau est partout dans les mythes.|Mythologies comparées
+mytho|Les animaux sacrés|Le serpent|Il incarne la sagesse, le mal ou la renaissance, car il change de peau. On le retrouve dans presque toutes les mythologies.|Mythologies comparées
+mytho|Les animaux sacrés|Le loup de Rome|Une louve aurait allaité Romulus et Rémus. Sa statue en bronze est devenue l'emblème de la ville.|Tite-Live
