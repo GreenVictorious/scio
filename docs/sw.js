@@ -1,4 +1,4 @@
-const V='scio-6fb0b89180be',SHELL=["./", "index.html", "app.js", "fonts.css", "micas.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "fonts/sora-latin-ext.woff2", "fonts/sora-latin.woff2", "fonts/sourcesans3-latin-ext.woff2", "fonts/sourcesans3-latin.woff2"];
+const V='scio-a6f4a0e1b8df',SHELL=["./", "index.html", "app.js", "fonts.css", "micas.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "fonts/sora-latin-ext.woff2", "fonts/sora-latin.woff2", "fonts/sourcesans3-latin-ext.woff2", "fonts/sourcesans3-latin.woff2"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);
