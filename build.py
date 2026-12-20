@@ -25,6 +25,13 @@ if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;
 """
 html = src[:m.start()] + '<script src="app.js"></script>' + src[m.end():]
 
+# The friends' mailbox server (empty = feature hidden). SCIO_API overrides it for local tests.
+import os
+am = take(r"^const API='([^']*)';$", app, re.M)
+api = os.environ.get('SCIO_API', am.group(1))
+assert api == '' or re.fullmatch(r'https://[a-z0-9.-]+|http://localhost:\d+', api), 'bad API origin'
+app = app[:am.start()] + f"const API='{api}';" + app[am.end():]
+
 # 2. Drop the artifact-only module script and search metadata.
 html = re.sub(r'<script type="module">.*?</script>\n?', '', html, flags=re.S)
 html = re.sub(r'<meta name="claude:search"[^>]*>\n?', '', html)
@@ -35,8 +42,8 @@ html = re.sub(r'<link href="https://fonts.googleapis.com[^>]*>', '<link rel="sty
 assert 'http://' not in html and 'https://' not in html.replace('http://www.w3.org/2000/svg', ''), 'external URL left'
 
 # 4. Security and install metadata.
-csp = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
-       "img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; "
+csp = (f"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
+       f"img-src 'self' data:; font-src 'self'; connect-src 'self'{(' ' + api) if api else ''}; manifest-src 'self'; "
        "worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'")
 head = f'''<meta http-equiv="Content-Security-Policy" content="{csp}">
 <meta name="referrer" content="no-referrer">

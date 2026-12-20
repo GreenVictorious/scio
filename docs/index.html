@@ -179,6 +179,44 @@ textarea{min-height:130px;resize:vertical;line-height:1.45}
 .prev .card{height:100%;padding-top:16px}
 .prev .acts{display:none}
 .note{font-size:14px;color:var(--mut);margin-top:18px}
+nav.n5{grid-template-columns:repeat(5,1fr)}
+nav.n5 button{font-size:12.5px}
+nav button{position:relative}
+.bdg{position:absolute;top:6px;left:calc(50% + 6px);min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:var(--acc);color:#fff;font:700 12px/19px 'Source Sans 3',sans-serif;text-align:center}
+.bdg[hidden]{display:none}
+.rcv{display:grid;grid-template-columns:8px minmax(0,1fr);gap:4px 12px;width:100%;text-align:left;padding:12px 14px;border-radius:16px;background:var(--soft);margin-bottom:8px}
+.rcv::before{content:"";grid-row:1/3;width:8px;border-radius:8px;background:var(--c)}
+.rcv b{font:700 16px/1.25 Sora,sans-serif}
+.rcv small{color:var(--mut);font-size:14px}
+.rcv.new small{color:var(--acc);font-weight:700}
+.pal{display:grid;grid-template-columns:40px minmax(0,1fr) 44px;gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:16px}
+.pal span:nth-child(2){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.av.sm{width:40px;height:40px;font-size:17px;margin:0;background:var(--soft2);color:var(--ink)}
+form.addp{grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.addp input{text-transform:uppercase;letter-spacing:.08em}
+.addp .btn{width:auto;padding:0 18px;min-height:48px}
+.mycode{display:grid;justify-items:center;gap:8px;background:var(--soft);border-radius:20px;padding:18px 16px}
+.mycode .qr{width:min(220px,62vw);height:auto;border-radius:12px}
+.mycode b{font:700 26px Sora,sans-serif;letter-spacing:.12em}
+.mycode .hint{text-align:center;margin:0}
+.inv{background:var(--soft);border-radius:18px;padding:14px 16px;margin-top:14px;display:grid;gap:10px}
+.inv p{margin:0;font-size:16px}
+.sheet{position:absolute;inset:0;z-index:25;display:grid;align-items:end}
+.sheet[hidden]{display:none}
+.sh-bg{position:absolute;inset:0;background:rgba(0,0,0,.4)}
+.sh-box{position:relative;background:var(--bg);border-radius:22px 22px 0 0;padding:20px 16px calc(env(safe-area-inset-bottom,0px) + 16px);max-height:80%;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;gap:4px}
+.sh-box h2{font-size:22px}
+.sh-box .sub{color:var(--mut);margin:0 0 8px;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#sh-l{overflow:auto;display:grid;gap:8px;align-content:start;padding:4px 2px 10px}
+.to{display:grid;grid-template-columns:40px minmax(0,1fr) 26px;gap:12px;align-items:center;min-height:56px;padding:0 12px;border-radius:14px;background:var(--soft);text-align:left;font-weight:600;font-size:16px}
+.to span:nth-child(2){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.to i{width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center}
+.to i svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+.to[aria-pressed=true]{outline:2px solid var(--acc)}
+.to[aria-pressed=true] i{background:var(--acc);border-color:var(--acc)}
+.to[aria-pressed=true] i svg{opacity:1}
+.sh-ft{display:grid;gap:8px}
+.sh-ft [hidden]{display:none}
 .onb{position:absolute;inset:0;z-index:20;background:var(--bg);display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 .onb .hd{padding:calc(env(safe-area-inset-top,0px) + 22px) 16px 6px}
 .onb .logo{font-size:30px;display:block;margin-bottom:14px}
@@ -228,6 +266,7 @@ textarea{min-height:130px;resize:vertical;line-height:1.45}
       </div>
     </section>
     <section class="view" id="v-me" hidden></section>
+    <section class="view" id="v-potes" hidden></section>
     <section class="view" id="v-create" hidden>
       <div class="pad">
         <button class="back" data-v="me">‹ Profil</button>
@@ -249,8 +288,10 @@ textarea{min-height:130px;resize:vertical;line-height:1.45}
     <button data-v="feed" aria-current="page"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Fil</button>
     <button data-v="explore"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Explorer</button>
     <button data-v="saved"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Réserve</button>
+    <button data-v="potes" hidden><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.8"/><path d="M16.5 14.6c2.6.2 4.4 2 5 4.9"/></svg>Potes<span class="bdg" id="bdg" hidden></span></button>
     <button data-v="me"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>Profil</button>
   </nav>
+  <div class="sheet" id="sheet" hidden><button class="sh-bg" id="sh-x" aria-label="Fermer"></button><div class="sh-box" role="dialog" aria-modal="true" aria-labelledby="sh-t"><h2 id="sh-t">Envoyer à…</h2><p class="sub" id="sh-s"></p><div id="sh-l"></div><div class="sh-ft"><button class="btn" id="sh-go" disabled>Envoyer</button><button class="ghost" id="sh-link">Partager le lien ailleurs</button></div></div></div>
   <div class="onb" id="onb" hidden role="dialog" aria-modal="true" aria-labelledby="onb-t">
     <div class="hd">
       <span class="logo">scio<b>.</b></span>
