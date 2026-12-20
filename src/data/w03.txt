@@ -1,0 +1,95 @@
+litterature|La Pléiade|Sept poètes|Au XVIe siècle, Ronsard, Du Bellay et d'autres poètes forment un groupe qu'ils nomment la Pléiade, d'après une constellation de sept étoiles.|Histoire littéraire
+litterature|La Pléiade|Défendre le français|En 1549, Du Bellay publie « Défense et illustration de la langue française ». Il veut prouver que le français peut égaler le latin et le grec en poésie.|J. du Bellay, 1549
+litterature|La Pléiade|Ronsard et la rose|« Mignonne, allons voir si la rose… » Ronsard invite une jeune femme à profiter de sa jeunesse, aussi brève qu'une fleur.|P. de Ronsard, 1553
+litterature|La Pléiade|Carpe diem|Ce thème, emprunté au poète latin Horace, signifie « cueille le jour ». Il traverse la poésie de la Renaissance.|Horace
+litterature|La Pléiade|Le mal du pays|À Rome, Du Bellay regrette sa Loire natale : « Heureux qui, comme Ulysse, a fait un beau voyage… » Un des sonnets les plus connus du français.|Les Regrets, 1558
+litterature|Le roman épistolaire|Un roman par lettres|Certains romans sont entièrement composés de lettres échangées entre les personnages. Le lecteur reconstitue l'histoire comme un détective.|Théorie littéraire
+litterature|Le roman épistolaire|Les Lettres persanes|En 1721, Montesquieu imagine deux Persans qui découvrent Paris. Leur regard étranger lui permet de critiquer la société française.|Montesquieu, 1721
+litterature|Le roman épistolaire|Les Liaisons dangereuses|En 1782, Laclos met en scène deux libertins qui manipulent leurs victimes par lettres. Le roman fait scandale.|C. de Laclos, 1782
+litterature|Le roman épistolaire|La Nouvelle Héloïse|Ce roman par lettres de Rousseau, publié en 1761, est l'un des plus grands succès de librairie du XVIIIe siècle. Des lecteurs pleurent en le lisant.|J.-J. Rousseau, 1761
+litterature|Le roman épistolaire|Le roman par messages|Aujourd'hui, des romans imitent les échanges de SMS, de courriels ou de messages sur les réseaux sociaux. La forme épistolaire se réinvente.|Littérature contemporaine
+sport|Les Jeux olympiques antiques|À Olympie|Les premiers Jeux olympiques connus ont lieu en 776 avant notre ère, à Olympie, en l'honneur de Zeus. Ils reviennent tous les quatre ans.|Histoire grecque
+sport|Les Jeux olympiques antiques|La trêve sacrée|Pendant les Jeux, une trêve permet aux athlètes et spectateurs de voyager en sécurité, même entre cités en guerre.|Histoire grecque
+sport|Les Jeux olympiques antiques|Une seule course au début|Pendant des décennies, la seule épreuve est le stade, une course d'environ 192 mètres. La lutte, le pugilat et les courses de chars arrivent ensuite.|Histoire grecque
+sport|Les Jeux olympiques antiques|Des athlètes nus|Les athlètes concouraient nus, le corps enduit d'huile. Les femmes mariées n'avaient pas le droit d'assister aux épreuves.|Histoire grecque
+sport|Les Jeux olympiques antiques|Une couronne d'olivier|Le vainqueur recevait une simple couronne d'olivier. Mais de retour dans sa cité, il était couvert d'honneurs et parfois nourri à vie.|Histoire grecque
+sport|Les Jeux olympiques modernes|Pierre de Coubertin|Ce Français relance les Jeux olympiques. Les premiers Jeux modernes ont lieu à Athènes en 1896, avec 241 athlètes, tous des hommes.|Comité international olympique
+sport|Les Jeux olympiques modernes|Les anneaux|Les cinq anneaux entrelacés, dessinés par Coubertin en 1913, représentent l'union des cinq continents. Leurs couleurs, avec le blanc du fond, se retrouvent dans les drapeaux du monde.|CIO
+sport|Les Jeux olympiques modernes|La flamme|La flamme est allumée à Olympie grâce aux rayons du soleil et à un miroir parabolique. Le relais de la flamme a été introduit en 1936.|CIO
+sport|Les Jeux olympiques modernes|Les femmes aux Jeux|Les femmes participent dès 1900, à Paris, dans quelques sports. Aux Jeux de Paris 2024, il y avait pour la première fois autant d'athlètes femmes que d'hommes.|CIO
+sport|Les Jeux olympiques modernes|Les Jeux d'hiver|Les premiers Jeux olympiques d'hiver ont lieu à Chamonix en 1924. Depuis 1994, ils alternent avec les Jeux d'été tous les deux ans.|CIO
+sport|Le football|Les règles de 1863|Le football moderne naît en Angleterre en 1863, quand des clubs fixent des règles communes et interdisent de jouer à la main.|The Football Association
+sport|Le football|Le hors-jeu|Un attaquant est hors-jeu s'il est plus près de la ligne de but adverse que le ballon et l'avant-dernier défenseur au moment de la passe. La règle empêche d'attendre devant le but.|Lois du jeu
+sport|Le football|Le sport le plus populaire|Avec plusieurs milliards de spectateurs et environ 250 millions de joueurs, le football est le sport le plus populaire au monde.|FIFA
+sport|Le football|Les tactiques|4-4-2, 4-3-3 : ces chiffres désignent le nombre de défenseurs, de milieux et d'attaquants. Chaque système favorise la défense ou l'attaque.|Tactique du football
+sport|Le football|Le football féminin|En Angleterre, le football féminin attirait des foules dans les années 1910. La fédération l'interdit sur ses terrains en 1921, et l'interdiction dure 50 ans.|The Football Association
+sport|Le rugby|La légende de William Webb Ellis|Selon la légende, en 1823, un élève de l'école de Rugby, en Angleterre, prend le ballon à la main pendant un match de football. L'histoire est sans doute inventée.|World Rugby
+sport|Le rugby|La passe en arrière|Au rugby, on ne peut passer le ballon à la main que vers l'arrière. Pour avancer, il faut courir ou taper au pied.|Règles du rugby
+sport|Le rugby|L'essai|Aplatir le ballon dans l'en-but adverse rapporte 5 points. Le nom vient de ce qu'à l'origine, cela donnait seulement le droit d'« essayer » de tirer au but.|Règles du rugby
+sport|Le rugby|La mêlée|Huit joueurs de chaque équipe se poussent, tête baissée, pour récupérer le ballon introduit entre eux. C'est un moment de force et de technique.|Règles du rugby
+sport|Le rugby|Le haka|Avant leurs matchs, les All Blacks de Nouvelle-Zélande exécutent le haka, une danse guerrière maorie, face à leurs adversaires.|Culture maorie
+sport|Le tennis|Le jeu de paume|Le tennis descend du jeu de paume, joué en France dès le Moyen Âge, d'abord à main nue puis avec une raquette.|Histoire du tennis
+sport|Le tennis|Pourquoi 15, 30, 40 ?|On compte 15, 30, 40, peut-être en référence aux quarts d'une horloge. « 45 » aurait été raccourci en 40, plus rapide à dire.|Histoire du tennis
+sport|Le tennis|Le Grand Chelem|Remporter l'Open d'Australie, Roland-Garros, Wimbledon et l'US Open la même année, c'est réaliser le Grand Chelem. Très peu de joueurs y sont parvenus.|Fédération internationale de tennis
+sport|Le tennis|Les surfaces|Sur terre battue, la balle rebondit haut et lentement ; sur gazon, elle fuse et reste basse. Chaque surface favorise un style de jeu.|Tennis
+sport|Le tennis|Nadal à Roland-Garros|Rafael Nadal a remporté Roland-Garros 14 fois, un record de domination sur un même tournoi du Grand Chelem.|Roland-Garros
+sport|Le Tour de France|Une idée de journal|En 1903, le journal L'Auto crée le Tour de France pour augmenter ses ventes. Les étapes duraient parfois plus de 400 kilomètres.|Histoire du Tour
+sport|Le Tour de France|Le maillot jaune|Le leader du classement général porte un maillot jaune depuis 1919, couleur des pages du journal L'Auto.|Histoire du Tour
+sport|Le Tour de France|Les maillots distinctifs|Le maillot vert récompense le meilleur sprinteur, le maillot à pois le meilleur grimpeur, le blanc le meilleur jeune.|Tour de France
+sport|Le Tour de France|Le peloton|Rouler dans le peloton réduit fortement l'effort, car les coureurs de tête coupent le vent pour les autres. Les équipes s'organisent autour de ce phénomène.|Aérodynamique du cyclisme
+sport|Le Tour de France|Les cols mythiques|L'Alpe d'Huez et ses 21 virages, le mont Ventoux ou le Tourmalet sont des montées légendaires du Tour.|Tour de France
+sport|Le marathon|La légende de Marathon|Selon la légende, un messager aurait couru de Marathon à Athènes en 490 avant notre ère pour annoncer une victoire, puis serait mort d'épuisement.|Histoire grecque
+sport|Le marathon|42,195 kilomètres|En 1908, à Londres, le parcours est allongé pour partir du château de Windsor et finir devant la loge royale. Cette distance devient la norme.|Jeux olympiques de Londres, 1908
+sport|Le marathon|Frapper le mur|Vers le 30e kilomètre, beaucoup de coureurs « frappent le mur » : les réserves de sucre des muscles s'épuisent et les jambes deviennent lourdes.|Physiologie de l'effort
+sport|Le marathon|Sous les deux heures|En 2019, Eliud Kipchoge court un marathon en 1 h 59 min 40 s, lors d'une course spéciale non homologuée, avec des lièvres qui se relayaient.|Ineos 1:59 Challenge
+sport|Le marathon|Kathrine Switzer|En 1967, elle s'inscrit au marathon de Boston, alors interdit aux femmes. Un organisateur tente de l'arracher de la course ; elle termine quand même.|K. Switzer
+sport|Le basket-ball|Inventé en une semaine|En 1891, le professeur James Naismith invente le basket pour occuper ses élèves en hiver. Les premiers paniers étaient des paniers à pêches.|J. Naismith, 1891
+sport|Le basket-ball|Le dribble|Au basket, on ne peut pas marcher avec le ballon : il faut le faire rebondir. Faire plus de deux pas sans dribbler, c'est le « marcher ».|Règles du basket
+sport|Le basket-ball|Le tir à trois points|Un panier marqué de loin, derrière une ligne en arc de cercle, vaut trois points. Cette règle a profondément changé le jeu.|Règles du basket
+sport|Le basket-ball|La NBA|Créée en 1946, la ligue américaine de basket réunit les meilleurs joueurs du monde. Ses stars sont parmi les sportifs les mieux payés.|NBA
+sport|Le basket-ball|Michael Jordan|Six fois champion NBA avec les Chicago Bulls dans les années 1990, Michael Jordan est souvent considéré comme le plus grand basketteur de l'histoire.|NBA
+sport|La natation|Quatre nages|En compétition, on nage le crawl, le dos, la brasse et le papillon. Le quatre nages enchaîne les quatre dans une même course.|Fédération internationale de natation
+sport|La natation|Le papillon, né de la brasse|Dans les années 1930, des nageurs de brasse ramènent leurs bras par-dessus l'eau pour aller plus vite. Le papillon devient une nage à part en 1952.|Histoire de la natation
+sport|La natation|Les combinaisons interdites|En 2008-2009, des combinaisons en polyuréthane permettent de battre des dizaines de records. Elles sont interdites dès 2010.|Fédération internationale de natation
+sport|La natation|Michael Phelps|Avec 23 médailles d'or olympiques, l'Américain Michael Phelps est l'athlète le plus titré de l'histoire des Jeux.|CIO
+sport|La natation|Pourquoi on flotte|Le corps humain a une densité proche de celle de l'eau. Avec de l'air dans les poumons, la plupart des gens flottent naturellement.|Physique
+sport|L'athlétisme|Le sport roi|Courses, sauts et lancers : l'athlétisme regroupe les gestes les plus anciens, courir, sauter, lancer. C'est le cœur des Jeux olympiques.|World Athletics
+sport|L'athlétisme|Le Fosbury flop|En 1968, l'Américain Dick Fosbury franchit la barre du saut en hauteur sur le dos. Les autres sautaient de face. Aujourd'hui, tout le monde l'imite.|Jeux olympiques de Mexico, 1968
+sport|L'athlétisme|Le saut à la perche|Les perches en fibre de verre, plus souples, ont permis de sauter bien plus haut. Le record du monde dépasse les 6 mètres.|World Athletics
+sport|L'athlétisme|Le décathlon|Dix épreuves en deux jours : courses, sauts et lancers. Son vainqueur olympique est parfois surnommé « le plus grand athlète du monde ».|World Athletics
+sport|L'athlétisme|Les blocs de départ|Un faux départ est détecté si un coureur réagit moins de 0,1 seconde après le coup de feu : on considère qu'un humain ne peut pas réagir plus vite.|World Athletics
+sport|Le judo|La voie de la souplesse|En 1882, le Japonais Jigoro Kano crée le judo à partir d'anciennes techniques de combat. « Judo » signifie « la voie de la souplesse ».|J. Kano
+sport|Le judo|Utiliser la force de l'adversaire|Le principe du judo : plutôt que de résister, profiter du déséquilibre de l'adversaire pour le projeter.|Kodokan
+sport|Le judo|Les ceintures|La couleur de la ceinture indique le niveau, du blanc au noir. Ce système, inventé pour le judo, a été repris par d'autres arts martiaux.|Kodokan
+sport|Le judo|Ippon|Un ippon, projection parfaite sur le dos ou immobilisation assez longue, met fin au combat immédiatement.|Règles du judo
+sport|Le judo|La France, terre de judo|La France compte plus de 500 000 licenciés, l'un des plus grands nombres au monde, avec des champions comme Teddy Riner.|Fédération française de judo
+sport|Les sports d'hiver|Le ski, un moyen de transport|Le ski existe depuis des milliers d'années en Scandinavie et en Sibérie. On l'utilisait pour chasser et se déplacer dans la neige.|Histoire du ski
+sport|Les sports d'hiver|Le biathlon|Cette épreuve combine ski de fond et tir à la carabine. Il faut passer d'un effort intense à un calme total pour viser.|Fédération internationale de biathlon
+sport|Les sports d'hiver|Le curling|Des joueurs font glisser des pierres de granit vers une cible, et balaient la glace devant elles pour modifier leur trajectoire.|Fédération mondiale de curling
+sport|Les sports d'hiver|Le bobsleigh|Les bobs descendent une piste de glace à plus de 140 km/h. En 1988, l'équipe jamaïcaine, venue d'un pays sans neige, a ému le monde.|Jeux olympiques de Calgary, 1988
+sport|Les sports d'hiver|Le patinage artistique|Les sauts sont nommés d'après leurs inventeurs, comme l'axel, d'Axel Paulsen, ou le salchow, d'Ulrich Salchow.|Union internationale de patinage
+sport|La Coupe du monde de football|1930 en Uruguay|La première Coupe du monde se joue en Uruguay, qui la remporte à domicile. Seules quatre équipes européennes ont fait le voyage en bateau.|FIFA
+sport|La Coupe du monde de football|Le Brésil, cinq étoiles|Avec cinq titres, le Brésil est le pays le plus titré. Chaque victoire ajoute une étoile au-dessus de l'écusson du maillot.|FIFA
+sport|La Coupe du monde de football|Pelé|Le Brésilien Pelé est le seul joueur à avoir gagné trois Coupes du monde, en 1958, 1962 et 1970. Il avait 17 ans lors de la première.|FIFA
+sport|La Coupe du monde de football|La France en 1998|La France remporte sa première Coupe du monde à domicile en battant le Brésil 3-0. Zinedine Zidane marque deux buts de la tête.|FIFA
+sport|La Coupe du monde de football|L'événement le plus regardé|La finale de la Coupe du monde est l'un des événements les plus regardés de la planète, avec plus d'un milliard de téléspectateurs.|FIFA
+sport|Le dopage|Tricher pour gagner|Le dopage consiste à prendre des substances ou des méthodes interdites pour améliorer ses performances. Il met aussi la santé des sportifs en danger.|Agence mondiale antidopage
+sport|Le dopage|L'EPO|Cette hormone augmente le nombre de globules rouges, qui transportent l'oxygène. Elle a été massivement utilisée dans le cyclisme des années 1990.|Agence mondiale antidopage
+sport|Le dopage|L'affaire Armstrong|Lance Armstrong avait gagné sept Tours de France. En 2012, ses titres lui sont retirés pour dopage, et il finit par avouer.|USADA, 2012
+sport|Le dopage|Le passeport biologique|Plutôt que de chercher une substance, on suit les valeurs sanguines d'un athlète dans le temps. Une variation anormale peut révéler un dopage.|Agence mondiale antidopage
+sport|Le dopage|Le dopage d'État|En Allemagne de l'Est, des milliers d'athlètes, parfois mineurs, ont été dopés à leur insu dans les années 1970 et 1980.|Histoire du sport
+sport|Les records du monde|Usain Bolt|En 2009, le Jamaïcain Usain Bolt court le 100 mètres en 9,58 secondes, soit une vitesse moyenne de plus de 37 km/h.|World Athletics
+sport|Les records du monde|Le record le plus ancien|Le record du monde du 800 mètres féminin, 1 min 53 s 28, établi par Jarmila Kratochvílová, tient depuis 1983.|World Athletics
+sport|Les records du monde|Bob Beamon|En 1968, à Mexico, Bob Beamon saute 8,90 mètres en longueur, 55 centimètres de plus que le record précédent. Ce saut reste légendaire.|Jeux olympiques de Mexico, 1968
+sport|Les records du monde|Pourquoi les records tombent|Meilleur entraînement, nutrition, matériel, pistes plus rapides et davantage d'athlètes dans le monde : les records progressent pour de multiples raisons.|Science du sport
+sport|Les records du monde|Y a-t-il une limite ?|Les records progressent de moins en moins vite. Certains chercheurs pensent qu'on approche des limites du corps humain dans plusieurs disciplines.|Berthelot et al., 2008
+sport|La physique du sport|L'effet Magnus|Une balle qui tourne sur elle-même dévie de sa trajectoire. C'est ainsi que les footballeurs font des tirs enroulés.|Physique
+sport|La physique du sport|Les alvéoles de la balle de golf|Les petits creux d'une balle de golf réduisent la résistance de l'air. Elle va environ deux fois plus loin qu'une balle lisse.|Aérodynamique
+sport|La physique du sport|Plier les genoux|À la réception d'un saut, plier les genoux allonge le temps du choc et réduit la force subie par le corps.|Mécanique
+sport|La physique du sport|Le patineur qui tourne|En rapprochant les bras du corps, une patineuse tourne plus vite. C'est la conservation du moment cinétique.|Mécanique
+sport|La physique du sport|L'aérodynamisme du cycliste|À vitesse élevée, l'essentiel de l'effort d'un cycliste sert à vaincre la résistance de l'air. D'où les casques profilés et les positions basses.|Aérodynamique
+sport|Les femmes dans le sport|Alice Milliat|Face au refus d'admettre les femmes en athlétisme olympique, la Française Alice Milliat organise les premiers Jeux mondiaux féminins en 1922.|A. Milliat
+sport|Les femmes dans le sport|Billie Jean King|En 1973, la joueuse de tennis bat Bobby Riggs, qui prétendait qu'aucune femme ne pouvait le vaincre. Elle se bat aussi pour l'égalité des primes.|Battle of the Sexes, 1973
+sport|Les femmes dans le sport|L'égalité des primes|Depuis 2007, les quatre tournois du Grand Chelem de tennis versent les mêmes primes aux femmes et aux hommes.|Wimbledon, 2007
+sport|Les femmes dans le sport|Moins visibles|Le sport féminin reste beaucoup moins diffusé à la télévision que le sport masculin, même si sa médiatisation progresse.|Arcom
+sport|Les femmes dans le sport|Serena Williams|Avec 23 titres du Grand Chelem en simple, Serena Williams a dominé le tennis pendant près de deux décennies.|Fédération internationale de tennis

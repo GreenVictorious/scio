@@ -1,0 +1,90 @@
+litterature|Proust|À la recherche du temps perdu|Entre 1913 et 1927 paraissent les sept tomes de ce roman immense, plus de 3 000 pages, où le narrateur revisite toute sa vie.|M. Proust
+litterature|Proust|La madeleine|En goûtant une madeleine trempée dans du thé, le narrateur voit soudain resurgir toute son enfance. On parle depuis de « madeleine de Proust ».|Du côté de chez Swann, 1913
+litterature|Proust|La mémoire involontaire|Pour Proust, le passé ne revient pas quand on le cherche, mais par surprise, grâce à une odeur, un goût ou un bruit.|M. Proust
+litterature|Proust|Des phrases interminables|Certaines phrases de Proust dépassent les 400 mots. Elles suivent les détours de la pensée et de la mémoire.|Stylistique
+litterature|Proust|Refusé par Gide|En 1912, André Gide, lecteur chez Gallimard, refuse le manuscrit de Proust. Il reconnaîtra plus tard que ce fut l'une des grandes erreurs de sa vie.|Histoire de l'édition
+litterature|Camus|Un enfant d'Alger|Albert Camus naît en Algérie en 1913 dans une famille très pauvre. Son père meurt à la guerre quand il a un an. Un instituteur l'aide à poursuivre ses études.|A. Camus
+litterature|Camus|L'Étranger|« Aujourd'hui, maman est morte. » Meursault, le héros, semble indifférent à tout. Après un meurtre absurde, il est jugé surtout pour ne pas avoir pleuré.|L'Étranger, 1942
+litterature|Camus|Le Premier Homme|Le manuscrit retrouvé dans la voiture de Camus raconte son enfance pauvre à Alger. Publié en 1994 par sa fille, il éclaire toute son œuvre.|A. Camus, 1994
+litterature|Camus|La Peste|Une épidémie frappe la ville d'Oran. Le docteur Rieux lutte sans héroïsme, par simple devoir. Beaucoup y lisent une allégorie de l'Occupation.|La Peste, 1947
+litterature|Camus|Un Nobel à 44 ans|En 1957, Camus reçoit le prix Nobel de littérature. Il meurt trois ans plus tard dans un accident de voiture, avec un manuscrit inachevé dans sa sacoche.|Fondation Nobel
+litterature|Kafka|Un employé d'assurances|Franz Kafka, né à Prague en 1883, travaille toute sa vie dans une compagnie d'assurances et écrit le soir. Il publie très peu de son vivant.|F. Kafka
+litterature|Kafka|La Métamorphose|« Gregor Samsa, un matin, au sortir de rêves agités, se réveilla transformé en un énorme insecte. » Sa famille finit par le rejeter.|La Métamorphose, 1915
+litterature|Kafka|Le Procès|Joseph K. est arrêté un matin sans savoir pourquoi. Il se débat dans une justice absurde, sans jamais connaître son crime.|Le Procès, 1925
+litterature|Kafka|Kafkaïen|L'adjectif décrit une situation absurde et oppressante, souvent administrative, où l'on est pris dans des règles qu'on ne comprend pas.|Dictionnaire
+litterature|Kafka|L'ami qui désobéit|Kafka demande à son ami Max Brod de brûler tous ses manuscrits après sa mort. Brod refuse et les publie : c'est grâce à lui qu'on lit Kafka.|M. Brod
+litterature|Jane Austen|La romancière anglaise|Jane Austen, née en 1775, écrit six romans sur la vie de la petite noblesse anglaise, publiés anonymement de son vivant.|J. Austen
+litterature|Jane Austen|Orgueil et Préjugés|Elizabeth Bennet et M. Darcy se jugent mal au premier regard. Le roman montre comment ils surmontent leur orgueil et leurs préjugés.|Orgueil et Préjugés, 1813
+litterature|Jane Austen|L'ironie|Austen observe la société avec une ironie fine : « C'est une vérité universellement reconnue qu'un célibataire pourvu d'une belle fortune doit être en quête d'une épouse. »|Orgueil et Préjugés
+litterature|Jane Austen|L'argent et le mariage|À l'époque, les femmes ne pouvaient guère hériter ni travailler. Le mariage était souvent leur seule sécurité, ce qu'Austen montre sans fard.|Histoire sociale
+litterature|Jane Austen|Le style indirect libre|Austen mêle la voix du narrateur et les pensées du personnage sans guillemets. Cette technique fait entrer le lecteur dans la tête des héroïnes.|Narratologie
+litterature|Le réalisme magique|Le merveilleux dans le quotidien|En Amérique latine, des auteurs racontent des événements surnaturels comme s'ils étaient banals : une femme monte au ciel en étendant du linge.|Littérature latino-américaine
+litterature|Le réalisme magique|Cent ans de solitude|En 1967, Gabriel García Márquez raconte l'histoire de la famille Buendía dans le village imaginaire de Macondo, sur sept générations.|G. García Márquez, 1967
+litterature|Le réalisme magique|Le boom latino-américain|Dans les années 1960, des auteurs comme Cortázar, Vargas Llosa et García Márquez connaissent un succès mondial soudain.|Littérature latino-américaine
+litterature|Le réalisme magique|Borges et les labyrinthes|L'Argentin Jorge Luis Borges écrit de courtes fictions sur des bibliothèques infinies, des labyrinthes et des miroirs. Il devient aveugle mais continue d'écrire.|J. L. Borges
+litterature|Le réalisme magique|Isabel Allende|Avec « La Maison aux esprits », en 1982, la Chilienne Isabel Allende mêle saga familiale, esprits et histoire politique de son pays.|I. Allende, 1982
+litterature|Dumas et le roman-feuilleton|Le feuilleton|Au XIXe siècle, les journaux publient des romans en épisodes quotidiens. Les lecteurs attendent la suite avec impatience, ce qui fait vendre les journaux.|Histoire de la presse
+litterature|Dumas et le roman-feuilleton|Les Trois Mousquetaires|D'Artagnan rejoint Athos, Porthos et Aramis au service du roi. Publié en feuilleton en 1844, le roman connaît un succès immense.|A. Dumas, 1844
+litterature|Dumas et le roman-feuilleton|Le Comte de Monte-Cristo|Emprisonné à tort au château d'If, Edmond Dantès s'évade, trouve un trésor et revient se venger de ceux qui l'ont trahi.|A. Dumas, 1844
+litterature|Dumas et le roman-feuilleton|L'atelier de Dumas|Dumas travaillait avec des collaborateurs, notamment Auguste Maquet, qui préparaient des intrigues. Il écrivait ensuite avec son style vif.|Biographie de Dumas
+litterature|Dumas et le roman-feuilleton|Le petit-fils d'une esclave|La grand-mère de Dumas était une esclave de Saint-Domingue. Son père fut un général de la Révolution. Dumas a subi des moqueries racistes toute sa vie.|Biographie de Dumas
+litterature|La littérature japonaise|Le Dit du Genji|Vers l'an 1000, une dame de la cour, Murasaki Shikibu, écrit l'histoire du prince Genji. On le considère comme l'un des premiers romans au monde.|Murasaki Shikibu
+litterature|La littérature japonaise|Les Notes de chevet|À la même époque, Sei Shōnagon écrit des listes, des impressions et des anecdotes de la cour : « choses qui font battre le cœur », « choses détestables ».|Sei Shōnagon
+litterature|La littérature japonaise|Kawabata|En 1968, Yasunari Kawabata devient le premier Japonais à recevoir le Nobel de littérature. Ses romans, comme « Pays de neige », sont d'une grande délicatesse.|Fondation Nobel
+litterature|La littérature japonaise|Mishima|Yukio Mishima, romancier admiré, mêle beauté et violence. En 1970, il se donne la mort après une tentative de coup d'État ratée.|Y. Mishima
+litterature|La littérature japonaise|Murakami|Haruki Murakami mélange vie quotidienne, solitude et événements étranges. Ses livres sont traduits dans plus de 50 langues.|H. Murakami
+litterature|La Divine Comédie|Un voyage dans l'au-delà|Au début du XIVe siècle, Dante raconte son voyage à travers l'Enfer, le Purgatoire et le Paradis. Le poème compte 100 chants.|Dante Alighieri
+litterature|La Divine Comédie|Virgile pour guide|Dans l'Enfer et le Purgatoire, Dante est guidé par le poète latin Virgile. Au Paradis, c'est Béatrice, la femme qu'il a aimée.|La Divine Comédie
+litterature|La Divine Comédie|Les cercles de l'Enfer|L'Enfer de Dante est un entonnoir de neuf cercles. Plus on descend, plus les péchés sont graves. Au fond, Lucifer est pris dans la glace.|La Divine Comédie
+litterature|La Divine Comédie|« Vous qui entrez »|Sur la porte de l'Enfer, Dante lit : « Vous qui entrez, laissez toute espérance. » La phrase est devenue proverbiale.|La Divine Comédie
+litterature|La Divine Comédie|La naissance de l'italien|Dante écrit en toscan, la langue parlée à Florence, et non en latin. Son poème contribue à faire de cette langue l'italien.|Histoire de l'italien
+litterature|Don Quichotte|Le chevalier à la triste figure|Un vieil hidalgo a lu tant de romans de chevalerie qu'il se prend pour un chevalier errant. Il part sur les routes d'Espagne pour défendre les faibles.|M. de Cervantès, 1605
+litterature|Don Quichotte|Les moulins à vent|Don Quichotte prend des moulins pour des géants et les attaque. L'expression « se battre contre des moulins à vent » vient de cette scène.|Don Quichotte
+litterature|Don Quichotte|Sancho Panza|Son écuyer, un paysan réaliste et gourmand, suit son maître en espérant gouverner une île. Leur duo est l'un des plus célèbres de la littérature.|Don Quichotte
+litterature|Don Quichotte|Le premier roman moderne|Beaucoup voient dans Don Quichotte le premier roman moderne : il joue avec la fiction et parle même de sa propre publication dans sa deuxième partie.|Histoire littéraire
+litterature|Don Quichotte|Cervantès le soldat|Cervantès a perdu l'usage de la main gauche à la bataille de Lépante, en 1571, puis a été cinq ans prisonnier à Alger.|Biographie de Cervantès
+litterature|Le roman d'aventure|Robinson Crusoé|En 1719, Daniel Defoe raconte la survie d'un naufragé sur une île déserte pendant 28 ans. Il s'inspire d'un vrai marin, Alexander Selkirk.|D. Defoe, 1719
+litterature|Le roman d'aventure|L'Île au trésor|En 1883, Stevenson invente la carte au trésor, le pirate à jambe de bois et le perroquet sur l'épaule : notre image des pirates vient en partie de lui.|R. L. Stevenson, 1883
+litterature|Le roman d'aventure|Le Livre de la jungle|Rudyard Kipling raconte l'enfance de Mowgli, élevé par des loups en Inde, avec Baloo l'ours et Bagheera la panthère.|R. Kipling, 1894
+litterature|Le roman d'aventure|Le voyage initiatique|Dans beaucoup de romans d'aventure, le héros part jeune et revient transformé. Le voyage sert à grandir.|Théorie littéraire
+litterature|Le roman d'aventure|Les Voyages de Gulliver|En 1726, Jonathan Swift envoie Gulliver chez les minuscules Lilliputiens et les géants. Derrière l'aventure, c'est une satire de la société anglaise.|J. Swift, 1726
+litterature|Le fantastique|L'hésitation|Pour le théoricien Tzvetan Todorov, le fantastique naît quand le lecteur hésite entre une explication rationnelle et une explication surnaturelle.|T. Todorov, 1970
+litterature|Le fantastique|Le Horla|Dans cette nouvelle de Maupassant, un homme sent une présence invisible qui boit son eau et prend possession de lui. Est-il fou ou hanté ?|G. de Maupassant, 1887
+litterature|Le fantastique|Dracula|En 1897, Bram Stoker publie Dracula sous forme de lettres et de journaux intimes. Il fixe l'image moderne du vampire.|B. Stoker, 1897
+litterature|Le fantastique|Docteur Jekyll et M. Hyde|Un médecin respectable boit une potion qui libère sa part monstrueuse. Le nom « Jekyll et Hyde » désigne depuis une personne à double visage.|R. L. Stevenson, 1886
+litterature|Le fantastique|Lovecraft|L'Américain H. P. Lovecraft invente des créatures cosmiques indescriptibles, comme Cthulhu. Il influence encore l'horreur, le cinéma et le jeu de rôle.|H. P. Lovecraft
+litterature|La nouvelle|Un récit court|La nouvelle raconte une histoire brève, avec peu de personnages, et se termine souvent par une chute surprenante.|Théorie littéraire
+litterature|La nouvelle|Maupassant|Guy de Maupassant écrit plus de 300 nouvelles en dix ans. « Boule de suif », en 1880, le rend célèbre du jour au lendemain.|G. de Maupassant
+litterature|La nouvelle|La chute|Dans « La Parure », une femme passe dix ans à rembourser un collier perdu, pour apprendre à la fin qu'il était faux.|G. de Maupassant, 1884
+litterature|La nouvelle|Tchekhov|Le Russe Anton Tchekhov, médecin, écrit des nouvelles sur des vies ordinaires, sans grands événements, mais pleines d'émotion.|A. Tchekhov
+litterature|La nouvelle|Des fins ouvertes|Tchekhov termine souvent ses nouvelles sans conclusion nette. Il laisse au lecteur le soin d'imaginer la suite : une audace à son époque.|A. Tchekhov
+litterature|Les sœurs Brontë|Trois sœurs écrivaines|Charlotte, Emily et Anne Brontë grandissent dans un presbytère isolé du Yorkshire. Enfants, elles inventent déjà des royaumes imaginaires.|Biographie des Brontë
+litterature|Les sœurs Brontë|Des noms d'hommes|En 1846, elles publient sous les noms de Currer, Ellis et Acton Bell, pour éviter les préjugés contre les femmes auteurs.|Biographie des Brontë
+litterature|Les sœurs Brontë|Jane Eyre|Charlotte raconte l'histoire d'une gouvernante orpheline qui revendique sa dignité et son indépendance. Le roman fait sensation en 1847.|C. Brontë, 1847
+litterature|Les sœurs Brontë|Les Hauts de Hurlevent|L'unique roman d'Emily raconte la passion destructrice entre Heathcliff et Catherine, dans les landes sauvages du Yorkshire.|E. Brontë, 1847
+litterature|Les sœurs Brontë|Des vies brèves|Emily meurt à 30 ans, Anne à 29, Charlotte à 38. En quelques années, elles ont laissé des romans lus depuis près de deux siècles.|Biographie des Brontë
+litterature|La censure des livres|Brûler les livres|En 1933, les nazis brûlent publiquement des milliers de livres d'auteurs juifs ou opposants. Heine avait écrit : « Là où on brûle des livres, on finit par brûler des hommes. »|H. Heine, 1821
+litterature|La censure des livres|L'Index|De 1559 à 1966, l'Église catholique tient une liste de livres interdits aux fidèles. Montaigne, Descartes et Hugo y ont figuré.|Index librorum prohibitorum
+litterature|La censure des livres|Les procès de 1857|La même année, Flaubert est jugé pour « Madame Bovary » et Baudelaire pour « Les Fleurs du mal ». Flaubert est acquitté, Baudelaire condamné.|Histoire judiciaire
+litterature|La censure des livres|Les livres interdits aujourd'hui|Dans certaines écoles américaines, des livres sont retirés des bibliothèques, comme « Le Journal d'Anne Frank » ou des romans de Toni Morrison.|American Library Association
+litterature|La censure des livres|Fahrenheit 451|Dans ce roman de Ray Bradbury, des pompiers brûlent les livres. Le titre désigne la température à laquelle le papier s'enflamme, environ 233 °C.|R. Bradbury, 1953
+litterature|Les métiers du livre|L'éditeur|L'éditeur choisit les manuscrits, travaille le texte avec l'auteur, et organise la fabrication et la diffusion du livre.|Édition
+litterature|Les métiers du livre|Le traducteur|Traduire, ce n'est pas remplacer mot à mot : il faut retrouver le sens, le rythme et l'humour d'un texte dans une autre langue.|Traductologie
+litterature|Les métiers du livre|Le prix unique du livre|Depuis la loi Lang de 1981, un livre neuf a le même prix partout en France. Cela protège les petites librairies face aux grandes surfaces.|Loi du 10 août 1981
+litterature|Les métiers du livre|Ce que gagne un auteur|En moyenne, un auteur touche environ 8 à 10 % du prix d'un livre. Sur un roman à 20 euros, cela fait un peu moins de 2 euros.|Édition
+litterature|Les métiers du livre|Le correcteur|Il traque les fautes d'orthographe, de grammaire et de typographie avant l'impression. Un métier discret mais essentiel.|Édition
+litterature|Tolkien et la fantasy|Un professeur de langues|J. R. R. Tolkien, professeur à Oxford, invente d'abord des langues elfiques. Il crée ensuite un monde pour les faire vivre : la Terre du Milieu.|J. R. R. Tolkien
+litterature|Tolkien et la fantasy|Le Hobbit|En 1937, Tolkien publie l'aventure de Bilbo, un hobbit casanier entraîné dans une quête pour reprendre un trésor gardé par un dragon.|Le Hobbit, 1937
+litterature|Tolkien et la fantasy|Le Seigneur des anneaux|Frodon doit détruire l'Anneau unique dans le volcan où il a été forgé. Écrit pendant douze ans, le roman paraît en 1954-1955.|J. R. R. Tolkien
+litterature|Tolkien et la fantasy|La naissance d'un genre|Après Tolkien, la fantasy devient un genre majeur : mondes imaginaires, magie, quêtes. Elle inspire aussi les jeux de rôle et les jeux vidéo.|Histoire littéraire
+litterature|Tolkien et la fantasy|Terremer|Avec « Le Sorcier de Terremer », en 1968, Ursula K. Le Guin crée un monde où la magie repose sur la connaissance du vrai nom des choses.|U. K. Le Guin, 1968
+litterature|Les best-sellers|Qu'est-ce qu'un best-seller ?|Ce mot anglais désigne un livre qui se vend en très grand nombre. La première liste de meilleures ventes paraît aux États-Unis en 1895.|Histoire de l'édition
+litterature|Les best-sellers|Harry Potter|Refusé par une douzaine d'éditeurs, le premier tome paraît en 1997. La série dépasse les 500 millions d'exemplaires vendus.|J. K. Rowling
+litterature|Les best-sellers|Astérix|Les albums d'Astérix se sont vendus à près de 400 millions d'exemplaires et sont traduits dans plus d'une centaine de langues et dialectes.|Goscinny et Uderzo
+litterature|Les best-sellers|Le livre le plus vendu|La Bible est de loin le livre le plus diffusé de l'histoire, avec des milliards d'exemplaires. Viennent ensuite des ouvrages religieux et politiques.|Histoire du livre
+litterature|Les best-sellers|Le bouche-à-oreille|Beaucoup de succès naissent sans publicité, parce que des lecteurs conseillent le livre à leurs proches. Aujourd'hui, les réseaux sociaux jouent ce rôle.|Sociologie de la lecture
+litterature|Les écrivaines|Christine de Pizan|Vers 1400, veuve à 25 ans, Christine de Pizan vit de sa plume. Dans « La Cité des dames », elle défend les femmes contre la misogynie.|C. de Pizan, 1405
+litterature|Les écrivaines|Madame de La Fayette|En 1678, elle publie « La Princesse de Clèves », souvent vu comme le premier roman psychologique français. Le livre paraît sans nom d'auteur.|Mme de La Fayette, 1678
+litterature|Les écrivaines|Colette|Romancière libre et sensuelle, Colette écrit sur l'amour, l'enfance et les animaux. Elle reçoit des funérailles nationales en 1954.|Colette
+litterature|Les écrivaines|Marguerite Yourcenar|En 1980, Marguerite Yourcenar devient la première femme élue à l'Académie française, plus de trois siècles après sa création.|Académie française
+litterature|Les écrivaines|Une chambre à soi|En 1929, Virginia Woolf affirme qu'une femme doit avoir de l'argent et une chambre à elle pour écrire. Un texte fondateur pour le féminisme.|V. Woolf, 1929

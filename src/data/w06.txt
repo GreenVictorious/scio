@@ -1,0 +1,90 @@
+inventions|Le papier|Cai Lun|Vers l'an 105, le Chinois Cai Lun perfectionne la fabrication du papier à partir d'écorces, de chiffons et de vieux filets de pêche.|Histoire de la Chine
+inventions|Le papier|La route du papier|Le savoir-faire passe au monde arabe au VIIIe siècle, à Samarcande puis à Bagdad, avant d'arriver en Europe par l'Espagne vers le XIIe siècle.|Histoire des techniques
+inventions|Le papier|Avant le papier|Les Égyptiens écrivaient sur du papyrus, fait de tiges de plante. En Europe, on utilisait le parchemin, en peau d'animal, très coûteux.|Histoire de l'écrit
+inventions|Le papier|Le papier de bois|Jusqu'au XIXe siècle, le papier européen était fait de vieux chiffons. Le papier à base de pâte de bois, bien moins cher, permet l'essor des journaux.|Histoire des techniques
+inventions|Le papier|Pourquoi les vieux livres jaunissent|Le papier fabriqué à partir du milieu du XIXe siècle est souvent acide. Il jaunit et devient cassant avec le temps, ce qui menace les bibliothèques.|Conservation des documents
+inventions|Le verre|Du sable fondu|Le verre est fait de sable, surtout de silice, fondu à plus de 1 000 °C avec d'autres ingrédients. En refroidissant, il se fige sans former de cristaux.|Chimie des matériaux
+inventions|Le verre|Le verre soufflé|Vers le Ier siècle avant notre ère, des artisans du Proche-Orient inventent la canne de soufflage. Le verre devient courant dans l'Empire romain.|Histoire des techniques
+inventions|Le verre|Murano|Au XIIIe siècle, Venise regroupe ses verriers sur l'île de Murano, officiellement pour éviter les incendies, et garde jalousement leurs secrets.|Histoire de Venise
+inventions|Le verre|Le verre flotté|En 1959, Alastair Pilkington fait couler le verre fondu sur un bain d'étain liquide. Il obtient des vitres parfaitement plates et bon marché.|A. Pilkington, 1959
+inventions|Le verre|La fibre optique|Un fil de verre plus fin qu'un cheveu peut guider la lumière sur des kilomètres. Internet repose sur des millions de kilomètres de fibre.|Télécommunications
+inventions|Le béton|Le béton romain|Les Romains mélangeaient chaux et cendres volcaniques. Leur béton résiste encore, comme la coupole du Panthéon de Rome, vieille de près de 1 900 ans.|Archéologie
+inventions|Le béton|Le ciment Portland|En 1824, l'Anglais Joseph Aspdin brevette le ciment Portland, base de la plupart des bétons modernes.|J. Aspdin, 1824
+inventions|Le béton|Barres d'acier dans le béton|Le béton résiste à l'écrasement mais pas à l'étirement. En y noyant des barres d'acier, on obtient un matériau solide dans les deux cas.|Génie civil
+inventions|Le béton|Joseph Monier|Ce jardinier français renforce ses bacs à fleurs avec un grillage de fer. Il dépose un brevet en 1867 : c'est l'un des pionniers du béton armé.|J. Monier, 1867
+inventions|Le béton|Le béton et le climat|La fabrication du ciment émet environ 8 % du CO2 mondial. Des chercheurs développent des bétons moins émetteurs.|Chatham House, 2018
+inventions|L'ascenseur|Le frein de sécurité|En 1854, à New York, Elisha Otis monte sur une plateforme et fait couper le câble devant la foule. Son frein de sécurité bloque la chute.|E. Otis, 1854
+inventions|L'ascenseur|La naissance des gratte-ciel|Sans ascenseur, personne ne voudrait monter vingt étages. L'ascenseur sûr rend possibles les gratte-ciel de la fin du XIXe siècle.|Histoire de l'architecture
+inventions|L'ascenseur|Le contrepoids|Un contrepoids, presque aussi lourd que la cabine à moitié pleine, descend quand elle monte. Le moteur fournit donc peu d'effort.|Mécanique
+inventions|L'ascenseur|Les étages chics|Avant l'ascenseur, les étages élevés, difficiles d'accès, étaient pour les pauvres. Depuis, les derniers étages sont devenus les plus prisés.|Histoire urbaine
+inventions|L'ascenseur|L'escalator|L'escalier mécanique apparaît à la fin du XIXe siècle. À l'Exposition universelle de Paris en 1900, il fait sensation.|Exposition universelle, 1900
+inventions|Le métro|Londres, 1863|Le premier métro du monde ouvre à Londres en 1863. Ses trains à vapeur remplissent les tunnels de fumée.|Transport for London
+inventions|Le métro|Paris, 1900|La première ligne du métro parisien ouvre pendant l'Exposition universelle. Ses entrées Art nouveau sont signées Hector Guimard.|RATP
+inventions|Le métro|Creuser sous la ville|Les tunneliers, d'immenses foreuses rotatives, creusent les tunnels sans ouvrir la rue, en posant les parois à mesure qu'ils avancent.|Génie civil
+inventions|Le métro|Le métro automatique|Certaines lignes, comme la ligne 14 à Paris, fonctionnent sans conducteur. Des portes sur les quais protègent les voyageurs.|RATP
+inventions|Le métro|Le plus grand métro|Le métro de Shanghai, ouvert en 1993, est devenu l'un des plus longs du monde, avec plus de 800 kilomètres de lignes.|Shanghai Metro
+inventions|Les brevets|Un droit contre une description|En déposant un brevet, l'inventeur rend son invention publique. En échange, personne ne peut la copier sans son accord pendant environ 20 ans.|INPI
+inventions|Les brevets|Le premier système de brevets|En 1474, Venise adopte une loi qui protège les inventeurs pendant dix ans. C'est l'un des premiers systèmes de brevets.|Venise, 1474
+inventions|Les brevets|Qu'est-ce qui est brevetable ?|Une invention doit être nouvelle, inventive et applicable dans l'industrie. Une idée abstraite ou une découverte de la nature ne se brevète pas.|INPI
+inventions|Les brevets|Einstein à l'office des brevets|De 1902 à 1909, Albert Einstein examine des demandes de brevets à Berne. C'est là qu'il écrit ses articles révolutionnaires de 1905.|Biographie d'Einstein
+inventions|Les brevets|Les guerres de brevets|Les grandes entreprises technologiques s'attaquent en justice pour des brevets, parfois sur des détails comme la forme des coins d'une icône.|Propriété intellectuelle
+inventions|Les inventrices|Hedy Lamarr|Actrice hollywoodienne, Hedy Lamarr co-invente en 1941 un système de saut de fréquence pour guider des torpilles. Ce principe est utilisé dans le Wi-Fi et le Bluetooth.|H. Lamarr, 1942
+inventions|Les inventrices|Mary Anderson|En 1903, en voyant un conducteur de tramway sortir pour nettoyer sa vitre, Mary Anderson invente l'essuie-glace manuel.|M. Anderson, 1903
+inventions|Les inventrices|Stephanie Kwolek|En 1965, cette chimiste invente le Kevlar, une fibre cinq fois plus résistante que l'acier à poids égal, utilisée dans les gilets pare-balles.|DuPont, 1965
+inventions|Les inventrices|Josephine Cochrane|En 1886, cette Américaine invente un lave-vaisselle efficace, lassée que ses domestiques cassent sa porcelaine.|J. Cochrane, 1886
+inventions|Les inventrices|Melitta Bentz|En 1908, cette Allemande perce une boîte en laiton et utilise du papier buvard de son fils : elle invente le filtre à café en papier.|M. Bentz, 1908
+inventions|Léonard de Vinci ingénieur|Des carnets pleins d'idées|Léonard de Vinci a rempli des milliers de pages de dessins de machines : engins volants, ponts, armes, pompes. Peu ont été construits.|Carnets de Léonard
+inventions|Léonard de Vinci ingénieur|La vis aérienne|Léonard dessine une hélice en spirale censée s'élever en tournant. On y voit souvent un ancêtre de l'hélicoptère.|Carnets de Léonard
+inventions|Léonard de Vinci ingénieur|L'écriture en miroir|Léonard écrivait souvent de droite à gauche, en lettres inversées. Il était gaucher, et cela évitait peut-être de baver l'encre.|Carnets de Léonard
+inventions|Léonard de Vinci ingénieur|Observer la nature|Léonard étudie le vol des oiseaux, le cours de l'eau ou l'anatomie humaine pour comprendre comment les choses fonctionnent.|Carnets de Léonard
+inventions|Léonard de Vinci ingénieur|Au service des princes|Pour trouver un emploi à Milan, Léonard écrit une lettre où il se présente surtout comme ingénieur militaire, et à peine comme peintre.|Lettre à Ludovic Sforza, vers 1482
+inventions|Edison et Tesla|Edison l'entrepreneur|Thomas Edison dépose plus de 1 000 brevets. Il organise un laboratoire où des équipes travaillent à inventer en continu, à Menlo Park.|T. Edison
+inventions|Edison et Tesla|Tesla le visionnaire|Nikola Tesla, ingénieur d'origine serbe, met au point des moteurs à courant alternatif. Il rêve de transmettre l'électricité sans fil.|N. Tesla
+inventions|Edison et Tesla|Les transformateurs|Le courant alternatif l'a emporté car un transformateur peut facilement élever sa tension pour le transport, puis l'abaisser pour nos maisons.|Électrotechnique
+inventions|Edison et Tesla|Le studio de Menlo Park|À Menlo Park, Edison réunit mécaniciens, chimistes et souffleurs de verre. Il promettait « une petite invention tous les dix jours ».|T. Edison
+inventions|Edison et Tesla|Le tesla|L'unité de mesure du champ magnétique porte le nom de Tesla. Une IRM utilise des champs de 1,5 à 3 teslas environ.|Système international d'unités
+inventions|Les inventions chinoises|L'arbalète|Les Chinois utilisent l'arbalète à gâchette en bronze dès le Ve siècle avant notre ère, bien avant l'Europe. Elle se tient prête à tirer sans effort.|Histoire militaire
+inventions|Les inventions chinoises|La poudre à canon|Des alchimistes chinois, cherchant un élixir d'immortalité, découvrent vers le IXe siècle un mélange explosif de salpêtre, soufre et charbon.|Histoire de la Chine
+inventions|Les inventions chinoises|Le sismographe de Zhang Heng|En 132, Zhang Heng construit un vase en bronze où des billes tombent dans la bouche de crapauds pour indiquer la direction d'un séisme.|Zhang Heng, 132
+inventions|Les inventions chinoises|Le secret de la porcelaine|Les Chinois cuisent un mélange d'argile blanche, le kaolin, à très haute température. En Europe, on ne perce le secret qu'en 1708, en Saxe.|Histoire de la céramique
+inventions|Les inventions chinoises|Le billet de banque|Au XIe siècle, la Chine émet les premiers billets de banque officiels. Marco Polo s'étonne qu'on accepte du papier comme de l'or.|Histoire monétaire
+inventions|La conserve|Un concours de Napoléon|L'armée cherche à nourrir ses soldats en campagne. En 1795, un prix récompense qui trouvera comment conserver les aliments.|Histoire de l'alimentation
+inventions|La conserve|Nicolas Appert|Ce confiseur enferme des aliments dans des bocaux bouchés et les chauffe longtemps. En 1810, il publie sa méthode : l'appertisation.|N. Appert, 1810
+inventions|La conserve|Pourquoi ça marche|La chaleur tue les microbes, et le récipient fermé empêche d'autres d'entrer. Appert l'ignorait : Pasteur l'expliquera cinquante ans plus tard.|Microbiologie
+inventions|La conserve|La boîte en fer-blanc|Les Anglais adoptent vite des boîtes en métal. L'ouvre-boîte n'est inventé que des décennies plus tard : on ouvrait au marteau et au burin.|Histoire des techniques
+inventions|La conserve|Des conserves très anciennes|Des boîtes retrouvées après des expéditions polaires du XIXe siècle contenaient encore des aliments sans danger, mais peu appétissants.|Histoire de l'alimentation
+inventions|Le code-barres|Inspiré du morse|En 1949, Joseph Woodland trace des traits dans le sable en s'inspirant du morse : il invente le principe du code-barres.|J. Woodland, 1952
+inventions|Le code-barres|Le premier scan|Le 26 juin 1974, dans un supermarché de l'Ohio, un paquet de chewing-gums est le premier produit vendu grâce à un code-barres.|Histoire du commerce
+inventions|Le code-barres|Comment le lire|Le scanner éclaire les barres : les noires absorbent la lumière, les blanches la renvoient. Leur largeur code des chiffres.|Optique
+inventions|Le code-barres|Le QR code|Inventé en 1994 au Japon pour suivre des pièces automobiles, le QR code stocke bien plus d'informations et se lit dans tous les sens.|Denso Wave, 1994
+inventions|Le code-barres|Des codes qui résistent|Un QR code peut rester lisible même s'il est abîmé en partie, grâce à des informations répétées pour corriger les erreurs.|Codes correcteurs
+inventions|Le biomimétisme|S'inspirer du vivant|Le biomimétisme consiste à copier les solutions que la nature a mises au point au fil de l'évolution pour résoudre nos problèmes.|J. Benyus, 1997
+inventions|Le biomimétisme|La termitière climatisée|Au Zimbabwe, un immeuble de bureaux, l'Eastgate Centre, s'inspire des termitières pour se ventiler naturellement et consomme bien moins d'énergie.|M. Pearce, 1996
+inventions|Le biomimétisme|Le Shinkansen|Le nez du train à grande vitesse japonais imite le bec du martin-pêcheur, qui plonge sans éclabousser. Le train fait moins de bruit en sortant des tunnels.|JR West
+inventions|Le biomimétisme|La peau de requin|Les écailles des requins sont couvertes de minuscules rainures qui réduisent la traînée. Elles ont inspiré des revêtements de bateaux et d'avions.|Biomimétisme
+inventions|Le biomimétisme|L'effet lotus|Les feuilles de lotus restent propres car l'eau glisse en emportant la saleté. Des peintures et des vitres autonettoyantes copient ce principe.|W. Barthlott, 1997
+inventions|Le moulin|La force de l'eau|Les moulins à eau existent depuis l'Antiquité. Au Moyen Âge, des milliers de moulins font tourner des meules, des marteaux et des scies en Europe.|Histoire des techniques
+inventions|Le moulin|Le moulin à vent|Les moulins à vent apparaissent en Perse vers le IXe siècle, puis en Europe au XIIe. Les Pays-Bas les utilisent pour assécher leurs terres.|Histoire des techniques
+inventions|Le moulin|Le droit de banalité|Au Moyen Âge, les paysans devaient souvent moudre leur grain au moulin du seigneur et payer pour cela.|Histoire médiévale
+inventions|Le moulin|L'éolienne moderne|Une éolienne transforme l'énergie du vent en électricité. Les plus grandes ont des pales de plus de 100 mètres de long.|Énergie éolienne
+inventions|Le moulin|La turbine hydraulique|Au XIXe siècle, les turbines remplacent les roues à aubes. Elles font tourner les génératrices des barrages hydroélectriques.|Énergie hydraulique
+inventions|L'imprimante 3D|Imprimer en volume|Une imprimante 3D construit un objet couche par couche, en déposant de la matière fondue ou en solidifiant une résine avec de la lumière.|Fabrication additive
+inventions|L'imprimante 3D|Charles Hull|En 1984, l'ingénieur américain Charles Hull invente la stéréolithographie, la première technique d'impression 3D.|C. Hull, 1984
+inventions|L'imprimante 3D|Des prothèses sur mesure|L'impression 3D permet de fabriquer des prothèses, des implants ou des appareils dentaires adaptés à chaque patient.|Médecine
+inventions|L'imprimante 3D|Imprimer des maisons|Des imprimantes géantes déposent du béton couche par couche pour construire les murs d'une maison en quelques jours.|Construction
+inventions|L'imprimante 3D|Les fablabs|Ces ateliers ouverts au public prêtent des imprimantes 3D, des découpeuses laser et des outils pour fabriquer soi-même.|MIT, Fab Lab
+inventions|Le sous-marin|La Tortue|En 1776, pendant la guerre d'indépendance américaine, un petit sous-marin à une place, la Tortue, tente sans succès de fixer une bombe sur un navire anglais.|Histoire navale
+inventions|Le sous-marin|Plonger et remonter|Un sous-marin remplit ses ballasts d'eau pour plonger, et les vide avec de l'air comprimé pour remonter.|Principe d'Archimède
+inventions|Le sous-marin|Le Nautilus de Jules Verne|En 1870, Jules Verne imagine le Nautilus, un sous-marin électrique capable de faire le tour du monde sous la mer. La réalité suivra.|J. Verne, 1870
+inventions|Le sous-marin|Le sonar|Le sonar envoie des sons sous l'eau et écoute leur écho pour repérer les obstacles. Il s'inspire du même principe que les chauves-souris.|Acoustique
+inventions|Le sous-marin|La propulsion nucléaire|En 1955, l'USS Nautilus est le premier sous-marin nucléaire. Il peut rester des mois sous l'eau sans refaire le plein.|US Navy
+inventions|La machine à laver|La lessive d'autrefois|Laver le linge à la main prenait une journée entière par semaine : bouillir, frotter, rincer, essorer, souvent au lavoir.|Histoire sociale
+inventions|La machine à laver|Les premières machines|Au XIXe siècle, des machines à manivelle brassent le linge dans un tambour. Les modèles électriques apparaissent au début du XXe siècle.|Histoire des techniques
+inventions|La machine à laver|Plus que l'internet ?|L'économiste Ha-Joon Chang affirme que la machine à laver a davantage changé nos vies qu'internet, en libérant du temps, surtout pour les femmes.|H.-J. Chang, 2010
+inventions|La machine à laver|La lessive|Les lessives contiennent des tensioactifs, des molécules qui accrochent les graisses d'un côté et l'eau de l'autre, pour décoller la saleté.|Chimie
+inventions|La machine à laver|Laver à froid|Les lessives modernes contiennent des enzymes qui dégradent les taches à basse température. Laver à 30 °C économise beaucoup d'énergie.|ADEME
+inventions|Les objets du quotidien|Le trombone|Le trombone en double boucle, le modèle « Gem », est apparu en Angleterre à la fin du XIXe siècle. On ne sait pas vraiment qui l'a inventé.|Histoire des objets
+inventions|Les objets du quotidien|La fermeture éclair|Mise au point par Gideon Sundback en 1913, elle se répand dans les vêtements dans les années 1930, d'abord sur les blousons et les braguettes.|G. Sundback, 1913
+inventions|Les objets du quotidien|Le stylo à bille|En 1938, le Hongrois László Bíró invente un stylo dont une petite bille dépose l'encre. Le Français Marcel Bich le rend populaire avec le Bic Cristal.|L. Bíró, 1938
+inventions|Les objets du quotidien|L'allumette|Les premières allumettes à friction, inventées en 1826, s'enflammaient parfois toutes seules. L'allumette de sûreté, qui ne s'allume que sur la boîte, date de 1844.|Histoire des objets
+inventions|Les objets du quotidien|La brosse à dents|Des brosses à poils de porc existaient en Chine au XVe siècle. Le nylon les remplace en 1938.|Histoire des objets

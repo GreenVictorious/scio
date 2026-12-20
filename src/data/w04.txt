@@ -1,0 +1,100 @@
+sport|Les Jeux paralympiques|Né dans un hôpital|En 1948, le médecin Ludwig Guttmann organise une compétition de tir à l'arc pour des vétérans blessés à la moelle épinière, à Stoke Mandeville, en Angleterre.|L. Guttmann, 1948
+sport|Les Jeux paralympiques|Para, à côté|« Paralympique » signifie « à côté des Jeux olympiques ». Depuis 1988, ils ont lieu dans la même ville, juste après.|Comité international paralympique
+sport|Les Jeux paralympiques|Les classifications|Pour que les compétitions soient équitables, les athlètes sont répartis en catégories selon le type et le degré de leur handicap.|Comité international paralympique
+sport|Les Jeux paralympiques|Le cécifoot|Ce football pour joueurs aveugles se joue avec un ballon sonore, rempli de grelots. Le gardien, voyant, guide ses coéquipiers à la voix.|Handisport
+sport|Les Jeux paralympiques|Des lames en carbone|Les athlètes amputés courent avec des prothèses en fibre de carbone en forme de lame, qui restituent l'énergie comme un ressort.|Technologie du sport
+sport|Le surf|Un art polynésien|Le surf est pratiqué depuis des siècles en Polynésie. À Hawaï, il avait une dimension sacrée, et les chefs avaient les plus longues planches.|Histoire du surf
+sport|Le surf|Duke Kahanamoku|Ce nageur olympique hawaïen fait découvrir le surf au monde au début du XXe siècle, notamment en Australie et en Californie.|D. Kahanamoku
+sport|Le surf|Lire les vagues|Une vague déferle quand le fond remonte et la freine. Les surfeurs choisissent les spots selon la forme du fond, le vent et la houle.|Océanographie
+sport|Le surf|Nazaré|Sur la côte portugaise, un canyon sous-marin concentre la houle et crée des vagues géantes. Des surfeurs y ont affronté des vagues de plus de 25 mètres.|Nazaré
+sport|Le surf|Aux Jeux olympiques|Le surf entre aux Jeux olympiques à Tokyo en 2021. En 2024, les épreuves se déroulent à Teahupo'o, à Tahiti, à 15 000 km de Paris.|CIO
+sport|L'escalade|Du rocher à la salle|Longtemps pratiquée en montagne, l'escalade se démocratise grâce aux salles avec des murs artificiels, apparus dans les années 1980.|Histoire de l'escalade
+sport|L'escalade|Le bloc|Le bloc se pratique sur des murs de quelques mètres, sans corde, au-dessus de tapis épais. On enchaîne des mouvements courts et intenses.|Fédération française de la montagne et de l'escalade
+sport|L'escalade|La cotation|La difficulté d'une voie est notée, en France, de 3 à 9c. Les meilleurs grimpeurs du monde s'attaquent aux voies cotées 9b ou 9c.|Escalade
+sport|L'escalade|Le grimpeur de Fontainebleau|La forêt de Fontainebleau, près de Paris, avec ses blocs de grès, est l'un des sites d'escalade de bloc les plus réputés au monde.|Escalade
+sport|L'escalade|Free Solo|En 2017, Alex Honnold gravit sans corde la paroi d'El Capitan, haute de 900 mètres, en Californie. Un exploit filmé dans un documentaire oscarisé.|A. Honnold, 2017
+sport|La boxe|Le noble art|La boxe anglaise se pratique uniquement avec les poings, au-dessus de la ceinture. Ses règles modernes datent de 1867, avec les gants obligatoires.|Règles du marquis de Queensberry
+sport|La boxe|Les catégories de poids|Pour que les combats soient équitables, les boxeurs sont répartis par catégories de poids, des poids mouches aux poids lourds.|Boxe
+sport|La boxe|Mohamed Ali|Triple champion du monde des poids lourds, il refuse de partir au Vietnam en 1967. On lui retire son titre et il ne boxe plus pendant trois ans.|M. Ali
+sport|La boxe|La boxe française|La savate, ou boxe française, autorise les coups de pied. Elle est née au XIXe siècle dans les rues de Paris.|Boxe française
+sport|La boxe|Les dangers|Les coups répétés à la tête peuvent provoquer des lésions du cerveau à long terme. C'est un débat permanent autour des sports de combat.|Médecine du sport
+sport|L'e-sport|Le jeu vidéo en compétition|L'e-sport désigne les compétitions de jeux vidéo. Les plus grands tournois remplissent des stades et sont suivis par des millions de spectateurs en ligne.|E-sport
+sport|L'e-sport|Des équipes professionnelles|Les joueurs pro s'entraînent souvent plus de huit heures par jour, avec coachs, analystes et parfois préparateurs physiques.|E-sport
+sport|L'e-sport|Le temps de réaction|Les meilleurs joueurs réagissent en un peu plus de 150 millisecondes et effectuent plusieurs centaines d'actions par minute.|E-sport
+sport|L'e-sport|Est-ce un sport ?|L'e-sport demande des réflexes, de la stratégie et du travail d'équipe, mais peu d'effort physique. Les avis restent partagés.|Débat
+sport|L'e-sport|Les débuts|En 1972, à l'université Stanford, des étudiants s'affrontent au jeu Spacewar!. Le premier prix est un an d'abonnement à un magazine.|Histoire du jeu vidéo
+sport|Le cricket|Un sport du Commonwealth|Né en Angleterre, le cricket est très populaire en Inde, au Pakistan, en Australie ou dans les Caraïbes. Il compte des centaines de millions de fans.|International Cricket Council
+sport|Le cricket|Le batteur et le lanceur|Le lanceur tente de renverser le guichet, trois piquets de bois. Le batteur le protège et frappe la balle pour courir et marquer.|Règles du cricket
+sport|Le cricket|Des matchs de cinq jours|Le format le plus traditionnel, le test-match, peut durer cinq jours, avec des pauses pour le déjeuner et le thé.|Règles du cricket
+sport|Le cricket|Le T20|Pour attirer un public plus large, un format court est créé en 2003 : environ trois heures de jeu, beaucoup de frappes spectaculaires.|International Cricket Council
+sport|Le cricket|Sachin Tendulkar|En Inde, le batteur Sachin Tendulkar est une idole nationale. Il a été le premier à marquer 100 centuries, soit 100 fois au moins 100 points dans un match international.|International Cricket Council
+sport|Le golf|Né en Écosse|Le golf moderne se développe en Écosse au XVe siècle. Le roi Jacques II l'interdit même en 1457, car il détournait les jeunes du tir à l'arc.|Histoire du golf
+sport|Le golf|Le par|Chaque trou a un « par », le nombre de coups qu'un bon joueur doit faire. Un coup de moins, c'est un birdie ; deux de moins, un eagle.|Règles du golf
+sport|Le golf|Le trou en un|Mettre la balle dans le trou du premier coup est rare. Pour un amateur, la probabilité serait d'environ une sur 12 000 par trou court.|Golf
+sport|Le golf|Le golf sur la Lune|En 1971, l'astronaute Alan Shepard frappe deux balles de golf sur la Lune avec un club improvisé.|Apollo 14, 1971
+sport|Le golf|Tiger Woods|Tiger Woods a dominé le golf à partir de la fin des années 1990, avec 15 victoires dans les tournois majeurs.|PGA
+sport|La voile|Avancer contre le vent|Un voilier peut remonter au vent en zigzaguant. La voile fonctionne alors comme une aile d'avion : la différence de pression la tire vers l'avant.|Physique de la voile
+sport|La voile|Le Vendée Globe|Tous les quatre ans, des marins font le tour du monde seuls, sans escale et sans assistance. Il leur faut entre 70 et 100 jours environ.|Vendée Globe
+sport|La voile|La Coupe de l'America|Créée en 1851, c'est le plus ancien trophée sportif international encore disputé. Les bateaux modernes volent au-dessus de l'eau grâce à des foils.|America's Cup
+sport|La voile|Les foils|Ces ailes sous la coque soulèvent le bateau quand il prend de la vitesse. Le frottement de l'eau diminue fortement, et le bateau accélère.|Technologie nautique
+sport|La voile|Dormir en mer|En course en solitaire, les marins dorment par tranches de 20 à 30 minutes, pour surveiller leur bateau en permanence.|Médecine du sport
+sport|Le vélo|La draisienne|En 1817, l'Allemand Karl Drais invente un engin à deux roues sans pédales, qu'on pousse avec les pieds. C'est l'ancêtre du vélo.|K. Drais, 1817
+sport|Le vélo|Le grand-bi|Dans les années 1870, les pédales sont fixées sur une roue avant immense, pour aller plus vite. Les chutes étaient fréquentes et dangereuses.|Histoire du vélo
+sport|Le vélo|La chaîne et le pneu|À la fin du XIXe siècle, la transmission par chaîne et le pneu gonflé de John Dunlop donnent naissance au vélo moderne.|Histoire du vélo
+sport|Le vélo|Le vélo et l'émancipation|À la fin du XIXe siècle, le vélo permet aux femmes de se déplacer seules. Il pousse aussi à abandonner corsets et jupes longues.|Histoire sociale
+sport|Le vélo|Le record de l'heure|Il s'agit de parcourir la plus grande distance en une heure sur une piste. Le record dépasse aujourd'hui les 56 kilomètres.|Union cycliste internationale
+sport|Les arts martiaux|Le karaté|Né sur l'île d'Okinawa, le karaté signifie « main vide » : on se bat sans arme. Il mêle techniques locales et influences chinoises.|Histoire du karaté
+sport|Les arts martiaux|Le kung-fu|Ce terme désigne de nombreux styles chinois. Le monastère de Shaolin est associé à leur légende depuis des siècles.|Arts martiaux chinois
+sport|Les arts martiaux|Le taekwondo|Cet art martial coréen est célèbre pour ses coups de pied spectaculaires. Il est olympique depuis 2000.|World Taekwondo
+sport|Les arts martiaux|L'aïkido|L'aïkido n'a pas de compétition. Il vise à neutraliser une attaque en accompagnant le mouvement de l'adversaire, sans le blesser.|M. Ueshiba
+sport|Les arts martiaux|Bruce Lee|Acteur et artiste martial, Bruce Lee fait connaître les arts martiaux au monde entier dans les années 1970. « Sois comme l'eau », disait-il.|B. Lee
+sport|Le sport et l'argent|Les droits télévisés|La principale source de revenus des grands clubs de football n'est pas la billetterie, mais les droits de diffusion vendus aux chaînes.|Économie du sport
+sport|Le sport et l'argent|Le transfert record|En 2017, le PSG paie 222 millions d'euros pour faire venir Neymar de Barcelone, le transfert le plus cher de l'histoire.|Football
+sport|Le sport et l'argent|L'arrêt Bosman|En 1995, la justice européenne autorise les footballeurs en fin de contrat à changer librement de club dans l'Union européenne. Le marché des transferts explose.|Cour de justice de l'UE, 1995
+sport|Le sport et l'argent|Le sponsoring|Les marques paient pour apparaître sur les maillots ou s'associer aux champions. Certains sportifs gagnent plus avec la publicité qu'avec leur sport.|Économie du sport
+sport|Le sport et l'argent|Le coût des Jeux|Organiser les Jeux olympiques coûte des milliards d'euros. Les budgets dépassent très souvent les prévisions initiales.|Flyvbjerg et al., 2016
+sport|Les supporters|Les tifos|Les supporters organisés déploient dans les tribunes d'immenses fresques collectives, préparées pendant des semaines.|Culture des supporters
+sport|Les supporters|L'avantage à domicile|Une équipe gagne plus souvent chez elle. Le soutien du public, l'absence de voyage et parfois l'influence sur l'arbitre l'expliquent en partie.|Science du sport
+sport|Les supporters|Le drame du Heysel|En 1985, avant une finale à Bruxelles, une bousculade dans un stade vétuste fait 39 morts. Les clubs anglais sont exclus des coupes d'Europe pendant cinq ans.|Histoire du football
+sport|Les supporters|Les matchs sans public|Pendant la pandémie de Covid-19, des matchs se sont joués à huis clos. L'avantage du terrain a nettement diminué, ce qui a passionné les chercheurs.|Science du sport
+sport|Les supporters|Les chants|« You'll Never Walk Alone », chanson de comédie musicale, est devenue l'hymne des supporters de Liverpool, puis d'autres clubs dans le monde.|Culture des supporters
+sport|L'arbitrage|Un rôle difficile|Un arbitre de football prend plus de 200 décisions par match, en quelques fractions de seconde, sous la pression du public.|Science du sport
+sport|L'arbitrage|La vidéo|Depuis 2018 en Coupe du monde, l'assistance vidéo à l'arbitrage, ou VAR, permet de revoir les actions décisives : buts, penaltys, cartons rouges.|FIFA
+sport|L'arbitrage|Le Hawk-Eye|Au tennis, des caméras reconstituent la trajectoire de la balle et indiquent si elle est dedans ou dehors, avec une précision de quelques millimètres.|Fédération internationale de tennis
+sport|L'arbitrage|Les cartons|Les cartons jaune et rouge sont inventés par l'arbitre anglais Ken Aston, inspiré par des feux de circulation. Ils apparaissent au Mondial de 1970.|K. Aston
+sport|L'arbitrage|La main de Dieu|En 1986, Maradona marque un but de la main contre l'Angleterre. L'arbitre ne voit rien. Maradona parle de « la main de Dieu ».|Coupe du monde, 1986
+sport|L'entraînement|La surcompensation|Après un effort, le corps se répare et devient un peu plus fort qu'avant. Mais il faut du repos pour que cela se produise.|Physiologie de l'effort
+sport|L'entraînement|L'endurance et la force|Courir longtemps entraîne le cœur et la respiration ; soulever des charges renforce les muscles. Les deux sont complémentaires.|Science du sport
+sport|L'entraînement|Le fractionné|Alterner des efforts intenses et des récupérations améliore la condition physique plus vite qu'un effort continu modéré.|Science du sport
+sport|L'entraînement|L'échauffement|S'échauffer augmente la température des muscles et prépare le cœur. Cela améliore la performance et réduit probablement le risque de blessure.|Médecine du sport
+sport|L'entraînement|Le repos fait partie de l'entraînement|Enchaîner les séances sans récupérer conduit au surentraînement : fatigue, baisse des performances, blessures. Les jours de repos font progresser.|Médecine du sport
+sport|Le sport et la politique|Berlin 1936|Hitler veut faire des Jeux de Berlin une vitrine du nazisme. L'athlète noir américain Jesse Owens y remporte quatre médailles d'or.|Jeux olympiques de Berlin, 1936
+sport|Le sport et la politique|Les poings levés|En 1968, à Mexico, les sprinteurs Tommie Smith et John Carlos lèvent un poing ganté de noir sur le podium, pour protester contre le racisme.|Jeux olympiques de Mexico, 1968
+sport|Le sport et la politique|Les boycotts|En 1980, les États-Unis et d'autres pays boycottent les Jeux de Moscou. En 1984, l'URSS et ses alliés boycottent ceux de Los Angeles.|Histoire olympique
+sport|Le sport et la politique|La diplomatie du ping-pong|En 1971, l'équipe américaine de tennis de table est invitée en Chine. Cette visite ouvre la voie au rapprochement entre les deux pays.|Histoire diplomatique
+sport|Le sport et la politique|Mandela et le rugby|En 1995, Nelson Mandela soutient l'équipe d'Afrique du Sud, longtemps symbole de l'apartheid, lors de la Coupe du monde de rugby, pour unir le pays.|Coupe du monde de rugby, 1995
+sport|Les sports étonnants|Le sepak takraw|En Asie du Sud-Est, on joue à ce volley-ball où l'on frappe une balle en rotin avec les pieds, les genoux et la tête, avec des retournés acrobatiques.|Sepak takraw
+sport|Les sports étonnants|Le quidditch|Inspiré de Harry Potter, ce sport se joue avec un balai entre les jambes. Il compte des milliers de pratiquants et ses propres championnats.|Quadball
+sport|Les sports étonnants|Le chess-boxing|Ce sport alterne des rounds d'échecs et des rounds de boxe. On gagne par K.-O. ou par échec et mat.|Chess-boxing
+sport|Les sports étonnants|La pelote basque|La cesta punta utilise un panier en osier attaché au poignet. La balle peut y dépasser 250 km/h.|Pelote basque
+sport|Les sports étonnants|Le portage d'épouse|En Finlande, des hommes courent un parcours d'obstacles en portant leur partenaire. Le gagnant remporte son poids en bière.|Championnat du monde de portage d'épouse
+sport|Le ski alpin|Les disciplines|Le slalom, le slalom géant, le super-G et la descente se distinguent par la vitesse et l'écart entre les portes.|Fédération internationale de ski
+sport|Le ski alpin|La descente|En descente, les skieurs dépassent 130 km/h. La piste de Kitzbühel, en Autriche, est l'une des plus redoutées.|Fédération internationale de ski
+sport|Le ski alpin|Les fixations de sécurité|Les fixations modernes libèrent la chaussure en cas de chute, ce qui a fortement réduit les fractures de la jambe.|Médecine du sport
+sport|Le ski alpin|Jean-Claude Killy|En 1968, à Grenoble, le Français Jean-Claude Killy remporte les trois épreuves de ski alpin des Jeux olympiques.|Jeux olympiques de Grenoble, 1968
+sport|Le ski alpin|La neige de culture|Faute de neige suffisante, de nombreuses stations fabriquent de la neige avec des canons qui projettent de l'eau en fines gouttes dans l'air froid.|Stations de ski
+sport|Le tennis de table|Un jeu de salon|Le ping-pong naît en Angleterre à la fin du XIXe siècle : on jouait sur une table de salle à manger avec des livres comme filet.|Histoire du tennis de table
+sport|Le tennis de table|La domination chinoise|Depuis des décennies, la Chine remporte la grande majorité des titres mondiaux et olympiques en tennis de table.|Fédération internationale de tennis de table
+sport|Le tennis de table|Les effets|En frottant la balle, le joueur lui donne de la rotation : la balle plonge, remonte ou dévie au rebond.|Tennis de table
+sport|Le tennis de table|Une balle plus grosse|En 2000, le diamètre de la balle passe de 38 à 40 millimètres. Plus lente, elle rend les échanges plus longs et plus lisibles à la télévision.|Fédération internationale de tennis de table
+sport|Le tennis de table|Le réflexe|Une balle de smash peut dépasser 100 km/h, sur une table de 2,74 mètres. Le joueur a parfois moins d'un quart de seconde pour réagir.|Tennis de table
+sport|Les grands champions|Nadia Comaneci|En 1976, à 14 ans, la gymnaste roumaine obtient la première note parfaite de 10 de l'histoire olympique. Le tableau, prévu pour trois chiffres, affiche 1,00.|Jeux olympiques de Montréal, 1976
+sport|Les grands champions|Jesse Owens|En 1935, en 45 minutes, Jesse Owens bat ou égale six records du monde lors d'une même compétition universitaire.|Big Ten, 1935
+sport|Les grands champions|Simone Biles|La gymnaste américaine réalise des figures si difficiles que plusieurs portent son nom. En 2021, elle se retire d'une finale pour protéger sa santé mentale.|S. Biles
+sport|Les grands champions|Eddy Merckx|Surnommé « le Cannibale » parce qu'il voulait tout gagner, le Belge a remporté cinq Tours de France et plus de 500 courses.|E. Merckx
+sport|Les grands champions|Teddy Riner|Le judoka français a remporté onze titres de champion du monde et plusieurs médailles d'or olympiques chez les poids lourds.|Fédération française de judo
+sport|Le handball|Inventé au Danemark|Le handball moderne se codifie au Danemark et en Allemagne à la fin du XIXe siècle. Il se joue à sept contre sept, avec les mains.|Histoire du handball
+sport|Le handball|La zone du gardien|Seul le gardien peut entrer dans sa zone de six mètres. Les joueurs sautent au-dessus pour tirer avant de retomber dedans.|Règles du handball
+sport|Le handball|Les Experts|L'équipe de France masculine, surnommée « les Experts », a remporté plusieurs titres mondiaux et olympiques depuis les années 1990.|Fédération française de handball
+sport|Le handball|La colle|Beaucoup de joueurs enduisent leurs mains de résine pour mieux tenir le ballon et réaliser des tirs à effet.|Handball
+sport|Le handball|Un sport rapide|Les attaques s'enchaînent vite et un match compte souvent plus de 50 buts au total, bien plus qu'au football.|Handball

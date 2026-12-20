@@ -1,0 +1,95 @@
+inventions|La roue|Plus tardive qu'on ne croit|La roue apparaît vers 3500 avant notre ère, en Mésopotamie et en Europe centrale, bien après l'agriculture, la poterie ou le tissage.|Archéologie
+inventions|La roue|D'abord pour la poterie|Les premières roues connues servaient peut-être à tourner l'argile. Le tour de potier aurait précédé le chariot.|Archéologie
+inventions|La roue|Le problème de l'essieu|Le plus difficile n'est pas la roue, mais l'essieu : il faut un axe et un moyeu parfaitement ajustés pour que la roue tourne sans bloquer.|Histoire des techniques
+inventions|La roue|La roue à rayons|Vers 2000 avant notre ère, la roue à rayons, bien plus légère, permet de construire des chars de guerre rapides.|Histoire des techniques
+inventions|La roue|Des civilisations sans roue|Les Mayas connaissaient la roue, comme le montrent des jouets, mais ne l'utilisaient pas pour transporter : pas d'animaux de trait, et un terrain difficile.|Archéologie
+inventions|La boussole|Une pierre qui s'oriente|Les Chinois remarquent dès l'Antiquité qu'une pierre, la magnétite, s'oriente toujours dans la même direction. Ils l'utilisent d'abord pour la divination.|Histoire des sciences chinoises
+inventions|La boussole|Une aiguille aimantée|Vers le XIe siècle, les Chinois utilisent une aiguille aimantée pour naviguer. La boussole arrive en Europe un siècle plus tard.|Histoire des techniques
+inventions|La boussole|Un petit aimant qui tourne|Une boussole n'est qu'un petit aimant libre de pivoter. Son pôle nord est attiré vers le nord, à la manière dont deux aimants s'attirent par leurs pôles opposés.|Magnétisme
+inventions|La boussole|Le nord magnétique bouge|Le pôle Nord magnétique n'est pas le pôle géographique, et il se déplace de plusieurs dizaines de kilomètres par an.|Géophysique
+inventions|La boussole|Les grandes navigations|Avec la boussole, les marins peuvent naviguer par temps couvert, loin des côtes. Elle rend possibles les grands voyages des XVe et XVIe siècles.|Histoire maritime
+inventions|L'horloge|Le cadran solaire|Les premières horloges suivent l'ombre du soleil. Inutile la nuit ou par temps couvert, elles sont complétées par des horloges à eau.|Histoire de la mesure du temps
+inventions|L'horloge|L'horloge mécanique|Au XIIIe siècle apparaissent en Europe des horloges à poids, avec un mécanisme, l'échappement, qui libère l'énergie par petits coups réguliers.|Histoire de la mesure du temps
+inventions|L'horloge|Le pendule|En 1656, Christiaan Huygens fabrique une horloge à pendule. Sa précision passe de plusieurs minutes à quelques secondes par jour.|C. Huygens, 1656
+inventions|L'horloge|Le problème de la longitude|Pour connaître sa position en mer, il faut une horloge précise. En 1761, l'horloger anglais John Harrison fabrique un chronomètre de marine fiable.|J. Harrison
+inventions|L'horloge|La montre à quartz|En 1969, Seiko commercialise la première montre à quartz. Un cristal vibre 32 768 fois par seconde, ce qui donne une précision remarquable.|Seiko, 1969
+inventions|La machine à vapeur|Pomper l'eau des mines|Les premières machines à vapeur, comme celle de Newcomen en 1712, servent à pomper l'eau qui inonde les mines de charbon.|T. Newcomen, 1712
+inventions|La machine à vapeur|James Watt|Dans les années 1770, James Watt améliore la machine en ajoutant un condenseur séparé. Elle consomme beaucoup moins de charbon.|J. Watt
+inventions|La machine à vapeur|Le principe de la vapeur|On chauffe de l'eau, la vapeur sous pression pousse un piston, et ce mouvement fait tourner une roue. La chaleur devient travail.|Thermodynamique
+inventions|La machine à vapeur|La révolution industrielle|La vapeur fait tourner les usines textiles, puis les locomotives et les navires. Elle transforme l'économie et les villes au XIXe siècle.|Histoire économique
+inventions|La machine à vapeur|La locomotive|En 1825, en Angleterre, la première ligne de chemin de fer publique à vapeur relie Stockton à Darlington.|Histoire du chemin de fer
+inventions|Le télégraphe|Le télégraphe Chappe|En 1794, Claude Chappe installe des tours avec des bras articulés. Les messages passent de tour en tour, à vue, à travers la France.|C. Chappe, 1794
+inventions|Le télégraphe|Le télégraphe électrique|Dans les années 1830-1840, des signaux électriques circulent dans des fils. Un message peut traverser un pays en quelques minutes.|Histoire des télécommunications
+inventions|Le télégraphe|Le morse|Samuel Morse invente un code de points et de traits pour transmettre les lettres. Le célèbre signal de détresse SOS s'écrit « ... --- ... ».|S. Morse
+inventions|Le télégraphe|Le câble transatlantique|En 1858, un câble est posé sous l'Atlantique. Il tombe en panne en quelques semaines, mais un câble durable fonctionne dès 1866.|Histoire des télécommunications
+inventions|Le télégraphe|Le premier internet|Avec le télégraphe, les nouvelles traversent le monde en quelques heures. Les journaux, les marchés et la diplomatie en sont bouleversés.|T. Standage, 1998
+inventions|Le téléphone|Bell et le brevet|En 1876, Alexander Graham Bell dépose le brevet du téléphone, quelques heures avant Elisha Gray, qui travaillait sur la même idée.|Histoire des télécommunications
+inventions|Le téléphone|Comment la voix voyage|Le micro transforme les vibrations de la voix en signal électrique, qui voyage dans un fil. L'écouteur refait le chemin inverse.|Physique
+inventions|Le téléphone|Les standardistes|Au début, on appelait une opératrice qui reliait les lignes à la main en branchant des fiches. Ce métier était surtout occupé par des femmes.|Histoire des télécommunications
+inventions|Le téléphone|Le cadran|Les centraux automatiques et les téléphones à cadran, dans les premières décennies du XXe siècle, permettent d'appeler sans opératrice.|Histoire des télécommunications
+inventions|Le téléphone|Le premier appel mobile|En 1973, l'ingénieur Martin Cooper passe le premier appel avec un téléphone portable. L'appareil pesait plus d'un kilo.|M. Cooper, 1973
+inventions|L'ampoule électrique|Avant Edison|Plusieurs inventeurs, comme Joseph Swan en Angleterre, avaient créé des lampes à incandescence avant Edison, mais elles duraient peu.|Histoire de l'électricité
+inventions|L'ampoule électrique|Le filament|Edison teste des milliers de matériaux pour le filament. En 1879, un fil de bambou carbonisé brille pendant des centaines d'heures.|T. Edison, 1879
+inventions|L'ampoule électrique|Le vide|Le filament brûlerait au contact de l'air. On fait donc le vide dans l'ampoule, ou on la remplit d'un gaz qui ne réagit pas.|Physique
+inventions|L'ampoule électrique|Un réseau complet|Le génie d'Edison est d'avoir conçu tout un système : centrales, câbles, compteurs. En 1882, il éclaire un quartier de New York.|Histoire de l'électricité
+inventions|L'ampoule électrique|L'ampoule LED|Les ampoules à LED consomment environ cinq à dix fois moins d'énergie qu'une ampoule à incandescence et durent beaucoup plus longtemps.|ADEME
+inventions|La pile électrique|La grenouille de Galvani|En 1780, Luigi Galvani voit les pattes d'une grenouille morte se contracter au contact de deux métaux. Il croit à une « électricité animale ».|L. Galvani
+inventions|La pile électrique|La pile de Volta|En 1800, Alessandro Volta empile des disques de zinc et de cuivre séparés par du carton mouillé d'eau salée. Il obtient un courant continu : la première pile.|A. Volta, 1800
+inventions|La pile électrique|Le volt|L'unité de tension électrique, le volt, porte le nom de Volta. Une pile AA classique fournit 1,5 volt.|Système international d'unités
+inventions|La pile électrique|La batterie rechargeable|En 1859, Gaston Planté invente la batterie au plomb, qu'on peut recharger. On l'utilise encore dans les voitures.|G. Planté, 1859
+inventions|La pile électrique|La batterie lithium-ion|Commercialisée en 1991, elle est légère et stocke beaucoup d'énergie. Elle alimente nos téléphones et les voitures électriques. Ses inventeurs ont reçu le Nobel de chimie en 2019.|Fondation Nobel, 2019
+inventions|L'automobile|Le fardier de Cugnot|En 1770, le Français Joseph Cugnot construit un véhicule à vapeur pour tirer des canons. Il serait aussi l'auteur du premier accident.|J. Cugnot, 1770
+inventions|L'automobile|Le moteur à explosion|Dans un moteur à explosion, un mélange d'air et de carburant explose dans un cylindre et pousse un piston. Karl Benz construit sa première voiture en 1886.|K. Benz, 1886
+inventions|L'automobile|Le travail à la chaîne critiqué|Le travail à la chaîne est rapide mais répétitif et épuisant. Chaplin s'en moque dans « Les Temps modernes », en 1936.|C. Chaplin, 1936
+inventions|L'automobile|Bertha Benz|En 1888, Bertha Benz parcourt plus de 100 kilomètres avec la voiture de son mari, sans le prévenir, pour prouver qu'elle est utilisable.|B. Benz, 1888
+inventions|L'automobile|La voiture électrique|Vers 1900, il y avait plus de voitures électriques que de voitures à essence à New York. Le pétrole bon marché les a fait disparaître pendant un siècle.|Histoire de l'automobile
+inventions|L'avion|Le rêve d'Icare|Pendant des siècles, des inventeurs tentent de voler en imitant les oiseaux avec des ailes battantes, sans succès.|Histoire de l'aviation
+inventions|L'avion|Des fabricants de vélos|Wilbur et Orville Wright tenaient un magasin de bicyclettes. Ils avaient compris qu'un avion, comme un vélo, doit être piloté et équilibré en permanence.|Histoire de l'aviation
+inventions|L'avion|Comment vole un avion|L'aile dévie l'air vers le bas. En retour, l'air pousse l'aile vers le haut : c'est la portance. Le moteur, lui, fait avancer l'avion.|Aérodynamique
+inventions|L'avion|Blériot traverse la Manche|En 1909, Louis Blériot traverse la Manche en 37 minutes. L'Angleterre comprend qu'elle n'est plus une île inaccessible.|L. Blériot, 1909
+inventions|L'avion|Le moteur à réaction|Dans les années 1930, l'Anglais Frank Whittle et l'Allemand Hans von Ohain inventent chacun de leur côté le moteur à réaction.|Histoire de l'aviation
+inventions|La radio|Les ondes invisibles|En 1888, Heinrich Hertz prouve l'existence des ondes électromagnétiques prévues par Maxwell. Il ne voit pas à quoi elles pourraient servir.|H. Hertz, 1888
+inventions|La radio|Marconi|En 1901, Guglielmo Marconi transmet un signal radio à travers l'Atlantique. Il reçoit le prix Nobel de physique en 1909.|G. Marconi
+inventions|La radio|Le Titanic|En 1912, le Titanic envoie des appels de détresse par radio. Le Carpathia, qui les reçoit, sauve plus de 700 personnes.|Histoire maritime
+inventions|La radio|L'appel du 18 juin|Le 18 juin 1940, depuis Londres, le général de Gaulle appelle les Français à continuer le combat, sur les ondes de la BBC.|Histoire de France
+inventions|La radio|Le transistor de poche|Dans les années 1950, les radios à transistors, petites et portables, permettent d'écouter de la musique partout. Les jeunes s'en emparent.|Histoire des médias
+inventions|La télévision|Des images à distance|En 1926, l'Écossais John Logie Baird présente une télévision mécanique, avec un disque tournant percé de trous.|J. L. Baird, 1926
+inventions|La télévision|La télévision électronique|La télévision moderne utilise un tube cathodique, où un faisceau d'électrons balaie l'écran ligne par ligne pour dessiner l'image.|Physique
+inventions|La télévision|Les premiers pas sur la Lune|En 1969, environ 600 millions de personnes regardent en direct Neil Armstrong marcher sur la Lune.|NASA
+inventions|La télévision|La télé en couleurs|En France, la télévision en couleurs arrive en 1967. Les postes en couleurs restent longtemps chers.|Histoire des médias
+inventions|La télévision|L'écran plat|Au début des années 2000, les écrans plats à cristaux liquides remplacent les gros téléviseurs à tube.|Histoire des techniques
+inventions|Le froid artificiel|La glace naturelle|Avant les réfrigérateurs, on découpait la glace des lacs en hiver et on la stockait dans des glacières isolées avec de la paille.|Histoire du froid
+inventions|Le froid artificiel|Comment fait-on du froid ?|Un liquide qui s'évapore absorbe de la chaleur. Le réfrigérateur fait circuler un fluide qui s'évapore à l'intérieur et se recondense à l'extérieur.|Thermodynamique
+inventions|Le froid artificiel|Le réfrigérateur domestique|Les réfrigérateurs électriques se répandent dans les foyers américains dans les années 1930, puis en France dans les années 1960.|Histoire des techniques
+inventions|Le froid artificiel|Le trou de la couche d'ozone|Les gaz CFC des anciens frigos détruisaient la couche d'ozone. Le protocole de Montréal les interdit en 1987, et la couche se reconstitue lentement.|Protocole de Montréal, 1987
+inventions|Le froid artificiel|La chaîne du froid|Du producteur au consommateur, les aliments sont gardés au froid sans interruption. Cela a réduit les intoxications et le gaspillage.|Sécurité alimentaire
+inventions|Le plastique|La bakélite|En 1907, Leo Baekeland invente la bakélite, premier plastique entièrement synthétique. On en fait des téléphones, des radios et des bijoux.|L. Baekeland, 1907
+inventions|Le plastique|Des chaînes de molécules|Un plastique est formé de très longues chaînes de molécules, les polymères, fabriquées le plus souvent à partir de pétrole.|Chimie
+inventions|Le plastique|Le nylon|Inventé en 1935, le nylon remplace la soie dans les bas. Pendant la guerre, il sert à fabriquer des parachutes.|DuPont, 1935
+inventions|Le plastique|Une pollution durable|Un sac en plastique peut mettre des siècles à se dégrader. Il se fragmente en microplastiques qu'on retrouve jusque dans les océans profonds.|Programme des Nations unies pour l'environnement
+inventions|Le plastique|Recycler le plastique|Seule une petite partie du plastique produit dans le monde est recyclée, moins de 10 % selon l'OCDE. Réduire et réutiliser reste plus efficace.|OCDE, 2022
+inventions|Le transistor|Un interrupteur minuscule|Un transistor laisse passer ou bloque le courant électrique. Combinés par milliards, les transistors font les calculs des ordinateurs.|Électronique
+inventions|Le transistor|Les laboratoires Bell|En 1947, Bardeen, Brattain et Shockley inventent le transistor. Il remplace les lampes à vide, grosses, fragiles et gourmandes en énergie.|Bell Labs, 1947
+inventions|Le transistor|Le silicium|La plupart des puces sont faites de silicium, un élément tiré du sable. D'où le nom de la Silicon Valley, en Californie.|Électronique
+inventions|Le transistor|Le circuit intégré|En 1958, Jack Kilby place plusieurs composants sur une seule puce. On peut désormais miniaturiser les circuits.|J. Kilby, 1958
+inventions|Le transistor|Des milliards sur une puce|Une puce de smartphone récente contient des milliards de transistors, dont certains éléments ne mesurent que quelques nanomètres.|Électronique
+inventions|Internet|Arpanet|En 1969, l'armée américaine finance Arpanet, un réseau reliant quelques universités. Le premier message envoyé était « LO », car le système a planté.|Histoire d'internet
+inventions|Internet|Les paquets|Sur internet, les données sont découpées en petits paquets qui voyagent séparément et se rassemblent à l'arrivée.|Réseaux informatiques
+inventions|Internet|Le Web|En 1989, au CERN, Tim Berners-Lee invente le Web : des pages reliées par des liens. Il le met gratuitement à disposition de tous.|T. Berners-Lee, 1989
+inventions|Internet|Le Minitel|En France, dès 1982, des millions de foyers utilisent le Minitel pour consulter l'annuaire, réserver un train ou discuter.|Histoire des télécommunications
+inventions|Internet|Les câbles sous-marins|Plus de 95 % des données intercontinentales passent par des câbles posés au fond des océans, et non par des satellites.|TeleGeography
+inventions|Le smartphone|L'iPhone|En 2007, Apple présente l'iPhone, un téléphone avec un grand écran tactile et sans clavier. Il change le marché du mobile.|Apple, 2007
+inventions|Le smartphone|Un ordinateur de poche|Un smartphone récent est des milliers de fois plus puissant que les ordinateurs qui ont guidé Apollo vers la Lune.|Histoire de l'informatique
+inventions|Le smartphone|Les capteurs|Accéléromètre, gyroscope, boussole, GPS, capteur de lumière : un smartphone contient une dizaine de capteurs.|Électronique
+inventions|Le smartphone|Les métaux rares|Un téléphone contient des dizaines de métaux différents, dont certains sont extraits dans des conditions difficiles. Le recycler permet de les récupérer.|ADEME
+inventions|Le smartphone|L'écran tactile capacitif|Notre doigt conduit un peu l'électricité. L'écran détecte la petite variation électrique à l'endroit où on le touche.|Électronique
+inventions|Les outils préhistoriques|Les premiers outils|Il y a environ 3,3 millions d'années, des hominidés taillent déjà des pierres au Kenya. Ces outils sont plus anciens que notre genre, Homo.|Harmand et al., 2015
+inventions|Les outils préhistoriques|Le biface|Pendant plus d'un million d'années, nos ancêtres fabriquent des bifaces, des pierres taillées sur les deux faces, en forme d'amande.|Préhistoire
+inventions|Les outils préhistoriques|L'aiguille à chas|Il y a environ 40 000 ans apparaissent des aiguilles en os. On peut coudre des vêtements ajustés, utiles contre le froid.|Préhistoire
+inventions|Les outils préhistoriques|Le propulseur|Ce bâton à crochet allonge le bras et permet de lancer une sagaie bien plus loin et plus fort.|Préhistoire
+inventions|Les outils préhistoriques|L'arc|L'arc apparaît il y a plusieurs dizaines de milliers d'années. Il permet de chasser à distance, avec précision et en silence.|Préhistoire
+inventions|Les inventions par accident|Le Téflon|En 1938, Roy Plunkett ouvre une bouteille de gaz qui semble vide : le gaz s'est transformé en poudre blanche glissante. C'est le Téflon de nos poêles.|DuPont, 1938
+inventions|Les inventions par accident|Le four à micro-ondes|En 1945, l'ingénieur Percy Spencer remarque qu'une barre chocolatée a fondu dans sa poche près d'un radar. Il invente le four à micro-ondes.|P. Spencer, 1945
+inventions|Les inventions par accident|Les rayons X|En 1895, Wilhelm Röntgen voit un écran briller alors que son tube est couvert. Il découvre des rayons invisibles qui traversent la chair.|W. Röntgen, 1895
+inventions|Les inventions par accident|Le Post-it|En 1968, un chimiste rate une colle très forte : elle colle à peine. Des années plus tard, un collègue s'en sert pour faire des marque-pages repositionnables.|3M
+inventions|Les inventions par accident|La sérendipité|Ce mot désigne le fait de trouver quelque chose par hasard en cherchant autre chose. Mais il faut un esprit attentif pour le remarquer.|H. Walpole, 1754

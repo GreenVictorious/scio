@@ -1,0 +1,35 @@
+sport|Le volley-ball|Un sport plus doux que le basket|En 1895, William Morgan invente le volley-ball pour des hommes d'affaires qui trouvaient le basket trop brutal.|W. Morgan, 1895
+sport|Le volley-ball|Trois touches|Chaque équipe a droit à trois touches pour renvoyer le ballon : souvent une réception, une passe, puis une attaque smashée.|Règles du volley-ball
+sport|Le volley-ball|Le libéro|Ce joueur spécialiste de la défense porte un maillot d'une autre couleur. Il ne peut ni attaquer au-dessus du filet ni servir dans certaines compétitions.|Fédération internationale de volley-ball
+sport|Le volley-ball|Le beach-volley|Né sur les plages de Californie, le beach-volley se joue à deux contre deux sur le sable. Il est olympique depuis 1996.|CIO
+sport|Le volley-ball|La France championne|L'équipe de France masculine de volley a remporté l'or olympique en 2021 à Tokyo, puis à nouveau en 2024 à Paris.|CIO
+sport|La gymnastique|Le gymnase grec|Le mot « gymnastique » vient du grec « gymnos », nu, car les Grecs s'entraînaient nus au gymnase.|Histoire grecque
+sport|La gymnastique|Les agrès|En gymnastique artistique, les femmes concourent au saut, aux barres asymétriques, à la poutre et au sol ; les hommes sur six agrès, dont les anneaux.|Fédération internationale de gymnastique
+sport|La gymnastique|La poutre|La poutre ne mesure que 10 centimètres de large. Les gymnastes y enchaînent sauts et acrobaties à 1,25 mètre du sol.|Fédération internationale de gymnastique
+sport|La gymnastique|La gymnastique rythmique|Avec un ruban, un ballon, des massues ou un cerceau, les gymnastes enchaînent des mouvements sur de la musique.|Fédération internationale de gymnastique
+sport|La gymnastique|Une note sans plafond|Depuis 2006, la note parfaite de 10 a disparu. Une note additionne la difficulté des figures et la qualité de leur exécution.|Fédération internationale de gymnastique
+sport|L'équitation|Un sport mixte|L'équitation est l'un des rares sports olympiques où hommes et femmes concourent ensemble, à égalité.|CIO
+sport|L'équitation|Le saut d'obstacles|Le cavalier doit franchir un parcours d'obstacles sans les faire tomber et dans un temps limité. Chaque faute coûte des points.|Fédération équestre internationale
+sport|L'équitation|Le dressage|Le cheval exécute des figures précises, presque invisibles dans les commandes du cavalier. On parle parfois de « ballet équestre ».|Fédération équestre internationale
+sport|L'équitation|Les courses hippiques|Le galop et le trot attirent des parieurs depuis des siècles. Le Prix de l'Arc de Triomphe, à Paris, est l'une des courses les plus prestigieuses.|France Galop
+sport|L'équitation|Un athlète de 500 kilos|Le cheval est un athlète à part entière : un cheval de course peut dépasser 60 km/h et son cœur pèse environ 4 kilos.|Physiologie équine
+inventions|Le chemin de fer|Les rails|Des chariots sur rails en bois circulaient dans les mines dès le XVIe siècle. Les rails réduisent le frottement : un cheval tire alors bien plus lourd.|Histoire des techniques
+inventions|Le chemin de fer|L'heure des trains|Avant les trains, chaque ville avait son heure solaire. Pour les horaires, les compagnies imposent une heure commune, à l'origine des fuseaux horaires.|Histoire de la mesure du temps
+inventions|Le chemin de fer|Le Transsibérien|Achevé au début du XXe siècle, il relie Moscou à Vladivostok sur plus de 9 000 kilomètres. Le voyage dure environ une semaine.|Chemins de fer russes
+inventions|Le chemin de fer|Le train-obus japonais|En 1964, le Japon inaugure le premier train à grande vitesse entre Tokyo et Osaka, juste avant les Jeux olympiques.|JR Central
+inventions|Le chemin de fer|Le TGV|Mis en service en 1981 entre Paris et Lyon, le TGV détient le record de vitesse sur rail : 574,8 km/h en 2007.|SNCF
+inventions|La montgolfière|Les frères Montgolfier|Fabricants de papier, Joseph et Étienne de Montgolfier remarquent que l'air chaud fait monter les sacs. En 1783, ils font voler un grand ballon.|Histoire de l'aviation
+inventions|La montgolfière|Un mouton, un canard et un coq|En septembre 1783, à Versailles, les premiers passagers d'un ballon sont des animaux. Ils atterrissent sains et saufs.|Histoire de l'aviation
+inventions|La montgolfière|Le premier vol humain|Le 21 novembre 1783, Pilâtre de Rozier et le marquis d'Arlandes survolent Paris pendant environ 25 minutes en ballon.|Histoire de l'aviation
+inventions|La montgolfière|Pourquoi l'air chaud monte|L'air chaud est moins dense que l'air froid qui l'entoure. Le ballon est poussé vers le haut, comme un bouchon dans l'eau.|Principe d'Archimède
+inventions|La montgolfière|Le ballon à gaz|La même année, Jacques Charles fait voler un ballon gonflé à l'hydrogène, plus léger que l'air chaud. Il monte à près de 3 000 mètres.|J. Charles, 1783
+inventions|La serrure|La serrure égyptienne|Il y a environ 4 000 ans, les Égyptiens utilisent des serrures en bois à goupilles. Une grande clé en bois soulève les goupilles pour ouvrir.|Histoire des techniques
+inventions|La serrure|Le cylindre de Yale|En 1861, Linus Yale Jr. invente la serrure à cylindre et à goupilles que nous utilisons encore, avec sa petite clé plate.|L. Yale Jr.
+inventions|La serrure|Le crochetage|Une serrure à goupilles peut être ouverte sans clé en soulevant les goupilles une à une. Les serrures de sécurité compliquent cette opération.|Serrurerie
+inventions|La serrure|Le cadenas à combinaison|Plutôt qu'une clé, on aligne des disques sur un code. Le nombre de combinaisons possibles rend le hasard très improbable.|Serrurerie
+inventions|La serrure|La carte et le badge|Beaucoup de portes s'ouvrent aujourd'hui avec un badge sans contact, qui communique par ondes radio avec un lecteur.|Technologie RFID
+inventions|Le réseau électrique|Produire, transporter, distribuer|L'électricité est produite dans les centrales, transportée en très haute tension sur de longues distances, puis abaissée pour les maisons.|RTE
+inventions|Le réseau électrique|L'équilibre permanent|L'électricité se stocke mal en grande quantité. À chaque seconde, la production doit égaler la consommation, sinon le réseau tombe.|RTE
+inventions|Le réseau électrique|La panne géante|En 2003, une panne prive environ 50 millions de personnes d'électricité dans le nord-est des États-Unis et au Canada. Un arbre touchant une ligne est en cause.|Rapport du groupe de travail américano-canadien, 2004
+inventions|Le réseau électrique|L'électrification des campagnes|En France, la plupart des villages sont raccordés à l'électricité entre les deux guerres. Certains hameaux attendent jusque dans les années 1960.|Histoire de l'électricité
+inventions|Le réseau électrique|Le réseau européen|Les réseaux électriques européens sont interconnectés : la France peut importer ou exporter de l'électricité vers ses voisins à tout instant.|ENTSO-E
