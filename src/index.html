@@ -630,7 +630,7 @@ const findShared=()=>{const m=/^#m=([km]\d{1,6})\.([0-9a-z]{1,5})$/.exec(locatio
 const openShared=()=>{if(!/^#m=/.test(location.hash))return;const k=findShared();try{history.replaceState(null,'',location.pathname+location.search)}catch(x){}if(!k){toast('Cette mica n\'existe plus');return}if(!S.onb){pendingShare=k.id;return}open(k.id);toast('Une mica partagée par un pote',2600)};
 addEventListener('hashchange',()=>{openShared();openAmi()});
 
-/* potes : une boîte aux lettres entre amis (serveur Scio) ; seuls des identifiants de micas circulent */
+/* potes : une boîte aux lettres entre amis (Worker Cloudflare, server/worker.js) ; seuls des identifiants de micas circulent */
 const API='';
 const PALS=!!API&&self===top;
 const CODE=/^[23456789A-HJKMNP-Z]{8}$/;
