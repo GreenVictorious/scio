@@ -319,6 +319,14 @@ const show=v=>{if(S.view==='feed'&&v!=='feed')leave();S.view=v;save();for(const 
  if(v==='explore')themes();if(v==='saved')saved();if(v==='me')me();if(v==='create')prev()};
 const goTheme=t=>{S.cur=t;save();show('feed');feed()};
 const open=id=>{show('feed');feed(id)};
+/* shared links: #m=<id>.<title hash> opens that mica */
+const SHARE_BASE='https://greenvictorious.github.io/scio/';
+const tH=s=>{let h=5381;for(const c of s)h=(h*33+c.codePointAt(0))>>>0;return h.toString(36).slice(-5)};
+const shareUrl=k=>SHARE_BASE+'#m='+k.id+'.'+tH(k.h);
+let pendingShare=null;
+const findShared=()=>{const m=/^#m=([km]\d{1,6})\.([0-9a-z]{1,5})$/.exec(location.hash);if(!m)return null;let k=byId(m[1]);if(!k||tH(k.h)!==m[2])k=K.find(x=>tH(x.h)===m[2])||null;return k};
+const openShared=()=>{if(!/^#m=/.test(location.hash))return;const k=findShared();try{history.replaceState(null,'',location.pathname+location.search)}catch(x){}if(!k){toast('Cette mica n\'existe plus');return}if(!S.onb){pendingShare=k.id;return}open(k.id);toast('Une mica partagée par un pote',2600)};
+addEventListener('hashchange',openShared);
 
 const seenIn=t=>{let n=0,s=0;for(const k of all())if(k.t===t){n++;if(S.seen[k.id])s++}return [n,s]};
 const tile=t=>{const v=TH[t],[n,s]=seenIn(t),f=S.follows.includes(t);return `<div class="tile${v.dk?' dk':''}" style="${vars(t)}"><button class="go" data-go="${t}">${ART[t]}<h3>${v.n}</h3><span>${pl(n,'mica')} · ${n?Math.round(100*s/n):0} % lu</span><span class="bar"><b style="width:${n?Math.max(2,100*s/n):0}%"></b></span></button><button class="fol" data-follow="${t}" aria-pressed="${f}" aria-label="${f?'Ne plus suivre':'Suivre'} ${v.n}">${f?ICON.check:ICON.plus}</button></div>`};
@@ -384,8 +392,8 @@ document.addEventListener('click',e=>{
  if(b.dataset.unsave){keep(b.dataset.unsave);saved();return}
  if(b.dataset.pick){const t=b.dataset.pick;PK.has(t)?PK.delete(t):PK.add(t);b.setAttribute('aria-pressed',PK.has(t));pkBtn();return}
  if(b.dataset.disc){S.disc=+b.dataset.disc;queue=[];save();me();return}
- if(b.id==='onb-go'){S.follows=TIDS.filter(t=>PK.has(t));const first=!S.onb;S.onb=1;save();$('onb').hidden=true;queue=[];if(first||S.view==='feed'){S.cur='pour-toi';show('feed');feed()}else me();toast(first?'Ton fil est prêt':'Thèmes mis à jour');return}
- if(b.id==='onb-skip'){S.onb=1;save();$('onb').hidden=true;return}
+ if(b.id==='onb-go'){S.follows=TIDS.filter(t=>PK.has(t));const first=!S.onb;S.onb=1;save();$('onb').hidden=true;queue=[];if(pendingShare){const id=pendingShare;pendingShare=null;S.cur='pour-toi';open(id);toast('Voici la mica de ton pote',2600);return}if(first||S.view==='feed'){S.cur='pour-toi';show('feed');feed()}else me();toast(first?'Ton fil est prêt':'Thèmes mis à jour');return}
+ if(b.id==='onb-skip'){S.onb=1;save();$('onb').hidden=true;if(pendingShare){const id=pendingShare;pendingShare=null;open(id)}return}
  if(b.id==='p-themes'){picker(false);return}
  if(b.id==='p-exp'){exp();return}
  if(b.id==='p-imp'){$('p-file').click();return}
@@ -393,7 +401,7 @@ document.addEventListener('click',e=>{
  const a=b.dataset.a,c=b.closest('.card');if(!a||!c)return;const id=c.dataset.id,k=byId(id);if(!k)return;
  if(a==='like')like(id);
  if(a==='save')keep(id);
- if(a==='share'){const txt=k.h+'\n\n'+k.b+(k.s?'\n\nSource : '+k.s:'')+'\n\nLu sur Scio';if(navigator.share)navigator.share({title:k.h,text:txt}).catch(()=>{});else navigator.clipboard.writeText(txt).then(()=>toast('Texte copié')).catch(()=>toast('Copie impossible ici'))}
+ if(a==='share'){if(k.mine){const txt=k.h+'\n\n'+k.b+(k.s?'\n\nSource : '+k.s:'')+'\n\nÉcrit sur Scio';if(navigator.share)navigator.share({title:k.h,text:txt}).catch(()=>{});else navigator.clipboard.writeText(txt).then(()=>toast('Texte copié')).catch(()=>toast('Copie impossible ici'))}else{const u=shareUrl(k),txt='« '+k.h+' » : à lire sur Scio';if(navigator.share)navigator.share({title:k.h,text:txt,url:u}).catch(()=>{});else navigator.clipboard.writeText(txt+'\n'+u).then(()=>toast('Lien copié')).catch(()=>toast('Copie impossible ici'))}}
  if(a==='more')goTheme(k.t);
  if(a==='skip')nextUnitEl(c);
  if(a==='next')step(c,1);
@@ -411,6 +419,6 @@ new ResizeObserver(()=>document.documentElement.style.setProperty('--hh',$('hdr'
 head();chips();show(S.view==='create'?'me':S.view);feed();if(!S.onb)picker(true);
 fetch('micas.json').then(r=>r.json()).then(a=>{a.forEach((r,i)=>{if(!Array.isArray(r)||!has(r[0])||typeof r[1]!=='string'||typeof r[2]!=='string')return;const k={id:'m'+i,t:r[0],h:r[1],b:r[2],s:typeof r[3]==='string'?r[3]:''};if(typeof r[4]==='string'&&r[4]){k.serie=r[4];const g=k.t+'|'+k.serie;(SER[g]=SER[g]||[]).push(k);k.n=SER[g].length}K.push(k)});for(const g in SER)SER[g].forEach(k=>k.of=SER[g].length);IDX=null;UNITS=null;NX=null;POOL={};queue=[];
  if(S.view==='feed'){const f=$('v-feed'),c=f.querySelector('.card.on')||f.firstElementChild;if(!c||c.classList.contains('empty')||f.children.length<4)feed()}
- if(S.view==='explore')themes();if(S.view==='saved')saved();if(S.view==='me')me()}).catch(()=>{});
+ if(S.view==='explore')themes();if(S.view==='saved')saved();if(S.view==='me')me();openShared()}).catch(()=>{});
 }
 if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;let rl=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!rl){rl=1;location.reload()}});addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{r.update();document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update()})}).catch(()=>{}))}
