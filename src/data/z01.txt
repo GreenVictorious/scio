@@ -1,0 +1,70 @@
+histoire|Jeanne d'Arc|La bergère de Domrémy|Née vers 1412 en Lorraine, Jeanne dit entendre des voix qui lui demandent de libérer la France occupée par les Anglais.|Procès de Jeanne d'Arc, 1431
+histoire|Jeanne d'Arc|Le siège d'Orléans|En 1429, à 17 ans, elle obtient de Charles VII de rejoindre l'armée. Elle aide à lever le siège d'Orléans en quelques jours.|Chroniques de la guerre de Cent Ans
+histoire|Jeanne d'Arc|Le sacre de Reims|Jeanne conduit Charles VII jusqu'à Reims, où il est sacré roi. Son autorité en sort renforcée.|Chroniques de la guerre de Cent Ans
+histoire|Jeanne d'Arc|Le bûcher|Livrée aux Anglais, Jeanne est condamnée par un tribunal d'Église après des mois d'interrogatoires. Elle meurt sur le bûcher, place du Vieux-Marché.|Procès de Jeanne d'Arc, 1431
+histoire|Jeanne d'Arc|Réhabilitée puis sainte|Un second procès l'innocente en 1456. Elle est canonisée en 1920 et devient un symbole repris par tous les camps politiques.|Procès en nullité, 1456
+histoire|Les pharaons bâtisseurs|Khéops|Vers 2560 avant J.-C., le pharaon Khéops fait bâtir la plus grande pyramide de Gizeh, haute à l'origine de 146 mètres.|Égyptologie
+histoire|Les pharaons bâtisseurs|Des ouvriers, pas des esclaves|Les tombes retrouvées près de Gizeh montrent que les bâtisseurs étaient des ouvriers payés et soignés, et non des esclaves.|Z. Hawass
+histoire|Les pharaons bâtisseurs|Hatchepsout|Cette reine se fait couronner pharaon vers 1478 avant J.-C. Elle se fait représenter avec la barbe postiche royale.|Égyptologie
+histoire|Les pharaons bâtisseurs|Ramsès II|Il règne 66 ans et couvre l'Égypte de monuments, comme les temples d'Abou Simbel, taillés dans la falaise.|Égyptologie
+histoire|Les pharaons bâtisseurs|Abou Simbel déplacé|Dans les années 1960, les temples, menacés par le barrage d'Assouan, sont découpés en blocs et remontés plus haut.|Unesco
+histoire|La Révolution de 1848|Le printemps des peuples|En 1848, des révolutions éclatent dans presque toute l'Europe : Paris, Vienne, Berlin, Milan, Budapest.|Histoire européenne
+histoire|La Révolution de 1848|La fin de la monarchie|En février, les Parisiens renversent le roi Louis-Philippe. La Deuxième République est proclamée.|Histoire de France
+histoire|La Révolution de 1848|Le suffrage universel masculin|La République accorde le droit de vote à tous les hommes de plus de 21 ans. Le corps électoral passe de 250 000 à 9 millions.|Décret du 5 mars 1848
+histoire|La Révolution de 1848|L'abolition de l'esclavage|Le 27 avril 1848, sous l'impulsion de Victor Schœlcher, l'esclavage est aboli dans les colonies françaises.|Décret du 27 avril 1848
+histoire|La Révolution de 1848|Le prince-président|Élu président en décembre 1848, Louis-Napoléon Bonaparte fait un coup d'État en 1851 et devient l'empereur Napoléon III.|Histoire de France
+histoire|L'unification italienne|Une péninsule divisée|Au début du XIXe siècle, l'Italie est partagée en royaumes, duchés et États du pape, en partie dominés par l'Autriche.|Histoire européenne
+histoire|L'unification italienne|Cavour|Premier ministre du Piémont, Cavour s'allie à la France de Napoléon III pour chasser les Autrichiens du nord.|Histoire européenne
+histoire|L'unification italienne|Garibaldi et les Mille|En 1860, Garibaldi débarque en Sicile avec un millier de volontaires en chemise rouge et conquiert le sud.|Histoire européenne
+histoire|L'unification italienne|Le royaume d'Italie|En 1861, Victor-Emmanuel II est proclamé roi d'Italie. Venise est ajoutée en 1866.|Histoire européenne
+histoire|L'unification italienne|Rome capitale|En 1870, les troupes italiennes entrent dans Rome. Le pape se retire au Vatican, qui deviendra un État en 1929.|Accords du Latran, 1929
+histoire|L'unification allemande|Une mosaïque d'États|Avant 1871, l'Allemagne est un ensemble de dizaines de royaumes et principautés, dominés par la Prusse et l'Autriche.|Histoire européenne
+histoire|L'unification allemande|Bismarck|Le chancelier prussien Otto von Bismarck veut unifier l'Allemagne « par le fer et par le sang ».|Discours de Bismarck, 1862
+histoire|L'unification allemande|Trois guerres|La Prusse bat le Danemark en 1864, l'Autriche en 1866, puis la France en 1870-1871.|Histoire européenne
+histoire|L'unification allemande|La galerie des Glaces|Le 18 janvier 1871, l'Empire allemand est proclamé dans le château de Versailles. Une humiliation pour la France.|Histoire européenne
+histoire|L'unification allemande|L'Alsace-Moselle perdue|La France doit céder l'Alsace et une partie de la Lorraine. Elles ne redeviendront françaises qu'en 1918.|Traité de Francfort, 1871
+histoire|La Belle Époque|Une époque insouciante|Entre 1890 et 1914, la France connaît la paix, le progrès technique et une vie culturelle brillante.|Histoire de France
+histoire|La Belle Époque|L'Exposition de 1900|L'Exposition universelle de Paris attire 50 millions de visiteurs. On y découvre le trottoir roulant et le cinéma sur écran géant.|Exposition universelle, 1900
+histoire|La Belle Époque|Le cinéma des Lumière|Le 28 décembre 1895, les frères Lumière organisent à Paris la première projection payante de films. Le public découvre l'image animée.|Institut Lumière
+histoire|La Belle Époque|L'affaire Dreyfus|Un officier juif, accusé à tort de trahison, divise la France de 1894 à 1906. Zola publie « J'accuse… ! » en sa faveur.|É. Zola, 1898
+histoire|La Belle Époque|La séparation des Églises et de l'État|La loi de 1905 garantit la liberté de conscience et met fin au financement public des cultes. C'est le socle de la laïcité.|Loi du 9 décembre 1905
+histoire|La crise de 1929|Le jeudi noir|Le 24 octobre 1929, la Bourse de New York s'effondre. Des fortunes disparaissent en quelques heures.|Histoire économique
+histoire|La crise de 1929|La Grande Dépression|Les banques font faillite, les usines ferment. En 1933, un quart des Américains actifs sont au chômage.|Bureau of Labor Statistics
+histoire|La crise de 1929|Le New Deal|Le président Roosevelt lance de grands travaux et crée des aides sociales pour relancer l'économie américaine.|F. D. Roosevelt, 1933
+histoire|La crise de 1929|La crise mondiale|La crise s'étend à l'Europe. En Allemagne, le chômage de masse favorise la montée des nazis.|Histoire européenne
+histoire|La crise de 1929|Les Raisins de la colère|Le roman de Steinbeck raconte l'exode des fermiers ruinés vers la Californie pendant la crise.|J. Steinbeck, 1939
+histoire|Le Front populaire|L'union des gauches|En 1936, socialistes, communistes et radicaux s'allient et gagnent les élections. Léon Blum devient président du Conseil.|Histoire de France
+histoire|Le Front populaire|Les grèves joyeuses|Au printemps 1936, des millions d'ouvriers occupent les usines dans une ambiance festive.|Histoire sociale
+histoire|Le Front populaire|Les accords de Matignon|Patronat et syndicats signent des hausses de salaires de 7 à 15 % et la reconnaissance des délégués du personnel.|Accords de Matignon, 1936
+histoire|Le Front populaire|La semaine de 40 heures|La durée légale du travail passe de 48 à 40 heures par semaine.|Loi du 21 juin 1936
+histoire|Le Front populaire|Les premières femmes ministres|Trois femmes entrent au gouvernement de Blum, alors qu'elles n'ont pas encore le droit de vote.|Histoire de France
+histoire|La Résistance|Refuser la défaite|Après la défaite de 1940, des Français refusent l'occupation allemande et le régime de Vichy. Ils entrent en résistance.|Histoire de France
+histoire|La Résistance|La France libre|Depuis Londres, de Gaulle rassemble les Français qui veulent continuer la guerre. Les Forces françaises libres combattent aux côtés des Alliés.|Histoire de France
+histoire|La Résistance|Les réseaux|Renseignement, sabotages, journaux clandestins, évasions : les résistants agissent dans le secret, au péril de leur vie.|Musée de la Résistance
+histoire|La Résistance|Jean Moulin|Envoyé par de Gaulle, il unifie les mouvements de Résistance en 1943. Arrêté, il meurt sous la torture.|Histoire de France
+histoire|La Résistance|Les femmes résistantes|Lucie Aubrac, Germaine Tillion, Danielle Casanova : de nombreuses femmes ont joué un rôle clé, souvent oublié après la guerre.|Musée de la Résistance
+histoire|La guerre d'Algérie|Une colonie de peuplement|Conquise à partir de 1830, l'Algérie compte en 1954 environ un million d'Européens et neuf millions d'Algériens musulmans.|Histoire de l'Algérie
+histoire|La guerre d'Algérie|La Toussaint rouge|Le 1er novembre 1954, le FLN lance une série d'attentats. C'est le début d'une guerre de près de huit ans.|Histoire de l'Algérie
+histoire|La guerre d'Algérie|Une guerre sans nom|Pendant longtemps, la France parle d'« événements ». Le terme de guerre n'est officiellement reconnu qu'en 1999.|Loi du 18 octobre 1999
+histoire|La guerre d'Algérie|Les accords d'Évian|Signés en mars 1962, ils mènent à l'indépendance de l'Algérie, proclamée le 5 juillet 1962.|Accords d'Évian, 1962
+histoire|La guerre d'Algérie|Les rapatriés et les harkis|Environ 800 000 pieds-noirs quittent l'Algérie. Beaucoup de harkis, soldats algériens de l'armée française, sont abandonnés.|Histoire de France
+histoire|Mai 68|La révolte étudiante|En mai 1968, des étudiants de Nanterre et de la Sorbonne contestent l'université et la société. Des barricades s'élèvent à Paris.|Histoire de France
+histoire|Mai 68|La grève générale|Les ouvriers rejoignent le mouvement : environ 7 millions de grévistes paralysent la France.|Histoire sociale
+histoire|Mai 68|« Sous les pavés, la plage »|Les murs se couvrent de slogans : « Il est interdit d'interdire », « L'imagination au pouvoir ».|Graffitis de Mai 68
+histoire|Mai 68|Les accords de Grenelle|Le gouvernement accorde une hausse du salaire minimum de 35 %. De Gaulle dissout l'Assemblée et gagne les élections.|Accords de Grenelle, 1968
+histoire|Mai 68|Un tournant culturel|Mai 68 accélère des changements de mœurs : libération sexuelle, féminisme, contestation de l'autorité.|Histoire culturelle
+histoire|La conquête de l'Ouest|La frontière|Au XIXe siècle, les colons américains avancent vers l'ouest. La « frontière » recule jusqu'au Pacifique.|F. J. Turner, 1893
+histoire|La conquête de l'Ouest|La ruée vers l'or|En 1848, on découvre de l'or en Californie. Plus de 300 000 personnes affluent en quelques années.|Histoire des États-Unis
+histoire|La conquête de l'Ouest|Le chemin de fer transcontinental|En 1869, les lignes venues de l'est et de l'ouest se rejoignent dans l'Utah. Traverser le pays prend une semaine.|Histoire des États-Unis
+histoire|La conquête de l'Ouest|Le sort des Amérindiens|Les peuples autochtones sont chassés de leurs terres et parqués dans des réserves. La « Piste des larmes » coûte des milliers de vies.|Histoire des États-Unis
+histoire|La conquête de l'Ouest|La fin des bisons|De 30 à 60 millions de bisons, il n'en reste que quelques centaines vers 1890, massacrés en partie pour affamer les Amérindiens.|Smithsonian
+histoire|La Rome des rois|La fondation de Rome|Selon la légende, Romulus fonde Rome en 753 avant J.-C., après avoir tué son frère Rémus.|Tite-Live
+histoire|La Rome des rois|Sept rois|La tradition compte sept rois de Rome, dont plusieurs étrusques, avant l'instauration de la République.|Tite-Live
+histoire|La Rome des rois|Les Étrusques|Ce peuple d'Italie centrale, très raffiné, transmet aux Romains l'art de construire, des jeux et des rites religieux.|Archéologie étrusque
+histoire|La Rome des rois|Le Forum|D'abord marécage, il est asséché par un grand égout, la Cloaca Maxima, et devient le centre de la vie romaine.|Archéologie romaine
+histoire|La Rome des rois|La chute de Tarquin|En 509 avant J.-C., les Romains chassent le roi Tarquin le Superbe et créent la République, dirigée par deux consuls.|Tite-Live
+histoire|Les révolutions arabes|L'étincelle tunisienne|En décembre 2010, le marchand ambulant Mohamed Bouazizi s'immole par le feu. Sa mort déclenche une révolte en Tunisie.|Histoire contemporaine
+histoire|Les révolutions arabes|La chute des dictateurs|Ben Ali en Tunisie, Moubarak en Égypte, Kadhafi en Libye : plusieurs régimes tombent en 2011.|Histoire contemporaine
+histoire|Les révolutions arabes|Les réseaux sociaux|Facebook et Twitter servent à organiser les manifestations et à diffuser des images que les médias officiels cachent.|Histoire contemporaine
+histoire|Les révolutions arabes|La guerre en Syrie|En Syrie, la répression des manifestations débouche sur une guerre civile qui fait des centaines de milliers de morts.|ONU
+histoire|Les révolutions arabes|Un bilan contrasté|La Tunisie a longtemps été la seule démocratie issue de ces révoltes. Ailleurs, guerres ou retours de régimes autoritaires.|Histoire contemporaine

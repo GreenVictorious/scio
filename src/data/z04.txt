@@ -1,0 +1,70 @@
+ia|Les assistants vocaux|Parler à une machine|Siri, Alexa ou Google Assistant répondent à la voix. Ils enchaînent reconnaissance de la parole, compréhension et synthèse vocale.|Histoire de l'informatique
+ia|Les assistants vocaux|Le mot d'éveil|L'appareil écoute en permanence un seul mot, comme « Alexa ». Ce n'est qu'après qu'il envoie le son à des serveurs.|Amazon
+ia|Les assistants vocaux|Siri, en 2011|Apple intègre Siri à l'iPhone 4S en 2011. C'est le premier assistant vocal grand public.|Apple
+ia|Les assistants vocaux|Des voix féminines|La plupart des assistants avaient par défaut une voix féminine. L'Unesco a critiqué ce choix qui renforce des stéréotypes.|Unesco, 2019
+ia|Les assistants vocaux|Écoutes humaines|En 2019, on apprend que des employés écoutaient une partie des enregistrements pour améliorer les systèmes.|Presse, 2019
+ia|Les recommandations|Vous aimerez aussi|Netflix, YouTube ou Spotify proposent du contenu selon ce que vous avez déjà regardé ou écouté. Ce sont des systèmes de recommandation.|Informatique
+ia|Les recommandations|Le filtrage collaboratif|Si des gens qui aiment les mêmes films que vous ont aimé un autre film, il vous sera proposé.|Informatique
+ia|Les recommandations|Le prix Netflix|En 2006, Netflix offre un million de dollars à qui améliorera de 10 % ses recommandations. Une équipe gagne en 2009.|Netflix Prize
+ia|Les recommandations|L'essentiel du visionnage|Selon YouTube, plus de 70 % du temps passé sur la plateforme vient des vidéos recommandées.|YouTube, 2018
+ia|Les recommandations|La bulle de filtre|À force de nous montrer ce qui nous plaît, ces systèmes risquent de nous enfermer dans nos goûts et nos opinions.|E. Pariser, 2011
+ia|Deep Blue et Kasparov|Kasparov contre la machine|En 1996, le champion du monde affronte un superordinateur d'IBM à Philadelphie. Il perd la première partie, mais remporte le match.|IBM
+ia|Deep Blue et Kasparov|La revanche de 1997|L'année suivante, Deep Blue, amélioré, bat Kasparov 3,5 à 2,5. Une machine bat le champion du monde en match.|IBM, 1997
+ia|Deep Blue et Kasparov|La force brute|Deep Blue évaluait environ 200 millions de positions par seconde. Il calculait plus qu'il ne « comprenait ».|IBM
+ia|Deep Blue et Kasparov|Le coup mystérieux|Un coup étrange de Deep Blue déstabilise Kasparov, qui y voit de l'intelligence. Il s'agissait peut-être d'un bug.|N. Silver, 2012
+ia|Deep Blue et Kasparov|Les échecs après|Aujourd'hui, les meilleurs programmes battent facilement tout humain. Les joueurs s'en servent pour s'entraîner.|Histoire des échecs
+ia|AlphaGo|Le jeu de go|Ce jeu chinois a plus de positions possibles que d'atomes dans l'univers. On le croyait hors de portée des machines.|DeepMind
+ia|AlphaGo|Lee Sedol, 2016|En mars 2016, AlphaGo de DeepMind bat le champion sud-coréen Lee Sedol 4 à 1, devant des millions de spectateurs.|DeepMind, 2016
+ia|AlphaGo|Un coup inattendu|Lors de la deuxième partie, AlphaGo place une pierre loin de l'action. Les commentateurs croient à une erreur, puis comprennent qu'elle prépare la victoire.|DeepMind
+ia|AlphaGo|La victoire humaine|Lee Sedol gagne la quatrième partie grâce au coup 78, surprenant à son tour la machine.|DeepMind
+ia|AlphaGo|MuZero|En 2019, DeepMind crée un programme qui maîtrise go, échecs et jeux vidéo Atari sans même qu'on lui donne les règles.|DeepMind, 2019
+ia|AlphaFold|Le problème du repliement|Une protéine est une chaîne qui se replie en une forme précise. Prédire cette forme était un défi vieux de 50 ans.|Biologie structurale
+ia|AlphaFold|La percée de 2020|AlphaFold de DeepMind prédit la forme des protéines avec une précision proche des expériences de laboratoire.|CASP14, 2020
+ia|AlphaFold|200 millions de structures|DeepMind publie gratuitement les formes prédites de presque toutes les protéines connues.|EMBL-EBI, 2022
+ia|AlphaFold|Demis Hassabis|Ancien prodige des échecs et créateur de jeux vidéo, il fonde DeepMind en 2010. AlphaFold lui vaut le Nobel de chimie 2024 avec John Jumper.|Fondation Nobel, 2024
+ia|AlphaFold|À quoi ça sert|Connaître la forme des protéines aide à concevoir des médicaments, des vaccins ou des enzymes pour dégrader le plastique.|Biologie structurale
+ia|La reconnaissance de l'écriture|Lire l'écrit à la main|Les premiers réseaux de neurones à succès lisaient les chiffres manuscrits sur les chèques bancaires, dans les années 1990.|Y. LeCun, 1998
+ia|La reconnaissance de l'écriture|La base MNIST|70 000 images de chiffres écrits à la main ont servi pendant des décennies à tester les algorithmes d'IA.|Y. LeCun
+ia|La reconnaissance de l'écriture|L'OCR|La reconnaissance optique de caractères transforme une photo de texte en texte modifiable.|Informatique
+ia|La reconnaissance de l'écriture|Déchiffrer le passé|L'IA aide à lire des manuscrits anciens, et même des rouleaux carbonisés d'Herculanum, sans les dérouler.|Vesuvius Challenge, 2023
+ia|La reconnaissance de l'écriture|Les chèques lus par machine|Dès la fin des années 1990, une bonne part des chèques américains était lue automatiquement par le réseau de neurones de Yann LeCun.|L. von Ahn, 2008
+ia|Les deepfakes|Des vidéos truquées|Un deepfake est une vidéo ou un son modifié par IA pour faire dire ou faire à quelqu'un ce qu'il n'a jamais fait.|Informatique
+ia|Les deepfakes|Le visage échangé|Une IA apprend les traits de deux visages, puis remplace l'un par l'autre en respectant les expressions.|Informatique
+ia|Les deepfakes|Les arnaques à la voix|Quelques secondes d'enregistrement suffisent pour imiter une voix. Des escrocs se font passer pour un proche ou un patron.|Cybermalveillance.gouv.fr
+ia|Les deepfakes|Les filigranes invisibles|Pour signaler les contenus générés, des entreprises cachent dans les images une marque invisible à l'œil, détectable par logiciel.|C2PA
+ia|Les deepfakes|La loi|En France, diffuser un deepfake d'une personne sans son accord est puni depuis 2024.|Loi SREN, 2024
+ia|Les robots aspirateurs|Le plus répandu des robots|Les aspirateurs robots sont les robots autonomes les plus vendus au monde.|iRobot
+ia|Les robots aspirateurs|Cartographier la maison|Grâce à des capteurs laser ou des caméras, ils dessinent un plan des pièces et planifient leur trajet.|Robotique
+ia|Les robots aspirateurs|Éviter les obstacles|Des capteurs détectent les murs et les marches. Les plus récents reconnaissent chaussettes et câbles.|Robotique
+ia|Les robots aspirateurs|Le hasard d'abord|Les premiers modèles se déplaçaient au hasard, rebondissant sur les obstacles, mais finissaient par tout couvrir.|Robotique
+ia|Les robots aspirateurs|Vie privée|Une carte de votre logement et des images peuvent être envoyées sur des serveurs. Mieux vaut vérifier les réglages.|CNIL
+ia|Le traitement d'images|Le format JPEG|Pour réduire la taille d'une photo, le JPEG supprime des détails que l'œil remarque peu. Trop compressée, l'image se couvre de petits carrés.|Norme JPEG, 1992
+ia|Le traitement d'images|Les filtres|Un filtre transforme chaque pixel selon ses voisins. Il peut flouter, accentuer ou détecter des contours.|Informatique
+ia|Le traitement d'images|Le mode portrait|Le téléphone estime la profondeur de la scène et floute l'arrière-plan pour imiter un appareil photo professionnel.|Photographie computationnelle
+ia|Le traitement d'images|La photo de nuit|Le téléphone prend plusieurs photos en rafale et les fusionne pour réduire le bruit et éclaircir l'image.|Photographie computationnelle
+ia|Le traitement d'images|Agrandir sans flou|Des IA « devinent » les détails manquants pour agrandir une image. Le résultat est plausible, mais pas forcément réel.|Informatique
+ia|L'IA et la météo|Prévoir le temps|Les prévisions classiques résolvent des équations physiques sur des superordinateurs, pendant des heures.|Météo-France
+ia|L'IA et la météo|Des modèles qui apprennent|Des IA entraînées sur 40 ans de données météo prévoient en une minute, parfois mieux que les modèles classiques.|GraphCast, 2023
+ia|L'IA et la météo|Des trajectoires anticipées|Pour certains ouragans, les modèles d'IA ont annoncé le point d'arrivée sur les côtes plusieurs jours avant les modèles physiques.|ECMWF
+ia|L'IA et la météo|La pluie dans l'heure|L'IA prévoit la pluie à très court terme à partir des images radar, utile pour les orages soudains.|DeepMind, 2021
+ia|L'IA et la météo|Toujours la physique|Les IA météo restent entraînées sur des données produites par les modèles physiques. Les deux se complètent.|ECMWF
+ia|Les chatbots de service client|Répondre 24 h sur 24|Banques, opérateurs et sites marchands utilisent des chatbots pour répondre aux questions courantes à toute heure.|Service client
+ia|Les chatbots de service client|Les arbres de décision|Les premiers chatbots suivaient des scénarios figés : « tapez 1 pour… ». Les nouveaux comprennent des phrases libres.|Informatique
+ia|Les chatbots de service client|Quand ça déraille|En 2024, un chatbot d'une compagnie aérienne invente une règle de remboursement. Un tribunal oblige la compagnie à l'honorer.|Tribunal de Colombie-Britannique, 2024
+ia|Les chatbots de service client|Demander un humain|Beaucoup de clients préfèrent parler à une personne pour un problème complexe. Les bons services proposent ce relais.|Service client
+ia|Les chatbots de service client|Annoncer la couleur|Le règlement européen sur l'IA impose de dire à l'utilisateur qu'il parle à une machine.|AI Act, 2024
+ia|Les neurones artificiels|Inspirés du cerveau|Un neurone artificiel reçoit des nombres, les pondère, les additionne et décide s'il « s'active ».|McCulloch et Pitts, 1943
+ia|Les neurones artificiels|Le perceptron|En 1958, Frank Rosenblatt construit une machine capable d'apprendre à reconnaître des formes simples.|F. Rosenblatt, 1958
+ia|Les neurones artificiels|Les poids|Chaque connexion a un poids qui dit son importance. Apprendre, c'est ajuster ces poids petit à petit.|Informatique
+ia|Les neurones artificiels|L'hiver de l'IA|En 1969, un livre montre les limites du perceptron. Les financements chutent pendant des années.|Minsky et Papert, 1969
+ia|Les neurones artificiels|Le retour en force|Avec plus de données et de puissance de calcul, les réseaux profonds triomphent à partir de 2012.|AlexNet, 2012
+ia|L'IA et la police|La police prédictive|Des logiciels prédisent les lieux où des délits risquent d'arriver. Leur efficacité est très discutée.|Police prédictive
+ia|L'IA et la police|Le risque de biais|Si les données reflètent des contrôles plus fréquents dans certains quartiers, l'IA y enverra encore plus de patrouilles.|R. Richardson, 2019
+ia|L'IA et la police|La vidéosurveillance algorithmique|Pour les JO de Paris 2024, la France a testé des caméras qui détectent des comportements suspects.|Loi JO 2024
+ia|L'IA et la police|Des erreurs coûteuses|Plusieurs personnes ont été arrêtées par erreur parce qu'un logiciel les avait confondues avec un suspect. La plupart étaient noires.|New York Times, 2020
+ia|L'IA et la police|Encadrer|Le règlement européen sur l'IA interdit la reconnaissance faciale en temps réel dans l'espace public, sauf exceptions.|AI Act, 2024
+ia|L'IA dans l'espace|Des rovers autonomes|Sur Mars, les signaux mettent jusqu'à 20 minutes. Les rovers choisissent eux-mêmes leur chemin entre les rochers.|NASA
+ia|L'IA dans l'espace|Choisir ses cibles|Le rover Curiosity peut repérer seul des roches intéressantes et les analyser au laser.|NASA, 2016
+ia|L'IA dans l'espace|Trouver des exoplanètes|En analysant les données du télescope Kepler, une IA a découvert de nouvelles planètes passées inaperçues.|NASA et Google, 2017
+ia|L'IA dans l'espace|Classer les galaxies|Des millions d'images de galaxies sont triées par des IA, entraînées sur le travail de bénévoles.|Galaxy Zoo
+ia|L'IA dans l'espace|Éviter les collisions|L'IA aide à surveiller les débris et à manœuvrer les satellites pour éviter les accidents.|ESA

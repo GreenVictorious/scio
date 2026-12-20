@@ -1,0 +1,70 @@
+physique|La vitesse et le mouvement|Vitesse moyenne|La vitesse moyenne est la distance divisée par le temps. 100 km en 2 heures, c'est 50 km/h en moyenne, même si l'on s'est arrêté.|Programme de physique
+physique|La vitesse et le mouvement|Tout est relatif|Assis dans un train, vous êtes immobile par rapport à votre siège, mais vous filez à 300 km/h par rapport aux rails.|Galilée
+physique|La vitesse et le mouvement|L'accélération|Accélérer, c'est changer de vitesse. Une voiture qui passe de 0 à 100 km/h en 10 secondes gagne 10 km/h chaque seconde.|Programme de physique
+physique|La vitesse et le mouvement|La Terre file|À l'équateur, la rotation de la Terre nous entraîne à environ 1 670 km/h. Autour du Soleil, elle file à 107 000 km/h.|NASA
+physique|La vitesse et le mouvement|La distance de freinage|Elle augmente avec le carré de la vitesse : à 100 km/h, il faut environ quatre fois plus de distance qu'à 50 km/h.|Sécurité routière
+physique|Les leviers et les poulies|Soulever le monde|« Donnez-moi un point d'appui, et je soulèverai le monde », aurait dit Archimède à propos du levier.|Archimède
+physique|Les leviers et les poulies|Le principe du levier|Plus le bras est long, moins il faut de force. Mais on doit déplacer l'extrémité sur une plus grande distance.|Mécanique
+physique|Les leviers et les poulies|Des leviers partout|Ciseaux, brouette, pince, décapsuleur, et même nos bras : ce sont tous des leviers.|Mécanique
+physique|Les leviers et les poulies|Les poulies|Avec un système de plusieurs poulies, on peut soulever une lourde charge avec une force divisée.|Mécanique
+physique|Les leviers et les poulies|La roue et l'essieu|Le volant d'une voiture ou une poignée de porte transforment un petit effort sur un grand cercle en une forte rotation au centre.|Mécanique
+physique|L'inertie|Continuer tout droit|Un objet en mouvement continue à la même vitesse en ligne droite tant qu'aucune force ne le freine. C'est l'inertie.|I. Newton, 1687
+physique|L'inertie|Le tour de la nappe|Tirer d'un coup sec une nappe laisse la vaisselle en place : sa masse résiste au changement de mouvement.|Expérience classique
+physique|L'inertie|La ceinture de sécurité|Lors d'un choc, la voiture s'arrête mais le passager continue sur sa lancée. La ceinture l'empêche d'être projeté.|Sécurité routière
+physique|L'inertie|Dans l'espace|Sans frottement, une sonde lancée continue indéfiniment. Voyager 1 file encore à 17 km/s sans moteur.|NASA
+physique|L'inertie|Plus lourd, plus dur à bouger|Un camion est plus difficile à mettre en mouvement et à arrêter qu'un vélo : sa masse, donc son inertie, est plus grande.|Programme de physique
+physique|La flottabilité|Les ballons dirigeables|Le dirigeable flotte grâce à de l'hélium, plus léger que l'air. Des moteurs et des gouvernails lui permettent de choisir sa route.|Aéronautique
+physique|La flottabilité|Eurêka !|Selon la légende, Archimède trouve ce principe dans son bain et court nu dans les rues de Syracuse en criant « Eurêka ! ».|Vitruve
+physique|La flottabilité|Les bateaux en acier|Un navire en acier flotte car sa coque creuse déplace beaucoup d'eau. Rempli d'eau, il coule.|Programme de physique
+physique|La flottabilité|La vessie natatoire|Beaucoup de poissons ont une poche de gaz qu'ils gonflent ou dégonflent pour monter ou descendre sans nager.|Biologie
+physique|La flottabilité|L'œuf dans l'eau salée|Un œuf coule dans l'eau douce mais flotte dans l'eau très salée, plus dense.|Expérience classique
+physique|L'aérodynamique|L'angle d'attaque|En levant légèrement le nez de l'avion, le pilote incline l'aile face à l'air et augmente la force qui le soutient. Trop incliné, l'avion décroche.|Aéronautique
+physique|L'aérodynamique|La traînée|L'air freine tout ce qui avance. Cette force augmente beaucoup avec la vitesse.|Mécanique des fluides
+physique|L'aérodynamique|La forme en goutte d'eau|Les voitures et les trains rapides ont des formes allongées qui réduisent les tourbillons d'air derrière eux.|Mécanique des fluides
+physique|L'aérodynamique|Les balles de golf|Les petits creux des balles de golf créent une fine couche d'air turbulent qui réduit la traînée. Elles vont deux fois plus loin.|Mécanique des fluides
+physique|L'aérodynamique|La soufflerie|Les ingénieurs testent maquettes d'avions, de voitures ou de cyclistes dans des tunnels où l'on souffle de l'air.|ONERA
+physique|Les aimants au quotidien|Le frigo et les aimants|Les aimants collent au frigo car sa porte contient de l'acier, attiré par le magnétisme.|Physique
+physique|Les aimants au quotidien|Les haut-parleurs|Un courant variable dans une bobine, placée près d'un aimant, fait vibrer une membrane qui produit le son.|Électromagnétisme
+physique|Les aimants au quotidien|Les moteurs électriques|Les forces entre des aimants et des bobines parcourues de courant font tourner l'axe du moteur.|Électromagnétisme
+physique|Les aimants au quotidien|Les disques durs|Les données y sont stockées sous forme de minuscules zones aimantées dans un sens ou dans l'autre.|Informatique
+physique|Les aimants au quotidien|Les plaques à induction|Un champ magnétique variable crée des courants dans le fond métallique de la casserole, qui chauffe directement. La plaque, elle, reste presque froide.|Électromagnétisme
+physique|La lumière invisible|Plus que l'arc-en-ciel|La lumière visible n'est qu'une petite partie du spectre. Il existe des « lumières » que nos yeux ne voient pas.|Optique
+physique|La lumière invisible|L'infrarouge|Découvert par William Herschel en 1800 avec un thermomètre placé après le rouge. Les caméras thermiques le captent.|W. Herschel, 1800
+physique|La lumière invisible|L'ultraviolet|Il bronze et brûle la peau. Les abeilles, elles, le voient et repèrent des motifs cachés sur les fleurs.|Biologie et optique
+physique|La lumière invisible|Les micro-ondes|Ces ondes, plus courtes que la radio, agitent les molécules d'eau des aliments. Cette agitation produit la chaleur.|Électromagnétisme
+physique|La lumière invisible|Les ondes radio|Ce sont aussi des ondes lumineuses, mais très longues. Elles transportent la radio, le wifi et les signaux des téléphones.|Électromagnétisme
+physique|Les piles et batteries|Stocker l'électricité|Une batterie stocke l'énergie sous forme chimique et la libère sous forme de courant électrique.|Électrochimie
+physique|Les piles et batteries|Le lithium-ion|Inventée dans les années 1980-1990, la batterie lithium-ion équipe téléphones et voitures. Ses inventeurs ont eu le Nobel en 2019.|Fondation Nobel, 2019
+physique|Les piles et batteries|Pourquoi elles s'usent|À chaque recharge, de petites réactions parasites abîment la batterie. Elle perd peu à peu de sa capacité.|Électrochimie
+physique|Les piles et batteries|Le froid et les batteries|Par grand froid, les réactions chimiques ralentissent : un téléphone peut s'éteindre même chargé.|Électrochimie
+physique|Les piles et batteries|Ne pas les jeter|Les piles contiennent des métaux polluants. En France, on les dépose dans des points de collecte pour les recycler.|ADEME
+physique|La température|Ce que mesure un thermomètre|La température mesure l'agitation des atomes. Plus ils bougent vite, plus c'est chaud.|Thermodynamique
+physique|La température|Celsius et Fahrenheit|En Celsius, l'eau gèle à 0 et bout à 100. En Fahrenheit, utilisé aux États-Unis, c'est 32 et 212.|Métrologie
+physique|La température|Les records de température|Sur Terre, on a mesuré 56,7 °C dans la Vallée de la Mort et −89,2 °C à la station Vostok, en Antarctique.|OMM
+physique|La température|Le refroidissement par le vent|À 0 °C, un vent de 40 km/h donne une sensation proche de −7 °C : il emporte la couche d'air tiède autour de la peau.|Météo-France
+physique|La température|Le thermomètre de Galilée|Des boules de densités différentes montent ou descendent dans un liquide selon la température.|Histoire des sciences
+physique|Les phénomènes météo|Pourquoi il pleut|L'air chaud monte, se refroidit, et sa vapeur se condense en gouttelettes qui forment les nuages, puis la pluie.|Météo-France
+physique|Les phénomènes météo|La grêle|Dans les gros orages, les gouttes sont emportées très haut, gèlent, retombent et remontent plusieurs fois, grossissant à chaque passage.|Météo-France
+physique|Les phénomènes météo|Les tornades|Ces tourbillons violents naissent sous certains orages. Les vents y dépassent parfois 400 km/h.|NOAA
+physique|Les phénomènes météo|Le brouillard|C'est un nuage posé au sol. Il se forme quand l'air humide se refroidit près du sol, souvent les nuits claires d'automne.|Météo-France
+physique|Les phénomènes météo|Les nuages lenticulaires|Au-dessus des montagnes, l'air forme des vagues. À leur sommet naissent des nuages lisses en forme de soucoupe, souvent pris pour des OVNI.|Météo-France
+physique|La physique du sport|Le saut en hauteur|En sautant en Fosbury, dos à la barre, le corps passe au-dessus alors que son centre de gravité passe en dessous.|Biomécanique
+physique|La physique du sport|L'effet du ballon|Un ballon qui tourne sur lui-même dévie sa trajectoire : c'est l'effet Magnus, utilisé pour les coups francs.|Mécanique des fluides
+physique|La physique du sport|Le départ du sprint|Les starting-blocks permettent au sprinteur de pousser vers l'arrière. Le sol le pousse en retour vers l'avant : c'est l'action-réaction.|Biomécanique
+physique|La physique du sport|Les combinaisons de natation|En 2008-2009, des combinaisons en polyuréthane réduisaient tant le frottement qu'elles ont été interdites.|FINA, 2010
+physique|La physique du sport|Le vélo en altitude|Les records de l'heure se tentent souvent en altitude, où l'air plus léger freine moins le cycliste.|Biomécanique
+physique|Les cristaux|Des atomes en ordre|Dans un cristal, les atomes sont rangés selon un motif qui se répète régulièrement dans les trois dimensions.|Cristallographie
+physique|Les cristaux|Le sel de cuisine|Les grains de sel sont de petits cubes : les atomes de sodium et de chlore s'alternent dans les trois directions, comme un damier en relief.|Cristallographie
+physique|Les cristaux|Le quartz des montres|Un cristal de quartz vibre exactement 32 768 fois par seconde sous une tension électrique. Les montres comptent ces vibrations.|Horlogerie
+physique|Les cristaux|Le diamant et le graphite|Tous deux sont faits uniquement de carbone. L'arrangement des atomes rend l'un très dur et l'autre friable.|Chimie
+physique|Les cristaux|La grotte de Naica|Au Mexique, une grotte contient des cristaux de gypse de plus de 10 mètres, formés en 500 000 ans.|J. M. García-Ruiz, 2007
+physique|Énergie et puissance|Joule et watt|L'énergie se mesure en joules. La puissance, en watts, dit à quelle vitesse on la consomme ou la produit.|Système international
+physique|Énergie et puissance|Le kilowattheure|Votre facture compte en kWh : un appareil de 1 000 watts qui fonctionne une heure consomme 1 kWh.|EDF
+physique|Énergie et puissance|Les calories des aliments|Une calorie alimentaire vaut environ 4 200 joules. Une barre chocolatée contient assez d'énergie pour soulever une voiture de plusieurs mètres.|Nutrition et physique
+physique|Énergie et puissance|Le cheval-vapeur|James Watt a inventé cette unité pour vendre ses machines à vapeur, en les comparant à des chevaux.|J. Watt
+physique|Énergie et puissance|L'énergie d'un humain|Un cycliste entraîné produit environ 250 watts pendant une heure, assez pour allumer quelques ampoules.|Biomécanique
+physique|Le pendule|Un balancement régulier|Galilée remarque qu'un lustre de la cathédrale de Pise met toujours le même temps à osciller, quelle que soit l'amplitude.|Galilée
+physique|Le pendule|La longueur compte|Le temps d'une oscillation dépend de la longueur du fil, pas du poids. Un pendule de 1 m bat environ la seconde.|Mécanique
+physique|Le pendule|Les horloges à balancier|En 1656, Huygens construit la première horloge à pendule. Elle ne se trompe plus que de quelques secondes par jour.|C. Huygens, 1656
+physique|Le pendule|Le pendule de Foucault|En 1851, au Panthéon, Foucault suspend un pendule de 67 m. Son plan d'oscillation tourne : preuve que la Terre tourne.|L. Foucault, 1851
+physique|Le pendule|La balançoire|Pour aller plus haut sur une balançoire, on plie et tend les jambes au bon rythme : c'est la résonance.|Mécanique

@@ -1,0 +1,70 @@
+psycho|La peur|Une alarme utile|La peur prépare le corps à fuir ou à combattre : le cœur s'accélère, les muscles se tendent, l'attention se resserre.|W. Cannon, 1915
+psycho|La peur|L'amygdale|Cette petite zone du cerveau en forme d'amande détecte les dangers très vite, avant même qu'on en ait conscience.|J. LeDoux, 1996
+psycho|La peur|Se figer|Face à un danger, on peut aussi se figer, comme certains animaux qui font le mort. Ce n'est pas un choix conscient.|Psychologie de l'urgence
+psycho|La peur|Aimer avoir peur|Films d'horreur, montagnes russes : on peut apprécier la peur quand on sait qu'on est en sécurité.|M. Clasen, 2021
+psycho|La peur|Apprivoiser ses peurs|S'exposer progressivement à ce qui fait peur, dans de bonnes conditions, aide le cerveau à réduire l'alarme.|Thérapies comportementales
+psycho|La tristesse|À quoi sert d'être triste|La tristesse ralentit, pousse à réfléchir et attire le soutien des proches. Elle aide à accepter une perte.|Psychologie des émotions
+psycho|La tristesse|Pleurer soulage|Les larmes émotionnelles signalent aux autres qu'on a besoin d'aide, et beaucoup se sentent mieux après avoir pleuré.|A. Vingerhoets, 2013
+psycho|La tristesse|Tristesse ou dépression ?|La tristesse passe. La dépression dure des semaines, enlève le plaisir et l'énergie, et mérite d'être soignée.|OMS
+psycho|La tristesse|Vice-versa|Le film de Pixar montre que la tristesse a un rôle : elle permet à l'héroïne d'exprimer son besoin de réconfort.|D. Keltner, conseiller du film
+psycho|La tristesse|Les chansons tristes|Écouter une chanson triste peut faire du bien : on se sent compris, et l'émotion est vécue sans danger.|Psychologie de la musique
+psycho|La joie|Une émotion qui ouvre|La joie élargit l'attention et donne envie d'explorer, de jouer et de créer des liens.|B. Fredrickson, 2001
+psycho|La joie|Le sourire de Duchenne|Un vrai sourire plisse les yeux. Un sourire poli ne fait bouger que la bouche.|G. Duchenne, 1862
+psycho|La joie|Le rire communicatif|Voir quelqu'un rire ou sourire nous pousse souvent à en faire autant, presque sans le vouloir.|Psychologie sociale
+psycho|La joie|Savourer|Prendre le temps de remarquer un bon moment et d'y repenser prolonge la joie qu'il procure.|F. Bryant, 2007
+psycho|La joie|Les petites choses|Les petits plaisirs fréquents contribuent davantage au bien-être que les grands événements rares.|E. Diener, 1991
+psycho|Le dégoût|Protéger le corps|Le dégoût nous éloigne de ce qui pourrait nous rendre malades : aliments avariés, déchets, parasites.|P. Rozin
+psycho|Le dégoût|La grimace universelle|Nez plissé, lèvre supérieure relevée : l'expression du dégoût est reconnue dans de nombreuses cultures.|P. Ekman
+psycho|Le dégoût|Il s'apprend|Les jeunes enfants mettent tout à la bouche. Le dégoût se développe vers 3 ou 4 ans, en observant les adultes.|P. Rozin
+psycho|Le dégoût|Le dégoût moral|On dit qu'une injustice nous « dégoûte ». Le même sentiment s'étend aux comportements jugés immoraux.|J. Haidt
+psycho|Le dégoût|Insectes au menu|Ce qui dégoûte dépend de la culture : les insectes sont un mets apprécié dans une grande partie du monde.|FAO, 2013
+psycho|La surprise|L'émotion la plus brève|La surprise dure à peine une seconde. Elle se transforme vite en joie, en peur ou en curiosité.|P. Ekman
+psycho|La surprise|Les yeux grands ouverts|En ouvrant grand les yeux, on élargit le champ de vision pour mieux comprendre ce qui arrive.|Psychologie des émotions
+psycho|La surprise|Le cerveau prédit|Le cerveau anticipe en permanence. La surprise survient quand la réalité ne correspond pas à sa prédiction.|Codage prédictif
+psycho|La surprise|Mieux retenir|On se souvient mieux de ce qui nous a surpris. La surprise attire l'attention sur l'information nouvelle.|Neurosciences
+psycho|La surprise|Les bébés aussi|Les nourrissons regardent plus longtemps une scène « impossible », signe qu'ils s'attendaient à autre chose.|R. Baillargeon
+psycho|La gratitude|Dire merci|La gratitude est le sentiment d'avoir reçu quelque chose de bon. Elle renforce les liens entre les personnes.|R. Emmons
+psycho|La gratitude|Le journal de gratitude|Noter chaque semaine trois choses pour lesquelles on est reconnaissant améliore un peu le moral.|Emmons et McCullough, 2003
+psycho|La gratitude|La lettre|Écrire et lire une lettre de remerciement à quelqu'un procure un bien-être qui dure plusieurs semaines.|M. Seligman, 2005
+psycho|La gratitude|Un cercle vertueux|Les personnes remerciées sont plus enclines à aider de nouveau. La gratitude encourage l'entraide.|Grant et Gino, 2010
+psycho|La gratitude|Pas une obligation|Forcer la gratitude face à une vraie souffrance peut être blessant. Elle ne remplace pas l'écoute.|Psychologie positive
+psycho|L'altruisme|Aider sans rien attendre|L'altruisme, c'est agir pour le bien d'autrui, parfois à ses propres dépens.|A. Comte, inventeur du mot
+psycho|L'altruisme|Les bébés aident|Dès 18 mois, des enfants ramassent spontanément un objet tombé pour un adulte qui ne peut pas l'attraper.|Warneken et Tomasello, 2006
+psycho|L'altruisme|L'expérience des billets|Des chercheurs remettent 5 ou 20 dollars à des passants. Ceux qui doivent les dépenser pour quelqu'un d'autre finissent la journée plus heureux.|E. Dunn, 2008
+psycho|L'altruisme|Kitty Genovese|Le meurtre de cette jeune femme à New York en 1964, avec des témoins passifs selon la presse, a lancé les recherches sur l'aide en urgence. Le récit était en partie exagéré.|New York Times, 1964 et 2016
+psycho|L'altruisme|Désigner quelqu'un|En cas d'urgence, s'adresser directement à une personne précise, « vous, en bleu, appelez le 15 », augmente les chances d'aide.|Croix-Rouge
+psycho|La curiosité|L'envie de savoir|La curiosité nous pousse à combler un manque d'information. Elle active les circuits de la récompense dans le cerveau.|M. Gruber, 2014
+psycho|La curiosité|Le fossé d'information|Savoir qu'on ignore quelque chose de précis donne très envie de le découvrir. Les séries jouent là-dessus.|G. Loewenstein, 1994
+psycho|La curiosité|Mieux apprendre|Quand on est curieux, on retient mieux, même les informations sans rapport présentées au même moment.|M. Gruber, 2014
+psycho|La curiosité|Les questions des enfants|Entre 2 et 5 ans, un enfant poserait des dizaines de milliers de questions, surtout des « pourquoi ».|M. Chouinard, 2007
+psycho|La curiosité|La curiosité morbide|On ralentit devant un accident par curiosité pour ce qui nous menace : comprendre le danger aide à l'éviter.|C. Scrivner
+psycho|L'humeur|Humeur ou émotion|Une émotion est brève et a une cause précise. L'humeur dure plus longtemps et colore tout sans raison claire.|Psychologie des émotions
+psycho|L'humeur|Le rôle du sommeil|Une mauvaise nuit rend plus irritable et plus sensible aux événements négatifs le lendemain.|M. Walker
+psycho|L'humeur|L'effet de la lumière|En hiver, le manque de lumière peut provoquer une baisse d'humeur saisonnière. La luminothérapie aide.|Inserm
+psycho|L'humeur|Bouger pour aller mieux|Une marche de 20 minutes suffit souvent à améliorer l'humeur.|Psychologie du sport
+psycho|L'humeur|Avoir faim et grogner|La faim peut rendre irritable. En anglais, on a même inventé un mot : « hangry ».|Psychologie de l'alimentation
+psycho|Le regard des autres|Tout le monde ne nous regarde pas|On croit que les autres remarquent nos maladresses bien plus qu'ils ne le font. Chacun est surtout occupé par lui-même.|T. Gilovich, 2000
+psycho|Le regard des autres|Le t-shirt gênant|Des étudiants portant un t-shirt embarrassant pensaient que la moitié des gens l'avaient vu. En réalité, un quart environ.|T. Gilovich, 2000
+psycho|Le regard des autres|Être observé|On travaille ou se comporte différemment quand on se sait regardé. Même une image d'yeux rend plus honnête.|M. Bateson, 2006
+psycho|Le regard des autres|Le miroir des réseaux|Sur les réseaux, on voit surtout les vacances et les réussites des autres. Se comparer à ces vitrines retouchées peut faire baisser le moral.|Psychologie sociale
+psycho|Le regard des autres|L'illusion de transparence|On pense que notre stress ou nos mensonges se voient. En général, les autres le remarquent beaucoup moins.|T. Gilovich, 1998
+psycho|La confiance|Faire confiance|Faire confiance, c'est accepter d'être vulnérable en pariant sur la bonne foi de l'autre.|Psychologie sociale
+psycho|La confiance|Elle se gagne lentement|La confiance se construit par petites étapes, mais une seule trahison peut la détruire.|P. Slovic, 1993
+psycho|La confiance|Le jeu de la confiance|Dans une expérience, on donne de l'argent à un inconnu qui peut le rendre multiplié ou le garder. La plupart en rendent une partie.|Berg et al., 1995
+psycho|La confiance|L'ocytocine|Cette hormone libérée lors des contacts affectueux favoriserait la confiance, mais son effet est plus nuancé qu'on ne le croyait.|Neurosciences
+psycho|La confiance|Les sociétés de confiance|Dans les pays où l'on fait confiance aux inconnus, comme au Danemark, l'économie et la démocratie fonctionnent mieux.|Y. Algan et P. Cahuc
+psycho|Le pardon|Pardonner n'est pas oublier|Pardonner, c'est renoncer à la rancune, sans forcément excuser l'acte ni se réconcilier.|R. Enright
+psycho|Le pardon|Un bienfait pour soi|Ruminer une offense entretient le stress. Pardonner aide souvent celui qui pardonne.|E. Worthington
+psycho|Le pardon|De bonnes excuses|Des excuses efficaces reconnaissent la faute, expriment un regret et proposent de réparer.|R. Lewicki, 2016
+psycho|Le pardon|Commissions vérité|En Afrique du Sud, après l'apartheid, une commission a recueilli aveux et témoignages pour favoriser la réconciliation.|Commission vérité et réconciliation
+psycho|Le pardon|Le temps nécessaire|On ne peut pas forcer le pardon. Il vient souvent après avoir reconnu et exprimé sa colère.|R. Enright
+psycho|Les rituels|Des gestes répétés|Un rituel est une suite de gestes fixée, souvent chargée de sens : un anniversaire, un mariage, une prière.|Anthropologie
+psycho|Les rituels|Calmer l'anxiété|Les rituels donnent un sentiment de contrôle. Les sportifs en ont souvent avant une compétition.|F. Gino et M. Norton, 2013
+psycho|Les rituels|Mieux savourer|Dans une expérience, ceux qui faisaient un petit rituel avant de manger du chocolat l'appréciaient davantage.|K. Vohs, 2013
+psycho|Les rituels|Les adieux|Les funérailles aident les proches à accepter la perte, à se rassembler et à partager leur peine.|Anthropologie
+psycho|Les rituels|Les rituels de famille|Repas du dimanche, histoire du soir : ces moments répétés rassurent les enfants et créent des souvenirs.|Psychologie de l'enfant
+psycho|L'espoir|Croire en l'avenir|L'espoir combine un but, l'idée qu'on peut l'atteindre, et des chemins pour y arriver.|C. R. Snyder, 1991
+psycho|L'espoir|Optimisme réaliste|Les optimistes s'en sortent mieux face aux difficultés, à condition de ne pas ignorer les obstacles.|M. Seligman
+psycho|L'espoir|Le paradoxe de Stockdale|Prisonnier au Vietnam, l'amiral Stockdale tint bon en gardant la foi en l'issue, tout en affrontant la dure réalité.|J. Collins, 2001
+psycho|L'espoir|Imaginer les obstacles|Visualiser son but puis les obstacles, et prévoir comment réagir, aide plus que rêver seulement du succès.|G. Oettingen, méthode WOOP
+psycho|L'espoir|L'impuissance apprise|Après des échecs répétés, on peut cesser d'essayer, même quand la situation devient favorable.|M. Seligman, 1967

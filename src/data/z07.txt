@@ -1,0 +1,70 @@
+jdr|La session zéro|Avant de jouer|La session zéro est une première rencontre sans aventure, pour décider ensemble du ton, du cadre et des attentes de chacun.|Pratique du jeu de rôle
+jdr|La session zéro|Créer les personnages ensemble|Construire les héros autour de la table permet de tisser des liens entre eux et d'éviter un groupe incohérent.|Pratique du jeu de rôle
+jdr|La session zéro|Les règles de la table|On s'accorde sur des règles de vie : ponctualité, téléphones, fréquence des séances, et qui apporte à grignoter.|Pratique du jeu de rôle
+jdr|La session zéro|Le ton de la campagne|Épique, sombre, humoristique ? Mieux vaut le savoir avant qu'un joueur arrive avec un clown dans une campagne d'horreur.|Pratique du jeu de rôle
+jdr|La session zéro|Ce qu'on ne veut pas jouer|C'est le moment où chacun dit ce qu'il ne veut pas voir en jeu, pour que tout le monde passe un bon moment.|Pratique du jeu de rôle
+jdr|Les récompenses|Pourquoi récompenser|Trésors, objets, points d'expérience : les récompenses donnent aux joueurs un sentiment de progression.|Conception de jeux
+jdr|Les récompenses|Les points d'expérience|Dans beaucoup de jeux, vaincre des ennemis ou réussir des missions rapporte de l'expérience pour monter en niveau.|Conception de jeux
+jdr|Les récompenses|Récompenser le jeu de rôle|Certains meneurs donnent un bonus quand un joueur interprète bien son personnage, même s'il échoue.|Pratique du jeu de rôle
+jdr|Les récompenses|Les récompenses narratives|Un titre, un allié, une réputation, une maison : tout n'est pas une question d'or ou d'épée.|Pratique du jeu de rôle
+jdr|Les récompenses|Éviter l'inflation|Trop de trésors rendent les personnages riches et invincibles. Le meneur doit doser.|Pratique du jeu de rôle
+jdr|Les méchants|Un bon antagoniste|Un méchant marquant a ses propres buts et motivations. Il agit même quand les héros ne sont pas là.|Écriture de scénario
+jdr|Les méchants|Le méchant qui a raison|Les antagonistes les plus troublants ont des arguments convaincants. Les joueurs hésitent à les combattre.|Écriture de scénario
+jdr|Les méchants|Le présenter tôt|Faire croiser le méchant dès le début, parfois sans savoir qui il est, rend la confrontation finale plus forte.|Écriture de scénario
+jdr|Les méchants|Les lieutenants|Avant d'affronter le grand méchant, les héros battent ses sbires. Chaque victoire révèle un peu de son plan.|Écriture de scénario
+jdr|Les méchants|Quand il s'échappe|Un méchant qui survit à une défaite et revient plus tard crée une rivalité mémorable.|Pratique du jeu de rôle
+jdr|Les tavernes|Le cliché de départ|« Vous vous rencontrez dans une taverne » : ce début est si classique qu'il fait sourire tous les rôlistes.|Culture rôliste
+jdr|Les tavernes|Un lieu vivant|Un tavernier bavard, un barde, des clients louches : la taverne est idéale pour glaner rumeurs et missions.|Pratique du jeu de rôle
+jdr|Les tavernes|Le tableau des quêtes|Beaucoup de jeux affichent dans les auberges des annonces de missions : monstres à chasser, caravanes à escorter.|Culture rôliste
+jdr|Les tavernes|Les bagarres|Une chaise qui vole, une chope renversée : la bagarre de taverne est une scène de combat légère et drôle.|Culture rôliste
+jdr|Les tavernes|Donner un nom|« Le Poney fringant », « Le Dragon vert » : un nom original rend une auberge mémorable.|Pratique du jeu de rôle
+jdr|Le temps dans le jeu|Temps réel et temps de jeu|Un combat de quelques secondes peut durer une heure autour de la table, et un voyage d'un mois, une phrase.|Pratique du jeu de rôle
+jdr|Le temps dans le jeu|Les tours de combat|Le combat est découpé en tours de quelques secondes, où chacun agit à son tour.|Mécaniques de jeu
+jdr|Le temps dans le jeu|Le compte à rebours|Fixer une limite de temps, « le rituel s'achève à minuit », crée de la tension et force à choisir.|Pratique du jeu de rôle
+jdr|Le temps dans le jeu|Les ellipses|Sauter les moments sans intérêt garde le rythme : « trois jours plus tard, vous arrivez à la capitale ».|Pratique du jeu de rôle
+jdr|Le temps dans le jeu|Le calendrier du monde|Saisons, fêtes et phases de lune donnent de la profondeur au monde et des idées d'aventures.|Construction de monde
+jdr|Les religions inventées|Des dieux pour le monde|Un panthéon imaginaire donne aux personnages des croyances, des temples et des conflits.|Construction de monde
+jdr|Les religions inventées|Les domaines divins|Chaque dieu règne sur un domaine : la guerre, la mer, la mort, la ruse. Les prêtres en tirent leurs pouvoirs.|Construction de monde
+jdr|Les religions inventées|Les hérésies|Des sectes dissidentes, des prophètes illuminés : les conflits religieux sont une source d'intrigues.|Construction de monde
+jdr|Les religions inventées|Les dieux sont-ils réels ?|Dans certains univers, les dieux interviennent vraiment. Dans d'autres, personne ne sait s'ils existent.|Construction de monde
+jdr|Les religions inventées|Les rites du quotidien|Une prière avant le repas, un talisman, un juron au nom d'un dieu : ces détails rendent la foi vivante.|Construction de monde
+jdr|Les héros ordinaires|Pas tous des élus|Certains jeux font jouer des gens ordinaires : paysans, employés, enfants. Leur fragilité rend l'aventure intense.|Genres du jeu de rôle
+jdr|Les héros ordinaires|Le niveau 1|Débuter avec un personnage faible permet de savourer sa progression, du rat d'égout au dragon.|Culture rôliste
+jdr|Les héros ordinaires|Tales from the Loop|Dans ce jeu suédois, on incarne des enfants des années 1980 enquêtant sur des mystères scientifiques.|Fria Ligan, 2017
+jdr|Les héros ordinaires|Des investigateurs fragiles|Dans les jeux d'horreur inspirés de Lovecraft, on joue des bibliothécaires ou des journalistes. Face à l'inconnu, ils perdent souvent la raison.|Chaosium, 1981
+jdr|Les héros ordinaires|Héroïsme du quotidien|Sauver un village, protéger un ami : les petites victoires peuvent être aussi émouvantes que sauver le monde.|Pratique du jeu de rôle
+jdr|Les intrigues politiques|Le jeu des trônes|Complots, alliances et trahisons : les intrigues de cour se jouent plus avec la parole qu'avec l'épée.|Genres du jeu de rôle
+jdr|Les intrigues politiques|Vampire : la Mascarade|Dans ce jeu de 1991, des clans de vampires se disputent secrètement le pouvoir dans les villes modernes.|White Wolf, 1991
+jdr|Les intrigues politiques|Des objectifs secrets|Donner à chaque joueur un objectif caché crée de la méfiance et des retournements inattendus.|Pratique du jeu de rôle
+jdr|Les intrigues politiques|Une carte des relations|Le meneur gagne à noter qui aime, déteste ou doit quelque chose à qui. Le réseau évolue au fil du jeu.|Pratique du jeu de rôle
+jdr|Les intrigues politiques|Une parole qui engage|Dans une intrigue politique, chaque promesse compte. Une parole oubliée peut ressurgir des mois plus tard.|Pratique du jeu de rôle
+jdr|Les jeux de rôle japonais|Une scène à part|Le Japon a développé ses propres jeux de rôle sur table, comme Sword World ou Double Cross.|Histoire du jeu de rôle
+jdr|Les jeux de rôle japonais|Les replays|Au Japon, on publie des comptes rendus de parties sous forme de romans, les « replays ». Certains sont des best-sellers.|Culture japonaise
+jdr|Les jeux de rôle japonais|Lodoss|La saga « Record of Lodoss War » est née de comptes rendus de parties de Donjons et Dragons dans un magazine.|R. Mizuno, 1988
+jdr|Les jeux de rôle japonais|Le jeu vidéo d'abord|Au Japon, les jeux de rôle vidéo, comme Dragon Quest, étaient connus avant le jeu sur table.|Histoire du jeu vidéo
+jdr|Les jeux de rôle japonais|Les parties courtes|Beaucoup de jeux japonais sont conçus pour des scénarios bouclés en une soirée.|Histoire du jeu de rôle
+jdr|Les jeux de rôle et le cinéma|Les films de rôlistes|« Donjons et Dragons : l'honneur des voleurs », sorti en 2023, a été salué pour son humour fidèle à l'esprit du jeu.|Paramount, 2023
+jdr|Les jeux de rôle et le cinéma|Stranger Things|La série met en scène des enfants qui jouent à Donjons et Dragons et nomment les monstres d'après le jeu.|Netflix, 2016
+jdr|Les jeux de rôle et le cinéma|Une mauvaise réputation|Dans les années 1980, des médias américains accusaient le jeu de rôle de pousser au satanisme. Aucune enquête n'a jamais confirmé ces accusations.|Histoire du jeu de rôle
+jdr|Les jeux de rôle et le cinéma|Le jeu filmé|Des émissions comme « Critical Role » montrent des parties entières jouées par des comédiens, suivies par des millions de gens.|Critical Role
+jdr|Les jeux de rôle et le cinéma|S'inspirer de l'écran|Le découpage en scènes, les cliffhangers et les flashbacks du cinéma enrichissent la narration à la table.|Pratique du jeu de rôle
+jdr|Les jeux de rôle et le jeu vidéo|Une filiation directe|Les premiers jeux vidéo de rôle, comme Ultima ou Wizardry, reprennent caractéristiques, niveaux et donjons du jeu sur table.|Histoire du jeu vidéo
+jdr|Les jeux de rôle et le jeu vidéo|Baldur's Gate|Cette série adapte fidèlement les règles de Donjons et Dragons. Le troisième volet, en 2023, a été un énorme succès.|Larian Studios, 2023
+jdr|Les jeux de rôle et le jeu vidéo|Ce que l'ordinateur ne fait pas|Un meneur humain peut improviser et réagir à n'importe quelle idée. Un jeu vidéo, lui, est limité à ce qui a été programmé.|Pratique du jeu de rôle
+jdr|Les jeux de rôle et le jeu vidéo|Les MMORPG|World of Warcraft a réuni plus de 10 millions de joueurs dans un même monde. On y forme des guildes comme des groupes d'aventuriers.|Blizzard
+jdr|Les jeux de rôle et le jeu vidéo|Les outils numériques|Tables virtuelles, fiches en ligne, dés numériques : l'informatique aide aujourd'hui les rôlistes.|Pratique du jeu de rôle
+jdr|Les épreuves de compétences|Le test classique|On lance un dé, on ajoute sa compétence et on compare à une difficulté. Au-dessus, c'est réussi.|Mécaniques de jeu
+jdr|Les épreuves de compétences|Fixer la difficulté|Escalader un mur lisse sous la pluie est plus dur qu'une échelle. Le meneur ajuste le seuil.|Mécaniques de jeu
+jdr|Les épreuves de compétences|Ne pas tout faire lancer|Si l'échec n'a pas d'intérêt, inutile de jeter les dés : le personnage réussit, et l'histoire avance.|Pratique du jeu de rôle
+jdr|Les épreuves de compétences|Réussir avec un coût|Certains jeux proposent de réussir en payant un prix : on ouvre la porte, mais l'alarme se déclenche.|Mécaniques de jeu
+jdr|Les épreuves de compétences|Les tests collectifs|Pour une infiltration de groupe, on peut compter les réussites de tous. Le plus doué aide les autres.|Mécaniques de jeu
+jdr|Les quêtes secondaires|Hors des sentiers|Les quêtes secondaires sont des missions facultatives qui enrichissent le monde et les personnages.|Pratique du jeu de rôle
+jdr|Les quêtes secondaires|Liées au passé|Une quête liée au passé d'un personnage, comme retrouver une sœur disparue, implique fortement le joueur.|Pratique du jeu de rôle
+jdr|Les quêtes secondaires|Révéler le monde|Une simple livraison peut faire découvrir une région, ses habitants et ses secrets.|Pratique du jeu de rôle
+jdr|Les quêtes secondaires|Le fil caché|Une quête secondaire peut se révéler liée à l'intrigue principale, à la grande surprise des joueurs.|Écriture de scénario
+jdr|Les quêtes secondaires|Ne pas trop en mettre|Trop de quêtes annexes diluent l'histoire principale. Les joueurs oublient ce qu'ils cherchaient.|Pratique du jeu de rôle
+jdr|Les familiers et compagnons|Un allié fidèle|Chat de sorcière, loup de rôdeur, cheval de paladin : les compagnons animaux ajoutent de la tendresse et de l'aide.|Culture rôliste
+jdr|Les familiers et compagnons|Le familier du magicien|Lié magiquement à son maître, il peut espionner pour lui et partager ses sens.|Culture rôliste
+jdr|Les familiers et compagnons|Les compagnons humains|Écuyer, guide ou mercenaire : ces personnages non joueurs ont leur propre caractère et parfois leurs propres buts.|Pratique du jeu de rôle
+jdr|Les familiers et compagnons|Donner une personnalité|Un compagnon gourmand, peureux ou têtu devient vite la mascotte du groupe.|Pratique du jeu de rôle
+jdr|Les familiers et compagnons|Le drame du compagnon|La perte d'un compagnon aimé peut être l'un des moments les plus forts d'une campagne. À utiliser avec soin.|Pratique du jeu de rôle

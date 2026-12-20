@@ -1,0 +1,70 @@
+art|Léonard de Vinci|Le génie universel|Peintre, ingénieur, anatomiste, inventeur : Léonard de Vinci (1452-1519) incarne l'esprit curieux de la Renaissance.|Histoire de l'art
+art|Léonard de Vinci|La Joconde volée|En 1911, un vitrier italien dérobe la Joconde au Louvre. Elle est retrouvée deux ans plus tard à Florence, et devient le tableau le plus célèbre du monde.|Musée du Louvre
+art|Léonard de Vinci|La Cène|Peinte sur un mur de Milan, elle a commencé à s'abîmer du vivant de Léonard, car il avait testé une technique expérimentale.|Santa Maria delle Grazie
+art|Léonard de Vinci|Les carnets|Il a rempli des milliers de pages de dessins d'oiseaux, de machines volantes et de corps humains, écrites à l'envers, en miroir.|Codex de Léonard
+art|Léonard de Vinci|La fin en France|Invité par François Ier, Léonard passe ses dernières années au Clos Lucé, près d'Amboise, avec la Joconde dans ses bagages.|Château du Clos Lucé
+art|Monet|Le père de l'impressionnisme|Son tableau « Impression, soleil levant », exposé en 1874, donne son nom au mouvement, d'abord par moquerie.|Musée Marmottan Monet
+art|Monet|Saint-Lazare|En 1877, Monet installe son chevalet dans la gare Saint-Lazare et peint fumées et locomotives : la modernité entre dans l'art.|Musée d'Orsay
+art|Monet|Le jardin de Giverny|Il crée à Giverny un jardin d'eau avec un pont japonais et des nymphéas, qu'il peint pendant près de 30 ans.|Fondation Claude Monet
+art|Monet|Les Nymphéas de l'Orangerie|Huit immenses toiles, offertes à la France après la Grande Guerre, enveloppent les visiteurs dans deux salles ovales.|Musée de l'Orangerie
+art|Monet|Une vue qui baisse|Atteint de cataracte, Monet voit les couleurs virer au rouge et au brun. Ses dernières toiles deviennent presque abstraites.|Histoire de l'art
+art|Picasso|Un artiste précoce|Né en 1881 à Malaga, Picasso dessine comme un adulte dès l'enfance. Son père, professeur de dessin, lui confie ses pinceaux.|Musée Picasso
+art|Picasso|Les périodes bleue et rose|Jeune, à Paris, il peint la misère en camaïeux de bleu, puis les saltimbanques dans des tons roses.|Musée Picasso
+art|Picasso|La rupture de 1907|Cinq femmes aux corps anguleux et aux visages inspirés de masques : ce grand tableau déroute même les amis de Picasso. Le cubisme en sortira.|MoMA
+art|Picasso|Picasso céramiste|Après la guerre, à Vallauris, Picasso se passionne pour la céramique et réalise des milliers de pièces : plats, vases, chouettes.|Musée Picasso
+art|Picasso|Un travailleur infatigable|On estime qu'il a produit des dizaines de milliers d'œuvres : peintures, sculptures, céramiques, gravures.|Musée Picasso
+art|Matisse|La joie de la couleur|Henri Matisse veut un art « d'équilibre, de pureté et de tranquillité ». Il pose des couleurs vives en grands aplats.|Musée Matisse
+art|Matisse|La Danse|Cinq figures rouges dansent en ronde sur un fond bleu et vert. Trois couleurs suffisent à exprimer l'élan.|Musée de l'Ermitage
+art|Matisse|Dessiner avec des ciseaux|Malade et en fauteuil, il découpe des papiers peints à la gouache et compose des œuvres éclatantes.|Centre Pompidou
+art|Matisse|La chapelle de Vence|À plus de 80 ans, il conçoit entièrement une chapelle : vitraux, dessins muraux, mobilier et vêtements des prêtres.|Chapelle du Rosaire
+art|Matisse|Matisse et Picasso|Rivaux et amis, ils s'observent et s'échangent des tableaux. Chacun voit dans l'autre son seul vrai égal.|Histoire de l'art
+art|Rodin|Le sculpteur du mouvement|Auguste Rodin (1840-1917) fait vibrer la matière : ses figures semblent saisies en plein effort ou en pleine émotion.|Musée Rodin
+art|Rodin|Le Penseur|D'abord conçu pour surmonter « La Porte de l'Enfer », il représente Dante méditant sur son poème.|Musée Rodin
+art|Rodin|Les Bourgeois de Calais|Rodin sculpte six notables qui offrent leur vie pour sauver leur ville en 1347. Il les montre accablés, loin des héros triomphants.|Musée Rodin
+art|Rodin|Le Balzac scandale|Sa statue de Balzac enveloppé dans une robe de chambre est refusée en 1898 par ceux qui l'avaient commandée.|Musée Rodin
+art|Rodin|Accusé de moulage|Son premier grand nu était si réaliste qu'on l'accusa d'avoir moulé directement un modèle vivant.|Musée Rodin
+art|Camille Claudel|Une sculptrice de génie|Camille Claudel (1864-1943) sculpte dès l'adolescence. Elle entre dans l'atelier de Rodin vers 1884.|Musée Camille Claudel
+art|Camille Claudel|L'Âge mûr|Un homme entraîné par une vieille femme quitte une jeune femme suppliante. On y lit souvent sa rupture avec Rodin.|Musée d'Orsay
+art|Camille Claudel|La Valse|Un couple tourbillonne, emporté par un drapé qui semble voler. Une œuvre d'une grande audace.|Musée Rodin
+art|Camille Claudel|Trente ans d'internement|À partir de 1913, elle est internée en asile jusqu'à sa mort, sans plus jamais sculpter.|Musée Camille Claudel
+art|Camille Claudel|Un musée à son nom|Longtemps oubliée, elle a désormais son musée à Nogent-sur-Seine, ouvert en 2017.|Musée Camille Claudel
+art|Le portrait|Fixer un visage|Le portrait représente une personne réelle. Il sert à garder son souvenir, mais aussi à montrer son rang.|Histoire de l'art
+art|Le portrait|Les portraits du Fayoum|En Égypte romaine, on plaçait sur les momies des portraits peints très réalistes, qui nous regardent encore.|Musée du Louvre
+art|Le portrait|Le portrait de profil|Au début de la Renaissance, on peignait souvent de profil, comme sur les médailles antiques. Puis le trois-quarts s'impose.|Histoire de l'art
+art|Le portrait|Le portrait officiel|Les rois se font peindre en majesté, avec manteau et sceptre. Le portrait de Louis XIV par Rigaud en est le modèle.|Musée du Louvre
+art|Le portrait|La photo prend le relais|Au XIXe siècle, la photographie rend le portrait accessible à tous. Les peintres explorent alors d'autres voies.|Histoire de l'art
+art|L'autoportrait|Pourquoi se peindre|L'autoportrait permet à l'artiste de s'étudier, de montrer son talent ou de laisser une trace de lui. Le modèle est toujours disponible.|Histoire de l'art
+art|L'autoportrait|Dürer|En 1500, Albrecht Dürer se peint de face, comme un Christ. Une audace inouïe pour un artiste de son temps.|Alte Pinakothek
+art|L'autoportrait|Rembrandt face à lui-même|Rembrandt s'est représenté près de 80 fois, de la jeunesse triomphante à la vieillesse ruinée, sans jamais se flatter.|Rijksmuseum
+art|L'autoportrait|Vigée Le Brun|Portraitiste de Marie-Antoinette, Élisabeth Vigée Le Brun se peint souriante avec sa fille, un sourire montrant les dents qui fit scandale.|Musée du Louvre
+art|L'autoportrait|L'ancêtre du selfie|Aujourd'hui, nous faisons des milliards de selfies. L'envie de se représenter n'a jamais faibli.|Histoire de l'art
+art|La nature morte|Des objets immobiles|Fruits, fleurs, vaisselle, instruments : la nature morte représente des objets inanimés.|Histoire de l'art
+art|La nature morte|Le siècle d'or hollandais|Au XVIIe siècle, les peintres néerlandais rivalisent de réalisme : gouttes d'eau, reflets, insectes posés sur les fruits.|Rijksmuseum
+art|La nature morte|Les vanités|Crânes, bougies éteintes, fleurs fanées : ces tableaux rappellent que la vie est brève.|Histoire de l'art
+art|La nature morte|Les pommes de Cézanne|« Je veux étonner Paris avec une pomme », disait Cézanne. Ses natures mortes ont inspiré les cubistes.|Musée d'Orsay
+art|La nature morte|Un genre jugé mineur|L'Académie classait la nature morte en bas de la hiérarchie des genres, loin derrière la peinture d'histoire.|A. Félibien, 1667
+art|Le paysage|La nature pour sujet|Longtemps simple décor, le paysage devient un sujet à part entière à partir du XVIIe siècle.|Histoire de l'art
+art|Le paysage|La peinture chinoise de paysage|En Chine, le « shanshui », montagne et eau, est un genre majeur depuis plus de mille ans.|Musée Guimet
+art|Le paysage|Le paysage romantique|Au XIXe siècle, les peintres romantiques font du paysage le miroir des émotions : montagnes immenses, mers déchaînées, ruines au clair de lune.|Tate Britain
+art|Le paysage|Le tube de peinture|Inventé en 1841, le tube de peinture permet de peindre en plein air. Les impressionnistes en profitent.|Histoire des techniques
+art|Le paysage|Le Land Art|Dans les années 1960, des artistes travaillent directement dans la nature, comme la « Spiral Jetty » dans un lac de l'Utah.|R. Smithson, 1970
+art|L'art japonais|Le zen et le vide|L'art japonais valorise la simplicité, l'asymétrie et le vide, inspirés du bouddhisme zen.|Histoire de l'art
+art|L'art japonais|Le kintsugi|On répare les bols cassés avec de la laque et de l'or. Les fêlures deviennent belles au lieu d'être cachées.|Artisanat japonais
+art|L'art japonais|L'ikebana|L'art floral japonais compose quelques branches et fleurs selon des lignes précises, avec beaucoup d'espace.|Artisanat japonais
+art|L'art japonais|Les jardins secs|Dans les temples zen, des graviers ratissés figurent l'eau, et des rochers, des montagnes ou des îles.|Ryōan-ji
+art|L'art japonais|Japon et Occident|Les estampes et objets japonais arrivés à Paris après 1860 ont fasciné les peintres européens, qui en ont imité les cadrages et les aplats.|Histoire de l'art
+art|L'art précolombien|Avant l'arrivée des Européens|Olmèques, Mayas, Aztèques, Incas : les civilisations des Amériques ont produit un art riche et varié.|Histoire de l'art
+art|L'art précolombien|Les têtes olmèques|Ces énormes têtes de pierre, hautes jusqu'à 3 m, ont été sculptées il y a environ 3 000 ans au Mexique.|Archéologie
+art|L'art précolombien|L'or des Andes|Les orfèvres andins travaillaient l'or avec virtuosité. Les conquistadors ont fondu la plupart de ces trésors.|Museo del Oro, Bogotá
+art|L'art précolombien|Les plumes|Les Aztèques fabriquaient des coiffes et des boucliers en plumes d'oiseaux rares, aussi précieuses que l'or.|Weltmuseum Wien
+art|L'art précolombien|Les géoglyphes de Nazca|Dans le désert du Pérou, d'immenses figures tracées au sol, colibri, singe, araignée, ne se voient bien que d'en haut.|Unesco
+art|Le néoclassicisme|Retour à l'Antique|Vers 1750, les fouilles de Pompéi relancent l'admiration pour l'art grec et romain. Les artistes visent clarté et noblesse.|Histoire de l'art
+art|Le néoclassicisme|David|Jacques-Louis David peint « Le Serment des Horaces » en 1784 : lignes nettes, gestes héroïques, vertu civique.|Musée du Louvre
+art|Le néoclassicisme|Le Sacre de Napoléon|Cette toile géante de David mesure près de 10 mètres de large et compte plus de 150 personnages.|Musée du Louvre
+art|Le néoclassicisme|Canova|Le sculpteur italien Antonio Canova taille un marbre si lisse qu'il semble de la chair, comme dans « Psyché ranimée ».|Musée du Louvre
+art|Le néoclassicisme|L'architecture|Le Panthéon de Paris ou la Madeleine reprennent colonnes et frontons des temples antiques.|Architecture
+art|L'Art déco|Le style des années 1920|L'Art déco aime les lignes géométriques, la symétrie, les matériaux luxueux et l'élégance moderne.|Histoire de l'art
+art|L'Art déco|L'Exposition de 1925|L'Exposition internationale des arts décoratifs à Paris donne son nom au style.|Exposition de 1925
+art|L'Art déco|Le Chrysler Building|Ce gratte-ciel new-yorkais de 1930, à la flèche en acier étincelante, est un chef-d'œuvre de l'Art déco.|Architecture
+art|L'Art déco|Les paquebots|Le Normandie, lancé en 1932, était un palais flottant décoré dans le style Art déco.|Histoire maritime
+art|L'Art déco|Tamara de Lempicka|Cette peintre réalise des portraits glamour aux formes lisses et métalliques, emblèmes des Années folles.|Histoire de l'art

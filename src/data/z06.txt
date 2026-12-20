@@ -1,0 +1,70 @@
+philo|Confucius|Le maître chinois|Confucius vit en Chine vers 551-479 avant J.-C. Ses paroles, réunies par ses disciples, forment les « Entretiens ».|Entretiens de Confucius
+philo|Confucius|Se perfectionner|Pour Confucius, chacun doit cultiver sa vertu par l'étude et l'effort, pour devenir un « homme de bien ».|Entretiens de Confucius
+philo|Confucius|Le ren|La vertu centrale de Confucius, le ren, est la bienveillance envers autrui. Elle commence par le respect dû à ses parents.|Entretiens, XV, 24
+philo|Confucius|Les rites|Les gestes de politesse et les cérémonies ne sont pas vides : ils apprennent le respect et l'harmonie entre les gens.|Entretiens de Confucius
+philo|Confucius|Une influence durable|Le confucianisme a façonné pendant deux mille ans l'éducation, la famille et l'État en Chine, en Corée et au Japon.|Histoire de la Chine
+philo|Le taoïsme|La Voie sans nom|« Le Tao qu'on peut nommer n'est pas le Tao éternel » : le premier vers du livre dit que le principe de toutes choses échappe aux mots.|Lao-tseu, Tao-tö-king
+philo|Le taoïsme|Lao-tseu|Ce sage légendaire aurait écrit le Tao-tö-king avant de partir vers l'ouest sur un buffle, sans jamais revenir.|Sima Qian
+philo|Le taoïsme|Agir sans forcer|Le wu wei, le « non-agir », consiste à agir en harmonie avec le cours des choses, comme l'eau qui contourne les rochers.|Tao-tö-king
+philo|Le taoïsme|L'eau, modèle du sage|L'eau est souple et humble, elle prend la forme du vase, mais finit par user la pierre. Le Tao-tö-king la donne en exemple.|Pensée chinoise
+philo|Le taoïsme|Le rêve du papillon|Tchouang-tseu rêve qu'il est un papillon. Au réveil, il se demande s'il n'est pas un papillon qui rêve d'être un homme.|Tchouang-tseu
+philo|Le bouddhisme comme philosophie|L'Éveil|Selon la tradition, après des années d'ascèse, Siddhartha médite sous un figuier et comprend l'origine de la souffrance. Il devient « l'Éveillé ».|Tradition bouddhiste
+philo|Le bouddhisme comme philosophie|Les quatre nobles vérités|La vie comporte de la souffrance ; elle vient du désir ; elle peut cesser ; un chemin y mène.|Sermon de Bénarès
+philo|Le bouddhisme comme philosophie|Les trois marques|Le bouddhisme décrit l'existence par trois traits : tout est changeant, tout comporte une insatisfaction, et rien n'a de moi permanent.|Tradition bouddhiste
+philo|Le bouddhisme comme philosophie|Pas de moi fixe|Pour le bouddhisme, le « moi » n'est pas une chose stable, mais un flux de sensations et de pensées.|Tradition bouddhiste
+philo|Le bouddhisme comme philosophie|La voie du milieu|Ni plaisirs excessifs ni privations extrêmes : le Bouddha recommande une voie d'équilibre.|Tradition bouddhiste
+philo|La tolérance|Supporter la différence|Être tolérant, c'est accepter que d'autres pensent ou vivent autrement, même si on les désapprouve.|Philosophie politique
+philo|La tolérance|Locke et la religion|En 1689, John Locke défend que l'État ne doit pas imposer de religion : la foi ne se contraint pas.|J. Locke, Lettre sur la tolérance, 1689
+philo|La tolérance|Voltaire et l'affaire Calas|En 1762, un protestant est exécuté à tort à Toulouse. Voltaire mène campagne et écrit le « Traité sur la tolérance ».|Voltaire, 1763
+philo|La tolérance|Le paradoxe de Popper|Une tolérance sans limite envers les intolérants risque de détruire la tolérance elle-même.|K. Popper, 1945
+philo|La tolérance|Tolérer ou respecter ?|Certains jugent la tolérance trop faible : on « tolère » ce qu'on n'aime pas. Ils lui préfèrent le respect.|Philosophie morale
+philo|La responsabilité|Répondre de ses actes|Être responsable, c'est devoir répondre de ce qu'on a fait, et en assumer les conséquences.|Philosophie morale
+philo|La responsabilité|Sans liberté, pas de responsabilité|On ne blâme pas quelqu'un qui a été forcé. La responsabilité suppose qu'on aurait pu agir autrement.|Aristote, Éthique à Nicomaque
+philo|La responsabilité|Sartre|Pour Sartre, l'homme est responsable de tout ce qu'il est : « nous sommes seuls, sans excuses ».|J.-P. Sartre, 1946
+philo|La responsabilité|Hans Jonas|Face aux pouvoirs de la technique, Jonas demande d'agir de façon à préserver la vie humaine future sur Terre.|H. Jonas, Le Principe responsabilité, 1979
+philo|La responsabilité|La responsabilité collective|Une génération est-elle responsable des fautes passées de son pays ? La question divise les philosophes.|Philosophie politique
+philo|Le mensonge en philosophie|Kant : ne jamais mentir|Pour Kant, mentir est toujours mal, même à un assassin qui demande où se cache votre ami.|E. Kant, 1797
+philo|Le mensonge en philosophie|Constant répond|Benjamin Constant objecte : on ne doit la vérité qu'à ceux qui y ont droit, pas à celui qui veut nuire.|B. Constant, 1797
+philo|Le mensonge en philosophie|Le mensonge noble|Dans « La République », Platon admet que les gouvernants mentent pour le bien de la cité.|Platon, La République
+philo|Le mensonge en philosophie|Les mensonges blancs|Dire qu'on adore un cadeau qu'on n'aime pas : ces petits mensonges facilitent la vie sociale.|Philosophie morale
+philo|Le mensonge en philosophie|Mentir par omission|Taire une information importante, est-ce mentir ? Beaucoup de philosophes estiment que tromper volontairement, même sans mots, revient au même.|J.-P. Sartre, 1943
+philo|Le droit et la loi|Légal ou juste ?|Ce qui est légal n'est pas toujours juste. L'esclavage était légal, il n'a jamais été juste.|Philosophie du droit
+philo|Le droit et la loi|Le droit naturel|Certains philosophes pensent qu'il existe des droits valables partout, avant toute loi écrite.|Philosophie du droit
+philo|Le droit et la loi|La désobéissance civile|Thoreau refuse de payer un impôt qui finance la guerre et l'esclavage. Il défend le droit de désobéir à une loi injuste.|H. D. Thoreau, 1849
+philo|Le droit et la loi|L'esprit des lois|Montesquieu montre que les lois dépendent du climat, des mœurs et de l'histoire de chaque peuple.|Montesquieu, 1748
+philo|Le droit et la loi|Les lois écrites|Le code d'Hammurabi, gravé vers 1750 avant J.-C., est l'un des premiers recueils de lois. Écrire la loi la rend connue de tous.|Musée du Louvre
+philo|La nature humaine|Bon ou mauvais ?|L'homme est-il naturellement bon et corrompu par la société, ou naturellement égoïste et tenu par les lois ?|Philosophie politique
+philo|La nature humaine|Rousseau et le bon sauvage|Pour Rousseau, l'homme naît bon, et c'est la société qui le pervertit.|J.-J. Rousseau, 1755
+philo|La nature humaine|Hobbes et la peur|Pour Hobbes, chacun craint d'être attaqué et attaque pour se protéger. Seul un pouvoir fort peut garantir la paix.|T. Hobbes, 1651
+philo|La nature humaine|Mencius et Xunzi|En Chine, Mencius pense l'homme bon par nature, Xunzi le croit mauvais. Tous deux misent sur l'éducation.|Philosophie chinoise
+philo|La nature humaine|Existe-t-elle ?|Pour les existentialistes, il n'y a pas de nature humaine fixe : « l'existence précède l'essence ».|J.-P. Sartre, 1946
+philo|L'identité personnelle|Qui suis-je ?|Qu'est-ce qui fait que je suis la même personne qu'enfant, alors que mon corps et mes idées ont changé ?|Philosophie de l'esprit
+philo|L'identité personnelle|Le corps qui change|Nos cellules se renouvellent sans cesse au fil des années. Si presque toute notre matière change, qu'est-ce qui reste « nous » ?|Plutarque
+philo|L'identité personnelle|La mémoire selon Locke|Pour Locke, je suis la même personne tant que je me souviens de mes actions passées.|J. Locke, 1694
+philo|L'identité personnelle|La téléportation|Si l'on vous détruisait ici pour vous recréer ailleurs, à l'identique, serait-ce encore vous ?|D. Parfit, 1984
+philo|L'identité personnelle|Un moi en récit|Paul Ricœur propose que notre identité se construit comme une histoire qu'on se raconte.|P. Ricœur, 1990
+philo|Le progrès|Croire au progrès|Au XVIIIe siècle, Condorcet pense que l'humanité avance sans cesse vers plus de savoir, de bonheur et de liberté.|Condorcet, 1795
+philo|Le progrès|Rousseau sceptique|Pour Rousseau, les sciences et les arts n'ont pas rendu les hommes meilleurs.|J.-J. Rousseau, 1750
+philo|Le progrès|Progrès technique et moral|Les techniques avancent, mais les guerres du XXe siècle ont montré que la morale ne suit pas forcément.|Philosophie de l'histoire
+philo|Le progrès|L'ange de l'histoire|Walter Benjamin décrit le progrès comme une tempête qui pousse l'humanité en avant en accumulant des ruines.|W. Benjamin, 1940
+philo|Le progrès|Mesurer le progrès|Steven Pinker montre que la violence et la pauvreté ont reculé sur le long terme. D'autres contestent son optimisme.|S. Pinker, 2018
+philo|L'égalité|L'égalité en démocratie|La démocratie athénienne donnait à chaque citoyen une voix égale, mais en excluait les femmes, les esclaves et les étrangers.|Aristote, Politique
+philo|L'égalité|Égalité et différence|Être égaux ne veut pas dire être identiques. L'égalité concerne les droits et la dignité.|Philosophie politique
+philo|L'égalité|Égalité des chances|Chacun devrait avoir les mêmes chances de réussir au départ, quelle que soit sa famille.|Philosophie politique
+philo|L'égalité|Le voile d'ignorance|Rawls imagine qu'on choisit les règles de la société sans savoir quelle place on y occupera. On choisirait alors des règles justes.|J. Rawls, 1971
+philo|L'égalité|Tocqueville|Tocqueville observe que la passion de l'égalité grandit dans les démocraties, parfois au détriment de la liberté.|A. de Tocqueville, 1840
+philo|L'art de vivre|Philosopher, c'est vivre|Pour les Anciens, la philosophie était une manière de vivre, avec des exercices quotidiens, plus qu'une théorie.|P. Hadot, 1995
+philo|L'art de vivre|L'examen du soir|Sénèque conseille de repasser chaque soir sa journée : qu'ai-je bien fait ? Qu'aurais-je pu mieux faire ?|Sénèque, De la colère
+philo|L'art de vivre|Le regard d'en haut|Imaginer la Terre vue de très haut aide à relativiser ses soucis, selon Marc Aurèle.|Marc Aurèle, Pensées
+philo|L'art de vivre|Préparer les coups durs|Les stoïciens imaginaient à l'avance les malheurs possibles pour mieux les supporter.|Sénèque, Lettres à Lucilius
+philo|L'art de vivre|Le moment présent|Pour plusieurs écoles antiques, on ne vit que dans le présent : regrets et craintes nous en éloignent.|Marc Aurèle, Pensées
+philo|Les animaux et la pensée|Les animaux-machines|Pour Descartes, les animaux sont comme des horloges : ils réagissent mais ne pensent pas.|R. Descartes, 1637
+philo|Les animaux et la pensée|Montaigne et son chat|« Quand je joue avec ma chatte, qui sait si elle ne passe pas son temps de moi plus que je ne fais d'elle ? »|Montaigne, Essais
+philo|Les animaux et la pensée|Peuvent-ils souffrir ?|Pour Bentham, la question n'est pas de savoir si les animaux pensent ou parlent, mais s'ils peuvent souffrir.|J. Bentham, 1789
+philo|Les animaux et la pensée|Être une chauve-souris|Thomas Nagel demande quel effet cela fait d'être une chauve-souris. Nous ne pourrons jamais le savoir de l'intérieur.|T. Nagel, 1974
+philo|Les animaux et la pensée|La déclaration de Cambridge|En 2012, des neuroscientifiques déclarent que de nombreux animaux possèdent les bases de la conscience.|Déclaration de Cambridge, 2012
+philo|Le hasard et la nécessité|Tout a-t-il une cause ?|Pour les déterministes, tout ce qui arrive est le résultat nécessaire de causes antérieures.|Philosophie des sciences
+philo|Le hasard et la nécessité|Tout était-il écrit ?|Si tout a une cause, chaque événement était inévitable. Certains en concluent que la liberté est une illusion.|P.-S. Laplace, 1814
+philo|Le hasard et la nécessité|Le clinamen d'Épicure|Pour Épicure, les atomes dévient parfois au hasard. Ce petit écart laisserait place à la liberté.|Lucrèce, De la nature
+philo|Le hasard et la nécessité|Le hasard selon Cournot|Pour Cournot, le hasard naît de la rencontre de deux séries de causes indépendantes, comme une tuile qui tombe sur un passant.|A. Cournot, 1851
+philo|Le hasard et la nécessité|Monod et le vivant|Le biologiste Jacques Monod affirme que l'évolution résulte du hasard des mutations et de la nécessité de la sélection.|J. Monod, 1970

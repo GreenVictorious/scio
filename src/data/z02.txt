@@ -1,0 +1,70 @@
+nature|Les arbres|Les arbres communiquent|Par leurs racines et les filaments de champignons associés, les arbres d'une forêt échangent de l'eau, du sucre et des signaux chimiques.|S. Simard, 1997
+nature|Les arbres|Les plus grands|Le séquoia à feuilles d'if Hyperion, en Californie, mesure environ 116 mètres. C'est l'arbre le plus haut connu.|National Park Service
+nature|Les arbres|Lire les cernes|Chaque année, un arbre fabrique un nouvel anneau de bois. Compter les cernes donne son âge et raconte le climat passé.|Dendrochronologie
+nature|Les arbres|Monter l'eau sans pompe|L'eau qui s'évapore des feuilles tire la sève vers le haut, parfois sur plus de 100 m, sans aucun muscle.|Physiologie végétale
+nature|Les arbres|Feuillus et conifères|Les feuillus perdent souvent leurs feuilles en hiver. La plupart des conifères gardent leurs aiguilles toute l'année.|Botanique
+nature|Les rapaces|Des chasseurs ailés|Aigles, faucons, buses, chouettes : les rapaces ont un bec crochu et des serres puissantes pour saisir leurs proies.|LPO
+nature|Les rapaces|Le balbuzard pêcheur|Ce rapace plonge pattes en avant pour saisir des poissons. Ses serres portent des écailles rugueuses qui empêchent la proie de glisser.|LPO
+nature|Les rapaces|Une vue perçante|L'aigle voit un lapin à plus d'un kilomètre. Ses yeux ont beaucoup plus de cellules sensibles que les nôtres.|Ornithologie
+nature|Les rapaces|Le vol silencieux|Les plumes des chouettes ont des bords en dents de peigne qui étouffent le bruit. Leurs proies ne les entendent pas arriver.|Ornithologie
+nature|Les rapaces|Le retour du vautour|Presque disparus en France, les vautours fauves ont été réintroduits dans les Causses dans les années 1980. Ils sont des milliers aujourd'hui.|LPO
+nature|Les poissons|Le groupe le plus varié|On connaît plus de 35 000 espèces de poissons, plus que tous les autres vertébrés réunis.|FishBase
+nature|Les poissons|Respirer sous l'eau|Les branchies extraient l'oxygène dissous dans l'eau, qui passe par la bouche et ressort sur les côtés.|Biologie
+nature|Les poissons|La ligne latérale|Une rangée de capteurs le long du corps sent les vibrations de l'eau. Elle aide les poissons à nager en banc sans se heurter.|Biologie
+nature|Les poissons|Le saumon qui remonte|Le saumon naît en rivière, grandit en mer, puis remonte des centaines de kilomètres pour pondre là où il est né.|Biologie
+nature|Les poissons|Changer de sexe|Le poisson-clown naît mâle. Quand la femelle du groupe meurt, le plus gros mâle devient femelle.|Biologie marine
+nature|Les vers de terre|Les laboureurs du sol|Les vers de terre creusent des galeries qui aèrent le sol et laissent passer l'eau. Darwin les jugeait essentiels.|C. Darwin, 1881
+nature|Les vers de terre|Manger la terre|Ils avalent la terre et les feuilles mortes, puis rejettent des déjections riches qui fertilisent le sol.|INRAE
+nature|Les vers de terre|Plus lourds que les vaches|Dans une prairie, le poids total des vers de terre sous le sol peut dépasser celui des vaches qui broutent au-dessus.|INRAE
+nature|Les vers de terre|Pas d'yeux mais sensibles|Sans yeux, les vers sentent la lumière par la peau et fuient le soleil, qui les dessèche.|Biologie
+nature|Les vers de terre|Coupé en deux ?|Couper un ver ne donne pas deux vers. Selon l'espèce et l'endroit de la coupe, une partie peut parfois survivre et régénérer.|Biologie
+nature|Les escargots|Une maison sur le dos|La coquille de l'escargot grandit avec lui toute sa vie. Il s'y retire pour se protéger du soleil et des prédateurs.|Biologie
+nature|Les escargots|La bave utile|Le mucus permet de glisser, même sur une lame de rasoir, et empêche l'escargot de se dessécher.|Biologie
+nature|Les escargots|Des milliers de dents|La langue de l'escargot, la radula, porte des milliers de minuscules dents qui râpent les végétaux.|Biologie
+nature|Les escargots|Mâle et femelle à la fois|L'escargot est hermaphrodite : chaque individu peut pondre des œufs et féconder un partenaire.|Biologie
+nature|Les escargots|L'escargot de Bourgogne|Ce gros escargot est protégé en France : sa cueillette est encadrée, et la plupart de ceux qu'on mange sont importés.|Arrêté du 24 avril 1979
+nature|Les méduses|Sans cerveau ni cœur|Une méduse est faite à 95 % d'eau. Elle n'a ni cerveau, ni cœur, ni os, mais existe depuis plus de 500 millions d'années.|Biologie marine
+nature|Les méduses|Les cellules urticantes|Ses tentacules portent des milliers de harpons microscopiques qui injectent du venin au moindre contact.|Biologie marine
+nature|Les méduses|La méduse immortelle|Turritopsis peut, quand elle est stressée, redevenir un polype jeune et recommencer sa vie.|Biologie marine
+nature|Les méduses|La guêpe de mer|Cette méduse australienne est l'un des animaux les plus venimeux du monde. Son venin peut tuer un humain en quelques minutes.|Biologie marine
+nature|Les méduses|Les proliférations|La pêche intensive et le réchauffement favorisent les méduses, qui envahissent parfois les plages par milliers.|Ifremer
+nature|Les rongeurs|Le plus grand groupe|Près de 40 % des espèces de mammifères sont des rongeurs : souris, écureuils, castors, cochons d'Inde…|Mammalogie
+nature|Les rongeurs|Des dents qui poussent|Leurs incisives grandissent toute leur vie. Ils doivent ronger pour les user.|Mammalogie
+nature|Les rongeurs|Le castor ingénieur|Le castor abat des arbres et construit des barrages qui créent des étangs, utiles à de nombreuses autres espèces.|OFB
+nature|Les rongeurs|Le capybara|Le plus grand rongeur du monde pèse jusqu'à 60 kg. Il vit en groupe au bord des rivières d'Amérique du Sud.|Mammalogie
+nature|Les rongeurs|Le rat-taupe nu|Ce rongeur africain sans poils vit plus de 30 ans, ne ressent pas certaines douleurs et ne développe presque jamais de cancer.|Biologie
+nature|Les marsupiaux|Naître inachevé|Chez les marsupiaux, la gestation est très courte. Le petit, à peine formé, termine sa croissance accroché à une mamelle.|Mammalogie
+nature|Les marsupiaux|Le kangourou|Un bébé kangourou naît de la taille d'un haricot. Il rampe jusqu'à la poche où il reste des mois.|Mammalogie
+nature|Les marsupiaux|Le wombat|Ce marsupial fouisseur australien a une poche tournée vers l'arrière, pour ne pas la remplir de terre en creusant. Ses crottes sont cubiques.|Mammalogie
+nature|Les marsupiaux|L'opossum|C'est le seul marsupial d'Amérique du Nord. Menacé, il fait le mort de façon très convaincante.|Mammalogie
+nature|Les marsupiaux|Le diable de Tasmanie|Ce carnivore à la mâchoire puissante est menacé par un cancer contagieux qui se transmet par morsure.|Biologie
+nature|Les tortues|Une carapace soudée|La carapace fait partie du squelette : elle est soudée aux côtes et à la colonne vertébrale. Une tortue ne peut pas en sortir.|Herpétologie
+nature|Les tortues|Des centenaires|Les tortues géantes des Seychelles peuvent dépasser 150 ans. Jonathan, à Sainte-Hélène, serait né vers 1832.|Herpétologie
+nature|Les tortues|Le sexe selon la température|Chez beaucoup de tortues, la chaleur du sable décide du sexe des bébés. Plus chaud, plus de femelles.|Herpétologie
+nature|Les tortues|Retour à la plage natale|Les tortues marines reviennent pondre sur la plage où elles sont nées, parfois après des milliers de kilomètres.|Biologie marine
+nature|Les tortues|Le piège des sacs plastique|Les tortues luth confondent les sacs plastique avec des méduses, leur nourriture favorite.|WWF
+nature|Les corbeaux et corvidés|Des oiseaux très malins|Corbeaux, corneilles, pies et geais font partie des corvidés, parmi les oiseaux les plus intelligents.|Ornithologie
+nature|Les corbeaux et corvidés|Fabriquer des outils|Le corbeau calédonien taille des brindilles en crochets pour attraper des larves dans le bois.|Ornithologie
+nature|Les corbeaux et corvidés|Reconnaître les visages|Les corneilles se souviennent pendant des années d'un humain qui les a menacées, et préviennent leurs congénères.|J. Marzluff, 2010
+nature|Les corbeaux et corvidés|La pie et le miroir|La pie se reconnaît dans un miroir, une capacité rare partagée avec les grands singes, les dauphins et les éléphants.|H. Prior, 2008
+nature|Les corbeaux et corvidés|Cacher sa nourriture|Le geai enterre des milliers de glands en automne. Ceux qu'il oublie deviennent des chênes.|Ornithologie
+nature|Les plantes médicinales|Des remèdes anciens|Depuis toujours, les humains se soignent avec des plantes. Une grande partie des médicaments modernes en est issue.|OMS
+nature|Les plantes médicinales|Le saule et l'aspirine|L'écorce de saule soulage la douleur depuis l'Antiquité. Son principe actif a inspiré l'aspirine, en 1897.|Histoire de la pharmacie
+nature|Les plantes médicinales|La pervenche de Madagascar|Cette petite fleur a fourni des molécules contre certaines leucémies de l'enfant.|Histoire de la pharmacie
+nature|Les plantes médicinales|L'if et le cancer|L'écorce de l'if du Pacifique contient le taxol, un médicament majeur contre plusieurs cancers.|NCI
+nature|Les plantes médicinales|Naturel ne veut pas dire sans danger|La digitale, belle fleur des bois, contient un poison pour le cœur. À petite dose, elle donne pourtant un médicament.|ANSES
+nature|Les cactus et plantes du désert|Stocker l'eau|Les cactus gardent l'eau dans leur tige épaisse. Le saguaro peut en absorber plus de 700 litres après une pluie.|Botanique
+nature|Les cactus et plantes du désert|Des épines au lieu de feuilles|Les épines sont des feuilles transformées : elles limitent les pertes d'eau et protègent des animaux.|Botanique
+nature|Les cactus et plantes du désert|Respirer la nuit|Beaucoup de plantes du désert n'ouvrent leurs pores que la nuit, quand il fait frais, pour moins perdre d'eau.|Physiologie végétale
+nature|Les cactus et plantes du désert|La rose de Jéricho|Cette plante se dessèche en boule et semble morte. Une fois arrosée, elle se déroule et reverdit.|Botanique
+nature|Les cactus et plantes du désert|La welwitschia|Cette plante du désert de Namibie ne fait que deux feuilles dans toute sa vie, qui peut dépasser 1 000 ans.|Botanique
+nature|Les grenouilles|Amphibie|Le mot amphibien vient du grec et signifie « des deux vies » : une partie dans l'eau, une partie sur terre.|Biologie
+nature|Les grenouilles|Un baromètre de la pollution|Leur peau fine laisse passer l'eau et l'air, mais aussi les pesticides. Le déclin des grenouilles alerte sur la santé des milieux.|Biologie
+nature|Les grenouilles|La grenouille de verre|En Amérique tropicale, certaines grenouilles ont un ventre transparent : on voit battre leur cœur. Elles dorment en masquant leur sang dans le foie.|Science, 2022
+nature|Les grenouilles|La grenouille congelée|La grenouille des bois d'Amérique du Nord gèle en hiver : son cœur s'arrête. Au printemps, elle dégèle et repart.|Biologie
+nature|Les grenouilles|Le chant des mâles|Les mâles coassent pour attirer les femelles, grâce à des sacs vocaux qui gonflent comme des ballons.|Biologie
+nature|Les baleines à fanons|Filtrer pour manger|Les baleines à fanons n'ont pas de dents. Des lames cornées filtrent d'énormes quantités d'eau pour retenir le krill.|Biologie marine
+nature|Les baleines à fanons|La baleine bleue|Jusqu'à 30 mètres et 150 tonnes : c'est le plus grand animal ayant jamais existé. Son cœur pèse autant qu'une petite voiture.|NOAA
+nature|Les baleines à fanons|Le filet de bulles|Les baleines à bosse nagent en spirale en soufflant des bulles, qui enferment un banc de poissons. Puis elles l'avalent.|Biologie marine
+nature|Les baleines à fanons|Le chant des baleines|Les mâles de baleine à bosse chantent des mélodies complexes, qui évoluent d'année en année et se transmettent.|Biologie marine
+nature|Les baleines à fanons|Engrais de l'océan|Les excréments des baleines, riches en fer, nourrissent le plancton qui produit de l'oxygène.|Biologie marine
