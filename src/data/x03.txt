@@ -1,0 +1,85 @@
+astro|Pluton et au-delà|Découverte en 1930|Le jeune astronome Clyde Tombaugh découvre Pluton en comparant des photos du ciel prises à quelques jours d'intervalle, pour repérer un point qui bouge.|C. Tombaugh, 1930
+astro|Pluton et au-delà|Le débat de 2006|Pluton n'a pas « fait le ménage » autour de son orbite, encombrée d'autres corps glacés. C'est ce critère qui l'a fait reclasser, à la colère de nombreux passionnés.|UAI, 2006
+astro|Pluton et au-delà|Un cœur de glace|En 2015, la sonde New Horizons survole Pluton et découvre une grande plaine de glace d'azote en forme de cœur, Spoutnik Planitia.|NASA, New Horizons
+astro|Pluton et au-delà|La ceinture de Kuiper|Au-delà de Neptune s'étend une ceinture de petits corps glacés, dont Pluton fait partie. Elle compte peut-être des centaines de milliers d'objets.|Astronomie
+astro|Pluton et au-delà|Une neuvième planète ?|Les orbites étranges de quelques objets lointains font supposer à certains astronomes l'existence d'une planète inconnue, jamais observée.|Batygin et Brown, 2016
+astro|Les météorites|Des pierres tombées du ciel|Une météorite est un fragment de roche ou de métal venu de l'espace qui a survécu à la traversée de l'atmosphère jusqu'au sol.|Muséum national d'Histoire naturelle
+astro|Les météorites|Ensisheim, 1492|Le 7 novembre 1492, une pierre de plus de 100 kilos tombe à Ensisheim, en Alsace. C'est la plus ancienne chute de météorite conservée en Europe.|Ensisheim
+astro|Les météorites|On n'y croyait pas|Au XVIIIe siècle, les savants jugent impossible que des pierres tombent du ciel. Il faut attendre la chute de L'Aigle, en 1803, étudiée par Biot, pour y croire.|J.-B. Biot, 1803
+astro|Les météorites|Des messagers du passé|Certaines météorites ont 4,56 milliards d'années : elles nous renseignent sur la formation du système solaire.|Planétologie
+astro|Les météorites|Tcheliabinsk|En 2013, un astéroïde d'une vingtaine de mètres explose au-dessus de la Russie. L'onde de choc brise des vitres et blesse plus de 1 000 personnes.|NASA, 2013
+astro|Les étoiles filantes|Pas des étoiles|Une étoile filante est une minuscule poussière, souvent grosse comme un grain de sable, qui brûle en entrant dans l'atmosphère à grande vitesse.|Astronomie
+astro|Les étoiles filantes|Les essaims|Quand la Terre traverse les débris laissés par une comète, on observe une pluie d'étoiles filantes. Elles reviennent chaque année aux mêmes dates.|Astronomie
+astro|Les étoiles filantes|Les Perséides|Vers le 12 août, la Terre croise les débris de la comète Swift-Tuttle. On peut voir jusqu'à une centaine d'étoiles filantes par heure.|IMO
+astro|Les étoiles filantes|Le radiant|Les étoiles filantes d'un essaim semblent toutes venir d'un même point du ciel. Ce point donne son nom à l'essaim : les Perséides semblent venir de Persée.|Astronomie
+astro|Les étoiles filantes|Bien les observer|Il faut un ciel sombre, loin des villes, et du temps : l'œil met environ 20 minutes à s'habituer complètement à l'obscurité.|Observation du ciel
+astro|Les sondes Voyager|Un alignement rare|En 1977, profitant d'un alignement des planètes qui ne revient que tous les 175 ans, la NASA lance deux sondes pour visiter les planètes géantes.|NASA
+astro|Les sondes Voyager|Le disque d'or|Chaque sonde emporte un disque avec des sons et des images de la Terre : des saluts en 55 langues, de la musique, des chants d'oiseaux.|NASA
+astro|Les sondes Voyager|Le point bleu pâle|En 1990, Voyager 1 photographie la Terre depuis 6 milliards de kilomètres. Elle n'est qu'un point minuscule dans un rayon de lumière.|C. Sagan, 1994
+astro|Les sondes Voyager|Dans l'espace interstellaire|En 2012, Voyager 1 quitte la bulle de vent solaire qui entoure notre système. C'est le premier objet humain dans l'espace interstellaire.|NASA, 2012
+astro|Les sondes Voyager|Un message qui met une journée|Voyager 1 est si loin qu'un signal radio, à la vitesse de la lumière, met plus de 22 heures pour lui parvenir.|NASA
+astro|Spoutnik et la course à l'espace|Bip, bip|Le 4 octobre 1957, l'URSS lance Spoutnik 1, une sphère de 58 cm qui émet un bip radio. Les Américains sont sous le choc.|Histoire spatiale
+astro|Spoutnik et la course à l'espace|Laïka|En novembre 1957, la chienne Laïka devient le premier être vivant à faire le tour de la Terre. Elle meurt quelques heures après le lancement.|Histoire spatiale
+astro|Spoutnik et la course à l'espace|La création de la NASA|En réaction à Spoutnik, les États-Unis créent la NASA en 1958 et investissent massivement dans l'enseignement des sciences.|NASA
+astro|Spoutnik et la course à l'espace|La riposte américaine|En 1962, John Glenn devient le premier Américain en orbite. En 1998, à 77 ans, il retourne dans l'espace à bord de la navette spatiale.|NASA
+astro|Spoutnik et la course à l'espace|La première sortie|En 1965, Alexeï Leonov sort de sa capsule. Sa combinaison gonfle tant qu'il doit la dégonfler en partie pour pouvoir rentrer.|Histoire spatiale
+astro|Les femmes astronomes|Caroline Herschel|Sœur de l'astronome William Herschel, Caroline découvre huit comètes à la fin du XVIIIe siècle. Elle est la première femme payée comme astronome.|C. Herschel
+astro|Les femmes astronomes|Les calculatrices de Harvard|À la fin du XIXe siècle, des femmes analysent des milliers de photos d'étoiles à Harvard. Payées moins que les hommes, elles font des découvertes majeures.|Observatoire de Harvard
+astro|Les femmes astronomes|Henrietta Leavitt|En 1912, elle découvre que certaines étoiles variables permettent de mesurer les distances. Cette clé ouvre la voie à la découverte des galaxies.|H. Leavitt, 1912
+astro|Les femmes astronomes|Cecilia Payne|En 1925, elle montre que les étoiles sont surtout faites d'hydrogène et d'hélium. On lui conseille d'abord de minimiser ce résultat.|C. Payne, 1925
+astro|Les femmes astronomes|Jocelyn Bell|En 1967, la jeune doctorante Jocelyn Bell découvre les pulsars. Le prix Nobel de 1974 est attribué à son directeur de thèse.|J. Bell Burnell
+astro|Les nébuleuses|Des nuages dans l'espace|Une nébuleuse est un nuage de gaz et de poussières. Certaines brillent, éclairées par des étoiles proches ; d'autres sont sombres.|Astronomie
+astro|Les nébuleuses|Des pouponnières d'étoiles|Dans les nébuleuses, le gaz se contracte sous l'effet de sa propre gravité. Les régions les plus denses s'allument et deviennent des étoiles.|Astrophysique
+astro|Les nébuleuses|La nébuleuse d'Orion|Visible à l'œil nu sous l'épée d'Orion, elle se trouve à environ 1 300 années-lumière. Des milliers d'étoiles y naissent.|Astronomie
+astro|Les nébuleuses|Les Piliers de la création|Cette photo de Hubble, en 1995, montre d'immenses colonnes de gaz dans la nébuleuse de l'Aigle. Elle est devenue l'une des plus célèbres de l'astronomie.|NASA, Hubble
+astro|Les nébuleuses|Les nébuleuses planétaires|Malgré leur nom, elles n'ont rien à voir avec les planètes : ce sont les couches de gaz rejetées par une étoile comme le Soleil en fin de vie.|Astrophysique
+astro|Les amas d'étoiles|Des étoiles nées ensemble|Les étoiles naissent souvent en groupes, dans le même nuage. Elles forment un amas, qui peut se disperser avec le temps.|Astrophysique
+astro|Les amas d'étoiles|Les Pléiades|Cet amas d'étoiles jeunes est visible à l'œil nu en hiver. On distingue six ou sept étoiles, d'où le nom de « Sept Sœurs ».|Astronomie
+astro|Les amas d'étoiles|Les amas globulaires|Ces boules compactes de centaines de milliers de vieilles étoiles tournent autour de notre galaxie. Elles comptent parmi les objets les plus anciens connus.|Astrophysique
+astro|Les amas d'étoiles|Le catalogue de Messier|Au XVIIIe siècle, Charles Messier, chasseur de comètes, liste les taches floues qui ne sont pas des comètes. Son catalogue est encore utilisé.|C. Messier
+astro|Les amas d'étoiles|Subaru|Le constructeur automobile Subaru tire son nom du mot japonais pour les Pléiades, représentées dans son logo.|Subaru
+astro|Les quasars|Des points lumineux énigmatiques|Dans les années 1960, on découvre des sources radio qui ressemblent à des étoiles. Ce sont en fait des objets extrêmement lointains et lumineux.|M. Schmidt, 1963
+astro|Les quasars|Un trou noir qui dévore|Un quasar est le cœur d'une galaxie où un trou noir géant avale de la matière. Celle-ci chauffe et brille avant d'être engloutie.|Astrophysique
+astro|Les quasars|Plus brillant qu'une galaxie|Un quasar peut briller des centaines de fois plus que toutes les étoiles de sa galaxie réunies.|Astrophysique
+astro|Les quasars|Des phares lointains|Leur lumière traverse l'univers pendant des milliards d'années. En l'étudiant, on découvre les nuages de gaz qu'elle a croisés.|Cosmologie
+astro|Les quasars|Le passé de l'univers|Les quasars étaient bien plus nombreux dans l'univers jeune. Aujourd'hui, la plupart des trous noirs géants sont calmes.|Cosmologie
+astro|La radioastronomie|Les ondes radio du ciel|Les astres n'émettent pas que de la lumière visible. Les radiotélescopes captent leurs ondes radio, invisibles à l'œil.|Astronomie
+astro|La radioastronomie|Karl Jansky|En 1932, l'ingénieur Karl Jansky cherche l'origine de parasites radio. Il découvre qu'ils viennent du centre de la Voie lactée.|K. Jansky, 1932
+astro|La radioastronomie|Des antennes géantes|Le radiotélescope FAST, en Chine, mesure 500 mètres de diamètre. Il est niché dans une cuvette naturelle entre des montagnes.|FAST
+astro|La radioastronomie|Le fond diffus cosmologique|En 1965, deux ingénieurs captent un bruit radio venant de partout. C'est la lumière la plus ancienne de l'univers, émise 380 000 ans après le Big Bang.|Penzias et Wilson, 1965
+astro|La radioastronomie|La photo d'un trou noir|En 2019, des radiotélescopes du monde entier, combinés comme une antenne grande comme la Terre, photographient l'ombre d'un trou noir.|Event Horizon Telescope, 2019
+astro|Les débris spatiaux|Une décharge en orbite|Des dizaines de milliers d'objets de plus de 10 cm tournent autour de la Terre : vieux satellites, étages de fusées, fragments.|ESA
+astro|Les débris spatiaux|Plus rapides qu'une balle|En orbite basse, les débris filent à environ 28 000 km/h. Un éclat de peinture peut fissurer un hublot de station.|ESA
+astro|Les débris spatiaux|Le syndrome de Kessler|Si les collisions se multiplient, chaque choc crée de nouveaux débris, qui provoquent d'autres chocs : une réaction en chaîne pourrait rendre certaines orbites inutilisables.|D. Kessler, 1978
+astro|Les débris spatiaux|Les mégaconstellations|Des entreprises lancent des milliers de petits satellites pour fournir internet. Ils encombrent l'orbite et laissent des traînées sur les photos des astronomes.|Union astronomique internationale
+astro|Les débris spatiaux|Nettoyer l'espace|Des missions sont à l'étude pour attraper les débris avec des filets, des harpons ou des bras robotiques et les faire brûler dans l'atmosphère.|ESA
+astro|Le tourisme spatial|Dennis Tito|En 2001, l'homme d'affaires américain Dennis Tito paie environ 20 millions de dollars pour séjourner une semaine dans la Station spatiale internationale.|Histoire spatiale
+astro|Le tourisme spatial|Les vols suborbitaux|Certaines entreprises proposent des vols de quelques minutes au-dessus de 80 à 100 km d'altitude, pour voir la courbure de la Terre et flotter en apesanteur.|Industrie spatiale
+astro|Le tourisme spatial|La ligne de Kármán|On fixe souvent la frontière de l'espace à 100 km d'altitude. Les États-Unis retiennent plutôt 80 km.|FAI
+astro|Le tourisme spatial|L'effet de surplomb|De nombreux astronautes décrivent un choc émotionnel en voyant la Terre de haut : fragile, sans frontières, perdue dans le noir.|F. White, 1987
+astro|Le tourisme spatial|Les fusées réutilisables|Faire atterrir les fusées pour les réutiliser fait baisser le coût des lancements. Depuis 2015, des premiers étages se reposent à la verticale.|Industrie spatiale
+astro|Le retour vers la Lune|Pourquoi y retourner ?|Après Apollo, personne n'est retourné sur la Lune. Les nouvelles missions veulent y installer une présence durable et préparer les voyages vers Mars.|NASA, Artemis
+astro|Le retour vers la Lune|La face cachée|En 2019, la sonde chinoise Chang'e 4 réussit le premier atterrissage sur la face cachée de la Lune.|CNSA, 2019
+astro|Le retour vers la Lune|L'eau du pôle Sud|Au fond de cratères jamais éclairés par le Soleil, près des pôles lunaires, de la glace d'eau serait piégée. Elle pourrait servir aux futurs habitants.|NASA
+astro|Le retour vers la Lune|Artemis|Le programme américain Artemis prévoit de ramener des astronautes sur la Lune, dont, pour la première fois, une femme.|NASA, Artemis
+astro|Le retour vers la Lune|L'Inde au pôle Sud|En 2023, la sonde indienne Chandrayaan-3 se pose près du pôle Sud de la Lune, une première.|ISRO, 2023
+astro|Astronomie et astrologie|Une même origine|Pendant des millénaires, observer le ciel servait à la fois à mesurer le temps et à chercher des présages. Kepler établissait encore des horoscopes.|Histoire des sciences
+astro|Astronomie et astrologie|La séparation|Au XVIIe siècle, l'astronomie devient une science fondée sur l'observation et le calcul. L'astrologie, elle, n'a jamais apporté de preuve de son efficacité.|Histoire des sciences
+astro|Astronomie et astrologie|Le zodiaque décalé|À cause du lent basculement de l'axe de la Terre, le Soleil ne se trouve plus dans les mêmes constellations aux dates des signes astrologiques.|Précession des équinoxes
+astro|Astronomie et astrologie|Le test des horoscopes|Dans des études, les gens se reconnaissent autant dans un horoscope tiré au hasard que dans le leur.|S. Carlson, 1985
+astro|Astronomie et astrologie|L'effet Barnum|On se reconnaît facilement dans des descriptions vagues et flatteuses, comme « vous avez un grand potentiel inexploité ».|B. Forer, 1949
+astro|Les saisons|Pas la distance au Soleil|Les saisons ne viennent pas de la distance au Soleil : la Terre en est même plus proche en janvier, en plein hiver dans l'hémisphère Nord.|Astronomie
+astro|Les saisons|L'axe penché|L'axe de la Terre est incliné d'environ 23,4°. Selon la période, un hémisphère reçoit les rayons du Soleil plus directement et plus longtemps.|Astronomie
+astro|Les saisons|Les solstices|Au solstice d'été, vers le 21 juin, le jour est le plus long de l'année dans l'hémisphère Nord. Au solstice d'hiver, il est le plus court.|Astronomie
+astro|Les saisons|Les équinoxes|Aux équinoxes, vers le 20 mars et le 22 septembre, le jour et la nuit ont à peu près la même durée partout sur Terre.|Astronomie
+astro|Les saisons|Des saisons ailleurs|Mars, inclinée comme la Terre, a aussi des saisons, mais deux fois plus longues. Uranus, couchée sur le côté, a des saisons de plus de 20 ans.|Planétologie
+astro|Les étoiles doubles|Des étoiles par deux|Beaucoup d'étoiles ne sont pas seules : elles tournent à deux, ou plus, autour d'un centre commun. Le Soleil est plutôt une exception.|Astrophysique
+astro|Les étoiles doubles|Mizar et Alcor|Dans la Grande Ourse, une bonne vue distingue deux étoiles proches, Mizar et Alcor. On s'en servait autrefois comme test de vue.|Observation du ciel
+astro|Les étoiles doubles|Sirius B|Sirius, l'étoile la plus brillante du ciel nocturne, a une petite compagne, une naine blanche découverte en 1862.|A. Clark, 1862
+astro|Les étoiles doubles|Peser les étoiles|En observant deux étoiles tourner l'une autour de l'autre, on peut calculer leur masse grâce aux lois de la gravitation.|Astrophysique
+astro|Les étoiles doubles|Tatooine existe|Des planètes tournant autour de deux soleils, comme dans Star Wars, ont été découvertes, par exemple Kepler-16b en 2011.|NASA, Kepler
+astro|Jupiter|La géante|Jupiter est plus de deux fois plus massive que toutes les autres planètes du système solaire réunies. On pourrait y loger 1 300 Terre.|NASA
+astro|Jupiter|Les aurores de Jupiter|Jupiter a des aurores polaires bien plus puissantes que celles de la Terre, alimentées en partie par les volcans de sa lune Io.|NASA, Juno
+astro|Jupiter|Un bouclier ?|On a longtemps pensé que Jupiter protégeait la Terre en déviant les comètes. Son rôle est en réalité plus ambigu : elle en envoie aussi vers nous.|Planétologie
+astro|Jupiter|Shoemaker-Levy 9|En 1994, une comète brisée en une vingtaine de morceaux s'écrase sur Jupiter. Les impacts laissent des taches visibles pendant des mois.|NASA, 1994
+astro|Jupiter|Les lunes galiléennes|En 1610, Galilée découvre quatre lunes autour de Jupiter. Preuve que tout ne tourne pas autour de la Terre, elles secouent la vision ancienne du cosmos.|G. Galilée, 1610

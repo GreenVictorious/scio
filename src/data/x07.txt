@@ -1,0 +1,85 @@
+philo|Les présocratiques|Les premiers philosophes|Avant Socrate, au VIe siècle avant notre ère, des penseurs grecs cherchent à expliquer le monde par la raison plutôt que par les mythes.|Histoire de la philosophie
+philo|Les présocratiques|Thalès et l'eau|Pour Thalès de Milet, tout vient de l'eau. L'idée paraît naïve, mais elle cherche un principe unique derrière la diversité des choses.|Aristote, Métaphysique
+philo|Les présocratiques|Héraclite et le fleuve|« On ne se baigne jamais deux fois dans le même fleuve. » Pour Héraclite, tout change sans cesse.|Héraclite
+philo|Les présocratiques|Parménide et l'immobilité|À l'opposé, Parménide affirme que le changement est une illusion : ce qui est ne peut ni naître ni disparaître.|Parménide
+philo|Les présocratiques|Démocrite et les atomes|Démocrite imagine que tout est fait de particules invisibles et indivisibles, les atomes, qui se meuvent dans le vide. Une intuition géniale.|Démocrite
+philo|Les sophistes|Des professeurs payés|Au Ve siècle avant notre ère, les sophistes parcourent la Grèce et enseignent l'art de bien parler contre de l'argent.|Histoire de la philosophie
+philo|Les sophistes|L'homme, mesure de toutes choses|Pour Protagoras, chaque individu juge des choses selon sa propre perception. Il n'y aurait pas de vérité absolue.|Protagoras
+philo|Les sophistes|Gagner le débat|Les sophistes apprennent à défendre n'importe quelle thèse, y compris la plus faible. Platon leur reproche de préférer la victoire à la vérité.|Platon, Gorgias
+philo|Les sophistes|Le mot sophisme|Un sophisme est un raisonnement qui paraît juste mais qui est trompeur. Le mot garde la mauvaise réputation des sophistes.|Logique
+philo|Les sophistes|Réhabilités ?|Des historiens réhabilitent les sophistes : ils ont réfléchi au langage, à la loi et à la démocratie, et formé les citoyens à débattre.|Histoire de la philosophie
+philo|Diogène et les cyniques|Vivre dans un tonneau|Diogène de Sinope vivait, dit-on, dans une grande jarre, sans aucun confort, pour montrer qu'on peut se passer de presque tout.|Diogène Laërce
+philo|Diogène et les cyniques|Le poulet de Platon|Platon définit l'homme comme « un bipède sans plumes ». Diogène arrive avec un poulet plumé : « Voici l'homme de Platon ! »|Diogène Laërce
+philo|Diogène et les cyniques|Le premier cosmopolite|Interrogé sur sa patrie, Diogène se dit « cosmopolite », citoyen du monde. C'est l'un des premiers usages connus de ce mot.|Diogène Laërce
+philo|Diogène et les cyniques|Le chien|« Cynique » vient du grec « kuôn », le chien. Les cyniques vivaient comme des chiens, sans honte, au mépris des conventions.|Histoire de la philosophie
+philo|Diogène et les cyniques|Le cynisme aujourd'hui|Le mot désigne aujourd'hui le mépris des valeurs morales. Les cyniques antiques, eux, voulaient vivre selon la nature et la vertu.|Histoire de la philosophie
+philo|Machiavel|Le Prince|En 1513, le Florentin Machiavel écrit un petit traité pour conseiller les dirigeants sur la manière de prendre et garder le pouvoir.|N. Machiavel, 1513
+philo|Machiavel|Être craint ou aimé ?|Machiavel répond qu'il vaudrait mieux être les deux, mais que s'il faut choisir, il est plus sûr d'être craint qu'aimé.|Le Prince
+philo|Machiavel|Le renard et le lion|Le prince doit être lion pour effrayer les loups, et renard pour éviter les pièges : la force ne suffit pas, il faut aussi la ruse.|Le Prince
+philo|Machiavel|La politique sans morale ?|Machiavel décrit la politique telle qu'elle est, et non telle qu'elle devrait être. Cette lucidité choque ses contemporains.|Histoire de la philosophie politique
+philo|Machiavel|Machiavélique|L'adjectif désigne une ruse froide et sans scrupule. Pourtant, Machiavel défendait aussi la république dans d'autres écrits.|Discours sur Tite-Live
+philo|Hobbes|La guerre de tous contre tous|Pour Thomas Hobbes, sans État, les humains vivraient dans la peur permanente. La vie serait « solitaire, misérable, brutale et brève ».|T. Hobbes, 1651
+philo|Hobbes|Le Léviathan|Pour sortir de cet état, les humains confient leur pouvoir à un souverain très fort, comparé à un monstre biblique : le Léviathan.|T. Hobbes, 1651
+philo|Hobbes|Homo homini lupus|Hobbes reprend cette formule latine pour décrire les relations entre individus sans loi commune.|T. Hobbes
+philo|Hobbes|Né de la peur|Hobbes raconte être né prématurément quand sa mère apprit l'arrivée de l'Invincible Armada espagnole, en 1588 : « La peur et moi sommes nés jumeaux. »|Autobiographie de Hobbes
+philo|Hobbes|Sécurité contre liberté|Hobbes pose une question toujours actuelle : jusqu'où accepter de limiter ses libertés en échange de la sécurité ?|Philosophie politique
+philo|Locke|Qualités premières et secondes|Pour Locke, la forme ou la taille sont dans les objets eux-mêmes. La couleur ou le goût dépendent de nos sens qui les perçoivent.|J. Locke, 1690
+philo|Locke|Les droits naturels|Locke affirme que chacun a des droits naturels à la vie, à la liberté et à la propriété, que le gouvernement doit protéger.|J. Locke, 1690
+philo|Locke|Le droit de se révolter|Si un gouvernement viole ces droits, le peuple peut légitimement le renverser. Cette idée inspire les révolutions américaine et française.|J. Locke, 1690
+philo|Locke|La tolérance|Dans sa « Lettre sur la tolérance », Locke défend la séparation entre l'État et les Églises : on ne force pas une conscience.|J. Locke, 1689
+philo|Locke|La propriété par le travail|Pour Locke, en travaillant une terre, on la fait sienne. Cette idée a aussi servi à justifier la colonisation de terres jugées « inexploitées ».|Philosophie politique
+philo|Montaigne|Les Essais|Retiré dans sa tour, Montaigne écrit les « Essais », où il s'examine lui-même. « Je suis moi-même la matière de mon livre. »|Montaigne, 1580
+philo|Montaigne|Que sais-je ?|La devise de Montaigne exprime son scepticisme : il doute de tout, y compris de ses propres certitudes.|Montaigne
+philo|Montaigne|Des cannibales|Montaigne observe que nous appelons barbare ce qui n'est pas de notre usage. Il trouve les Européens parfois plus cruels que les peuples qu'ils jugent sauvages.|Montaigne, Des cannibales
+philo|Montaigne|L'amitié avec La Boétie|À propos de son ami disparu, Montaigne écrit : « Parce que c'était lui, parce que c'était moi. »|Montaigne, De l'amitié
+philo|Montaigne|Essayer|Pour Montaigne, un essai, c'est une tentative : il pense en écrivant, se contredit et se corrige. Il invente un genre littéraire.|Montaigne
+philo|Pascal|Un génie précoce|Blaise Pascal invente une machine à calculer à 19 ans, fait des découvertes en mathématiques et en physique, puis se consacre à la religion.|B. Pascal
+philo|Pascal|Le divertissement|Pour Pascal, nous fuyons l'angoisse de notre condition en nous divertissant. « Tout le malheur des hommes vient de ne savoir pas demeurer en repos dans une chambre. »|Pensées
+philo|Pascal|Le cœur a ses raisons|« Le cœur a ses raisons que la raison ne connaît point. » Pour Pascal, certaines vérités se sentent plutôt qu'elles ne se démontrent.|Pensées
+philo|Pascal|Les deux infinis|L'homme est perdu entre l'infiniment grand et l'infiniment petit, « un néant à l'égard de l'infini, un tout à l'égard du néant ».|Pensées
+philo|Pascal|Esprit de géométrie et de finesse|Pascal distingue l'esprit qui raisonne à partir de principes clairs et celui qui saisit d'un coup d'œil des réalités complexes.|Pensées
+philo|Hume|Le problème de l'induction|Ce n'est pas parce que le soleil s'est toujours levé qu'il se lèvera demain. Hume montre que l'expérience passée ne garantit pas l'avenir.|D. Hume, 1748
+philo|Hume|L'habitude|Selon Hume, nous croyons aux causes par habitude : voyant souvent deux événements se suivre, nous supposons un lien nécessaire.|D. Hume, 1748
+philo|Hume|La raison esclave des passions|Pour Hume, la raison ne nous pousse pas à agir : ce sont nos désirs et nos émotions. La raison sert seulement à trouver les moyens.|D. Hume, 1739
+philo|Hume|De l'être au devoir-être|On ne peut pas déduire ce qui doit être de ce qui est. Que quelque chose soit naturel ne prouve pas qu'il soit bon.|D. Hume, 1739
+philo|Hume|Réveiller Kant|Kant dit que la lecture de Hume l'a tiré de son « sommeil dogmatique ». Hume a ainsi provoqué l'une des grandes révolutions de la philosophie.|E. Kant, 1783
+philo|Hegel|La dialectique|Pour Hegel, la pensée et l'histoire avancent par contradictions : une idée en rencontre une autre qui la contredit, et les deux se dépassent.|G. W. F. Hegel
+philo|Hegel|Le maître et l'esclave|Le maître dépend du travail de l'esclave. En travaillant, l'esclave transforme le monde et prend conscience de lui-même. Les rôles s'inversent.|Phénoménologie de l'esprit, 1807
+philo|Hegel|L'histoire a un sens|Pour Hegel, l'histoire du monde est le progrès de la conscience de la liberté, de l'Orient antique jusqu'aux États modernes.|G. W. F. Hegel
+philo|Hegel|L'esprit du monde à cheval|En 1806, voyant Napoléon à Iéna, Hegel écrit qu'il a vu « l'âme du monde » à cheval.|Lettre de Hegel, 1806
+philo|Hegel|Une pensée difficile|Hegel est réputé pour son style très difficile. Il a pourtant influencé Marx, l'existentialisme et beaucoup de philosophes.|Histoire de la philosophie
+philo|Marx|Un philosophe révolutionnaire|Karl Marx, né en 1818, veut non seulement comprendre le monde, mais le transformer. Il est aussi économiste et journaliste.|K. Marx
+philo|Marx|La lutte des classes|« L'histoire de toute société jusqu'à nos jours est l'histoire de la lutte des classes. » Ainsi commence le Manifeste du Parti communiste.|Marx et Engels, 1848
+philo|Marx|Le fétichisme de la marchandise|Pour Marx, les marchandises semblent avoir une valeur en elles-mêmes. Cette illusion cache le travail humain et les rapports sociaux qui les produisent.|Le Capital, 1867
+philo|Marx|La plus-value|Selon Marx, le profit du capitaliste vient de la différence entre la valeur produite par l'ouvrier et le salaire qu'il reçoit.|Le Capital, 1867
+philo|Marx|Un héritage controversé|Les régimes communistes du XXe siècle se sont réclamés de Marx. Beaucoup de penseurs distinguent ses analyses de ce que ces régimes en ont fait.|Histoire des idées
+philo|Schopenhauer|Le vouloir-vivre|Pour Schopenhauer, le fond du monde est une force aveugle, le vouloir-vivre, qui pousse tous les êtres à désirer sans fin.|A. Schopenhauer, 1819
+philo|Schopenhauer|Le pendule de la vie|« La vie oscille, comme un pendule, de droite à gauche, de la souffrance à l'ennui. » Le désir insatisfait fait souffrir, satisfait il ennuie.|A. Schopenhauer
+philo|Schopenhauer|Le refuge de l'art|La contemplation de l'art, et surtout la musique, nous libère un moment du désir. Schopenhauer a beaucoup influencé les artistes.|A. Schopenhauer
+philo|Schopenhauer|La compassion|Pour Schopenhauer, le fondement de la morale est la compassion : ressentir la souffrance des autres, y compris des animaux.|A. Schopenhauer, 1840
+philo|Schopenhauer|Influencé par l'Inde|Schopenhauer est l'un des premiers philosophes occidentaux à lire les textes indiens, comme les Upanishads, qu'il admirait.|Histoire de la philosophie
+philo|Kierkegaard|Le père de l'existentialisme|Le Danois Søren Kierkegaard, au XIXe siècle, place l'individu, ses choix et son angoisse au centre de la philosophie.|S. Kierkegaard
+philo|Kierkegaard|L'angoisse|Pour Kierkegaard, l'angoisse naît de la liberté : face à tous les possibles, nous ressentons le « vertige de la liberté ».|Le Concept d'angoisse, 1844
+philo|Kierkegaard|Les trois stades|Il décrit trois manières de vivre : le stade esthétique, à la recherche du plaisir ; le stade éthique, du devoir ; le stade religieux, de la foi.|S. Kierkegaard
+philo|Kierkegaard|Le saut de la foi|Pour Kierkegaard, la foi ne se prouve pas : c'est un saut, un engagement personnel risqué au-delà de la raison.|Crainte et Tremblement, 1843
+philo|Kierkegaard|Des pseudonymes|Kierkegaard publie sous de nombreux pseudonymes, chacun défendant un point de vue différent, pour pousser le lecteur à choisir lui-même.|Histoire de la philosophie
+philo|Wittgenstein|Un philosophe singulier|Né dans une riche famille viennoise, Ludwig Wittgenstein donne sa fortune, devient instituteur, jardinier, puis professeur à Cambridge.|L. Wittgenstein
+philo|Wittgenstein|Le scarabée dans la boîte|Chacun a une boîte avec un « scarabée » que personne d'autre ne peut voir. Pour Wittgenstein, le mot ne peut pas tirer son sens de cet objet privé.|Recherches philosophiques
+philo|Wittgenstein|Se taire|« Ce dont on ne peut parler, il faut le taire. » Ainsi se termine son premier livre, écrit en partie dans les tranchées de la Première Guerre mondiale.|Tractatus, 1921
+philo|Wittgenstein|Le sens, c'est l'usage|Plus tard, Wittgenstein change d'avis : le sens d'un mot, c'est son usage. Le langage est fait de multiples « jeux » avec leurs règles.|Recherches philosophiques, 1953
+philo|Wittgenstein|L'air de famille|Qu'ont en commun tous les jeux ? Rien de précis, mais des ressemblances qui se croisent, comme les traits d'une famille.|Recherches philosophiques
+philo|La logique|L'art de raisonner|La logique étudie les règles du raisonnement valide : comment passer de prémisses vraies à une conclusion nécessairement vraie.|Logique
+philo|La logique|Si… alors…|« S'il pleut, la route est mouillée. Il pleut, donc la route est mouillée. » Mais l'inverse est faux : une route mouillée ne prouve pas qu'il pleut.|Logique
+philo|La logique|Valide ne veut pas dire vrai|Un raisonnement peut être valide avec des prémisses fausses : « Tous les chats volent, Félix est un chat, donc Félix vole. »|Logique
+philo|La logique|L'homme de paille|Ce sophisme consiste à déformer l'argument de l'adversaire pour le réfuter plus facilement.|Logique
+philo|La logique|L'attaque personnelle|Critiquer la personne plutôt que son argument, c'est un argument « ad hominem ». Un menteur peut dire vrai.|Logique
+philo|L'amitié|Trois sortes d'amitié|Aristote distingue l'amitié d'utilité, l'amitié de plaisir et l'amitié vertueuse, où l'on aime l'autre pour ce qu'il est.|Aristote, Éthique à Nicomaque
+philo|L'amitié|Un autre soi-même|Pour Aristote, l'ami véritable est « un autre soi-même ». Nul ne voudrait vivre sans amis, même avec tous les autres biens.|Aristote
+philo|L'amitié|Épicure et l'amitié|Pour Épicure, de tous les biens que procure la sagesse, l'amitié est de loin le plus grand.|Épicure, Maximes capitales
+philo|L'amitié|Amitié et politique|Pour les Grecs, l'amitié entre citoyens tient la cité unie. Sans elle, les lois ne suffisent pas.|Aristote
+philo|L'amitié|Les amis en ligne|Peut-on être vraiment amis sur les réseaux sociaux ? Pour certains philosophes, l'amitié demande du temps partagé et de la présence.|Philosophie contemporaine
+philo|Michel Foucault|Le pouvoir partout|Pour Foucault, le pouvoir n'est pas seulement l'État : il circule dans les écoles, les hôpitaux, les prisons, les savoirs.|M. Foucault
+philo|Michel Foucault|Surveiller et punir|En 1975, Foucault étudie la naissance de la prison. On ne punit plus le corps en public, on surveille et on discipline.|M. Foucault, 1975
+philo|Michel Foucault|Le biopouvoir|Pour Foucault, les États modernes gèrent la vie des populations : natalité, santé, hygiène. Le pouvoir ne fait plus seulement mourir, il fait vivre.|M. Foucault, 1976
+philo|Michel Foucault|L'histoire de la folie|Foucault montre que la façon de traiter les fous a beaucoup changé selon les époques : on les a enfermés à partir du XVIIe siècle.|M. Foucault, 1961
+philo|Michel Foucault|Savoir et pouvoir|Pour Foucault, les savoirs sur l'humain, comme la médecine ou la psychiatrie, sont aussi des moyens de classer et de contrôler.|M. Foucault

@@ -1,0 +1,85 @@
+physique|L'eau, une molécule étrange|H2O|Une molécule d'eau est faite d'un atome d'oxygène et de deux d'hydrogène, disposés en V. Ce V rend la molécule légèrement électrique : un côté positif, un côté négatif.|Chimie
+physique|L'eau, une molécule étrange|Les liaisons hydrogène|Les molécules d'eau s'attirent entre elles par de petites liaisons. Sans elles, l'eau bouillirait vers -80 °C et serait un gaz à température ambiante.|Chimie physique
+physique|L'eau, une molécule étrange|La glace flotte|Presque tous les corps sont plus denses solides que liquides. L'eau fait exception : la glace flotte, ce qui protège la vie sous les lacs gelés.|Physique
+physique|L'eau, une molécule étrange|4 °C au fond des lacs|L'eau liquide est la plus dense vers 4 °C. En hiver, cette eau descend au fond des lacs, où les poissons survivent.|Limnologie
+physique|L'eau, une molécule étrange|Un solvant universel|L'eau dissout de très nombreuses substances, comme le sel ou le sucre. C'est pourquoi elle transporte les nutriments dans les êtres vivants.|Chimie
+physique|La physique en cuisine|La cocotte sous pression|En fermant la casserole, la pression augmente et l'eau bout vers 120 °C au lieu de 100 °C. Les aliments cuisent plus vite.|Thermodynamique
+physique|La physique en cuisine|Le soufflé qui retombe|Au four, l'air des blancs en neige se dilate et fait gonfler le soufflé. À la sortie, l'air refroidit, se contracte, et le soufflé retombe.|Science culinaire
+physique|La physique en cuisine|La plaque à induction|Une plaque à induction crée un champ magnétique qui fait circuler du courant dans le fond métallique de la casserole. C'est la casserole qui chauffe, pas la plaque.|Électromagnétisme
+physique|La physique en cuisine|L'eau bout moins chaud en altitude|Au sommet du mont Blanc, l'eau bout vers 85 °C. Les pâtes y cuisent beaucoup plus lentement.|Thermodynamique
+physique|La physique en cuisine|Le sel sur les routes|Le sel abaisse la température à laquelle l'eau gèle. Une eau salée peut rester liquide à quelques degrés sous zéro.|Physique
+physique|La supraconductivité|Zéro résistance|Refroidis à très basse température, certains matériaux laissent passer le courant sans aucune perte. On parle de supraconductivité.|H. Kamerlingh Onnes, 1911
+physique|La supraconductivité|La lévitation|Un supraconducteur repousse les champs magnétiques. Un aimant posé dessus peut flotter dans l'air, immobile.|Effet Meissner, 1933
+physique|La supraconductivité|Les IRM|Les appareils d'IRM utilisent des bobines supraconductrices refroidies à l'hélium liquide pour créer des champs magnétiques intenses.|Imagerie médicale
+physique|La supraconductivité|Les trains à lévitation|Au Japon, un train à lévitation magnétique supraconducteur a atteint 603 km/h en 2015.|JR Central, 2015
+physique|La supraconductivité|Le rêve de l'ambiante|Trouver un supraconducteur qui fonctionne à température ambiante transformerait le transport d'électricité. Plusieurs annonces se sont révélées fausses.|Physique des matériaux
+physique|Les horloges atomiques|Compter les vibrations|Une horloge atomique mesure la fréquence à laquelle des atomes absorbent la lumière. Ces vibrations sont d'une régularité parfaite.|BIPM
+physique|Les horloges atomiques|La seconde atomique|Depuis 1967, la seconde est définie par 9 192 631 770 oscillations d'un atome de césium.|BIPM, 1967
+physique|Les horloges atomiques|Une seconde en 300 millions d'années|Les meilleures horloges actuelles ne dériveraient que d'une seconde en plusieurs centaines de millions d'années, voire plus.|NIST
+physique|Les horloges atomiques|Mesurer l'altitude par le temps|Le temps passe un peu plus vite en hauteur. Les horloges les plus précises détectent une différence d'altitude de quelques centimètres.|Relativité générale
+physique|Les horloges atomiques|La seconde intercalaire|La rotation de la Terre est irrégulière. On a parfois ajouté une seconde aux horloges pour rester d'accord avec elle, une pratique qui doit cesser vers 2035.|BIPM, 2022
+physique|Les rayons cosmiques|Des particules venues de l'espace|Des particules très énergétiques, surtout des protons, frappent sans cesse l'atmosphère. Elles viennent du Soleil et d'ailleurs dans la galaxie.|Astrophysique
+physique|Les rayons cosmiques|Victor Hess en ballon|En 1912, Victor Hess monte en ballon et mesure une radiation qui augmente avec l'altitude. Elle vient donc du ciel.|V. Hess, 1912
+physique|Les rayons cosmiques|Les gerbes|En percutant l'atmosphère, un rayon cosmique crée une cascade de particules secondaires, dont certaines traversent notre corps en ce moment.|Physique des particules
+physique|Les rayons cosmiques|Les pilotes plus exposés|En altitude, l'atmosphère protège moins. Les équipages d'avion reçoivent davantage de rayonnement que les personnes au sol.|IRSN
+physique|Les rayons cosmiques|Les bugs venus du ciel|Des rayons cosmiques peuvent changer un 0 en 1 dans la mémoire d'un ordinateur. Ce phénomène a déjà perturbé des appareils électroniques.|Électronique
+physique|La foudre|Une étincelle géante|Dans un nuage d'orage, les collisions entre grêlons et cristaux de glace séparent les charges électriques. La foudre décharge cet énorme déséquilibre.|Météo-France
+physique|La foudre|Plus chaude que le Soleil|Le canal de la foudre atteint environ 30 000 °C, plus de cinq fois la température de la surface du Soleil.|Météo-France
+physique|La foudre|Le tonnerre|L'air chauffé brutalement se dilate en explosant : c'est le tonnerre. Comptez les secondes entre l'éclair et le bruit, divisez par 3 : vous avez la distance en kilomètres.|Acoustique
+physique|La foudre|Le paratonnerre|Benjamin Franklin invente au XVIIIe siècle une tige métallique reliée au sol, qui attire la foudre et la conduit sans dégâts.|B. Franklin
+physique|La foudre|La voiture, un refuge|Une voiture protège de la foudre non pas grâce à ses pneus, mais parce que sa carrosserie métallique fait circuler le courant autour des passagers.|Cage de Faraday
+physique|L'électricité statique|Les cheveux qui se dressent|En frottant un ballon sur ses cheveux, on arrache des électrons. Les cheveux, chargés de la même façon, se repoussent et se dressent.|Électrostatique
+physique|L'électricité statique|La décharge de la poignée|Par temps sec, en marchant sur la moquette, on accumule des charges. Elles se libèrent d'un coup en touchant une poignée métallique.|Électrostatique
+physique|L'électricité statique|L'ambre|Les Grecs avaient remarqué que l'ambre frotté attire les petits objets. « Électron » vient du mot grec qui désigne l'ambre.|Thalès
+physique|L'électricité statique|La photocopieuse|Une photocopieuse charge un tambour à l'électricité statique selon l'image à copier. La poudre d'encre s'y colle puis passe sur le papier.|C. Carlson, 1938
+physique|L'électricité statique|Danger dans les stations-service|Une étincelle d'électricité statique peut enflammer des vapeurs d'essence. C'est pourquoi on recommande de ne pas remonter en voiture pendant le plein.|Sécurité
+physique|Les bulles et la tension superficielle|La peau de l'eau|À la surface, les molécules d'eau s'attirent entre elles et forment une sorte de peau tendue. On l'appelle la tension superficielle.|Physique des surfaces
+physique|Les bulles et la tension superficielle|Les gerris|Ces insectes marchent sur l'eau sans couler, portés par la tension superficielle et grâce à leurs pattes couvertes de poils hydrofuges.|Biophysique
+physique|Les bulles et la tension superficielle|Les bulles qui s'assemblent|Dans une mousse, les films de savon se rejoignent toujours par trois, avec des angles de 120°. Joseph Plateau a établi ces règles au XIXe siècle.|J. Plateau, 1873
+physique|Les bulles et la tension superficielle|Le savon|Le savon affaiblit la tension de l'eau et stabilise un film fin. C'est ce qui permet de souffler des bulles qui ne crèvent pas aussitôt.|Chimie
+physique|Les bulles et la tension superficielle|Les couleurs des bulles|Les reflets irisés d'une bulle viennent de la lumière réfléchie par les deux faces du film. Selon son épaisseur, certaines couleurs se renforcent.|Optique
+physique|Le plasma|Le quatrième état|Chauffé très fort, un gaz voit ses atomes perdre leurs électrons. Il devient un plasma, un mélange de particules chargées.|Physique des plasmas
+physique|Le plasma|Le plus courant de l'univers|Les étoiles sont faites de plasma. Plus de 99 % de la matière visible de l'univers est à l'état de plasma.|Astrophysique
+physique|Le plasma|Les néons|Dans un tube néon, le courant électrique transforme le gaz en plasma, qui émet une lumière dont la couleur dépend du gaz.|Physique
+physique|Le plasma|Les éclairs et les aurores|La foudre et les aurores polaires sont des plasmas naturels visibles depuis la Terre.|Physique des plasmas
+physique|Le plasma|La découpe plasma|Dans l'industrie, un jet de plasma très chaud découpe des plaques de métal épaisses avec précision.|Industrie
+physique|Les accélérateurs de particules|Faire collisionner|Un accélérateur pousse des particules presque à la vitesse de la lumière et les fait se percuter. De nouvelles particules naissent du choc.|CERN
+physique|Les accélérateurs de particules|Le LHC|Sous la frontière franco-suisse, le grand collisionneur du CERN est un anneau de 27 kilomètres de circonférence, à environ 100 mètres sous terre.|CERN
+physique|Les accélérateurs de particules|La particule de Higgs|En 2012, le LHC découvre le boson de Higgs, prévu en 1964. Il est lié au mécanisme qui donne leur masse aux particules.|CERN, 2012
+physique|Les accélérateurs de particules|Plus froid que l'espace|Les aimants supraconducteurs du LHC sont refroidis à -271,3 °C, plus froid que l'espace intersidéral.|CERN
+physique|Les accélérateurs de particules|À l'hôpital aussi|De petits accélérateurs servent en radiothérapie pour traiter les cancers, ou pour fabriquer des produits utilisés en imagerie médicale.|Physique médicale
+physique|Les fusées et l'action-réaction|Pousser en arrière pour avancer|Une fusée éjecte des gaz très vite vers l'arrière. En retour, les gaz la poussent vers l'avant : c'est la troisième loi de Newton.|Mécanique
+physique|Les fusées et l'action-réaction|Pas besoin d'air|Une fusée n'a pas besoin de « s'appuyer » sur l'air. Elle fonctionne encore mieux dans le vide spatial.|Mécanique
+physique|Les fusées et l'action-réaction|Emporter son oxygène|Dans l'espace, il n'y a pas d'oxygène pour brûler le carburant. Les fusées emportent donc leur propre oxydant.|Propulsion
+physique|Les fusées et l'action-réaction|Les étages|Une fusée se débarrasse de ses réservoirs vides en route. Plus légère, elle accélère mieux avec le carburant restant.|Propulsion
+physique|Les fusées et l'action-réaction|La vitesse orbitale|Pour rester en orbite basse, il faut atteindre environ 28 000 km/h. L'essentiel du carburant sert à aller vite, pas à monter haut.|Mécanique spatiale
+physique|Les couleurs du ciel|Pourquoi le ciel est bleu|L'air disperse davantage la lumière bleue que la rouge. Ce bleu diffusé nous arrive de toutes les directions du ciel.|Diffusion de Rayleigh
+physique|Les couleurs du ciel|Les couchers de soleil|Le soir, la lumière traverse beaucoup plus d'air. Le bleu est dispersé en route, et seuls l'orange et le rouge nous parviennent.|Optique atmosphérique
+physique|Les couleurs du ciel|L'arc-en-ciel|Chaque goutte de pluie agit comme un prisme : elle réfracte, réfléchit et décompose la lumière du Soleil, placé derrière nous.|Optique atmosphérique
+physique|Les couleurs du ciel|Les nuages blancs|Les gouttes des nuages sont assez grosses pour disperser toutes les couleurs de la même façon. Le mélange paraît blanc, ou gris quand le nuage est épais.|Optique atmosphérique
+physique|Les couleurs du ciel|Le rayon vert|Juste au moment où le Soleil disparaît à l'horizon, on aperçoit parfois un bref éclat vert. Jules Verne en a fait un roman.|J. Verne, 1882
+physique|L'acoustique des salles|Les échos d'une salle|Dans une salle, le son rebondit sur les murs. La réverbération, ce prolongement du son, rend une église solennelle mais une conférence difficile à suivre.|Acoustique architecturale
+physique|L'acoustique des salles|Wallace Sabine|En 1895, ce physicien américain mesure la durée de la réverbération dans un amphithéâtre inaudible. Il fonde l'acoustique des salles moderne.|W. Sabine
+physique|L'acoustique des salles|La chambre anéchoïque|Ses murs couverts de pointes en mousse absorbent presque tous les sons. Le silence y est si profond qu'on entend battre son cœur.|Acoustique
+physique|L'acoustique des salles|La galerie des murmures|Sous certaines coupoles, comme à la cathédrale Saint-Paul de Londres, un chuchotement contre le mur s'entend clairement de l'autre côté.|Lord Rayleigh, 1878
+physique|L'acoustique des salles|Les salles de concert|Les grandes salles modernes, comme la Philharmonie de Paris, sont conçues avec des panneaux et des volumes calculés pour que chaque place entende bien.|Acoustique architecturale
+physique|Le gyroscope|La toupie qui tient debout|Une toupie qui tourne vite résiste aux changements d'orientation de son axe. C'est l'effet gyroscopique.|Mécanique
+physique|Le gyroscope|Le vélo et l'équilibre|L'effet gyroscopique des roues aide un peu un vélo à tenir debout, mais c'est surtout la géométrie de la fourche et les corrections du cycliste qui comptent.|Kooijman et al., 2011
+physique|Le gyroscope|Garder le cap|Les avions, navires et satellites utilisent des gyroscopes pour connaître leur orientation sans repère extérieur.|Navigation inertielle
+physique|Le gyroscope|Dans votre téléphone|Les téléphones contiennent des gyroscopes minuscules, gravés dans le silicium, qui détectent les rotations pour les jeux ou la stabilisation des vidéos.|MEMS
+physique|Le gyroscope|Le télescope Hubble|Hubble utilise des gyroscopes pour rester pointé sur une cible avec une précision extrême. Leur remplacement a nécessité des missions d'astronautes.|NASA, Hubble
+physique|Le froid extrême|-273,15 °C|À -273,15 °C, les atomes seraient presque immobiles. Cette température, le zéro absolu, ne peut jamais être atteinte exactement.|Thermodynamique
+physique|Le froid extrême|L'azote liquide|L'azote devient liquide à -196 °C. On l'utilise pour conserver des cellules, brûler des verrues ou faire des glaces instantanées.|Cryogénie
+physique|Le froid extrême|L'hélium superfluide|Refroidi sous -271 °C, l'hélium liquide coule sans aucune viscosité. Il peut même remonter le long des parois d'un récipient.|P. Kapitsa, 1938
+physique|Le froid extrême|Refroidir avec des lasers|Des lasers bien réglés peuvent ralentir des atomes et les refroidir à quelques millionièmes de degré au-dessus du zéro absolu.|Prix Nobel 1997
+physique|Le froid extrême|Le condensat de Bose-Einstein|À ces températures, des milliers d'atomes se comportent comme un seul super-atome. Prédit en 1924, cet état est obtenu en 1995.|Cornell et Wieman, 1995
+physique|Les miroirs|Le même angle|Un miroir renvoie la lumière avec le même angle qu'elle arrive. C'est pour cela qu'on y voit une image nette.|Optique
+physique|Les miroirs|Gauche et droite inversées ?|Un miroir n'inverse pas vraiment la gauche et la droite : il inverse l'avant et l'arrière. Nous interprétons l'image comme une personne retournée.|Optique
+physique|Les miroirs|Le miroir de verre|Les miroirs modernes sont du verre recouvert d'une fine couche d'argent ou d'aluminium. Venise en avait le secret au XVIe siècle.|Histoire des techniques
+physique|Les miroirs|Les miroirs courbes|Un miroir concave grossit ou concentre la lumière, comme les miroirs de maquillage. Un miroir convexe agrandit le champ de vision, comme aux carrefours.|Optique
+physique|Les miroirs|Les miroirs sur la Lune|Les astronautes d'Apollo ont laissé des réflecteurs sur la Lune. En y renvoyant un laser, on mesure la distance Terre-Lune à quelques millimètres près.|Télémétrie laser
+physique|La fusion nucléaire|L'énergie des étoiles|Dans le Soleil, des noyaux d'hydrogène fusionnent pour former de l'hélium. Une petite partie de leur masse se transforme en énorme quantité d'énergie.|Astrophysique
+physique|La fusion nucléaire|Fission et fusion|La fission casse des noyaux lourds, comme l'uranium. La fusion assemble des noyaux légers. La fusion produit peu de déchets à vie longue.|Physique nucléaire
+physique|La fusion nucléaire|Iter|En Provence, 35 pays construisent Iter, un réacteur expérimental destiné à prouver qu'on peut produire plus d'énergie qu'on en consomme par fusion.|Iter
+physique|La fusion nucléaire|Un plasma à 150 millions de degrés|Pour fusionner, les noyaux doivent être très chauds. Dans un tokamak, le plasma est maintenu par des champs magnétiques, sans toucher les parois.|Physique des plasmas
+physique|La fusion nucléaire|Un gain d'énergie en 2022|En 2022, un laboratoire américain obtient pour la première fois plus d'énergie de la fusion que l'énergie laser envoyée sur la cible.|Lawrence Livermore National Laboratory, 2022

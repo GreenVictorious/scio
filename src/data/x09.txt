@@ -1,0 +1,85 @@
+art|Michel-Ange|Sculpteur avant tout|Michel-Ange se considérait d'abord comme sculpteur. Pour lui, la statue existe déjà dans le bloc de marbre : il suffit d'enlever le superflu.|Michel-Ange
+art|Michel-Ange|Le David|De 1501 à 1504, il sculpte dans un bloc abandonné un David de plus de 5 mètres. La statue devient le symbole de la liberté de Florence.|Galleria dell'Accademia
+art|Michel-Ange|Le plafond de la chapelle Sixtine|De 1508 à 1512, il peint seul plus de 500 m² de fresques, debout sur un échafaudage, la tête renversée. La Création d'Adam en est la scène la plus célèbre.|Musées du Vatican
+art|Michel-Ange|Le Jugement dernier|Plus de vingt ans après le plafond, il peint le mur de l'autel. Ses nus choquent : on fait plus tard couvrir certaines parties de draperies.|Musées du Vatican
+art|Michel-Ange|Architecte de Saint-Pierre|À plus de 70 ans, Michel-Ange dessine l'immense coupole de la basilique Saint-Pierre de Rome, achevée après sa mort.|Histoire de l'architecture
+art|Rembrandt|Le maître de la lumière|Le Néerlandais Rembrandt, au XVIIe siècle, fait surgir ses personnages de l'ombre par des éclairages dramatiques.|Rijksmuseum
+art|Rembrandt|La Ronde de nuit|Ce grand tableau de 1642 montre une compagnie de milice en mouvement. Le vernis jauni l'avait assombri, d'où son surnom : la scène se passe en fait de jour.|Rijksmuseum
+art|Rembrandt|Se peindre soi-même|Rembrandt a fait près de 80 autoportraits, de sa jeunesse à sa vieillesse. Ils forment une sorte d'autobiographie peinte.|Rembrandt
+art|Rembrandt|De la gloire à la ruine|Riche et célèbre, Rembrandt dépense sans compter. Il fait faillite en 1656 et doit vendre sa maison et ses collections.|Biographie de Rembrandt
+art|Rembrandt|L'eau-forte|Rembrandt est aussi un graveur génial. Ses eaux-fortes, gravées à l'acide, se diffusent dans toute l'Europe.|Histoire de l'estampe
+art|Vermeer|Le peintre du silence|Johannes Vermeer peint des scènes paisibles d'intérieur : une femme qui lit une lettre, une laitière qui verse du lait.|Mauritshuis
+art|Vermeer|La Jeune Fille à la perle|Ce visage tourné vers nous n'est pas un portrait mais une « tronie », une figure de fantaisie. Il a inspiré un roman et un film.|Mauritshuis
+art|Vermeer|Oublié puis redécouvert|Après sa mort, Vermeer tombe dans l'oubli. Au XIXe siècle, le critique Théophile Thoré-Bürger le redécouvre et le fait admirer de toute l'Europe.|T. Thoré-Bürger, 1866
+art|Vermeer|La chambre noire ?|Certains pensent que Vermeer utilisait une camera obscura pour composer ses tableaux. Le débat n'est pas tranché.|P. Steadman, 2001
+art|Vermeer|Le bleu outremer|Vermeer utilisait généreusement le précieux bleu outremer, tiré du lapis-lazuli, même pour les ombres.|Techniques de peinture
+art|Van Gogh|Une carrière de dix ans|Vincent van Gogh ne peint que pendant une dizaine d'années, mais laisse plus de 800 tableaux.|Musée Van Gogh
+art|Van Gogh|Les lettres à Théo|Van Gogh écrit des centaines de lettres à son frère Théo, qui le soutient financièrement. Elles racontent sa vie et sa pensée artistique.|Musée Van Gogh
+art|Van Gogh|Arles et le jaune|En 1888, dans le sud de la France, Van Gogh peint les tournesols, sa chambre et des champs éclatants de jaune.|Musée Van Gogh
+art|Van Gogh|La Nuit étoilée|Peinte en 1889 depuis l'asile de Saint-Rémy-de-Provence, la Nuit étoilée montre un ciel tourbillonnant au-dessus d'un village.|MoMA
+art|Van Gogh|La gloire posthume|Van Gogh vend très peu de son vivant. Aujourd'hui, ses tableaux comptent parmi les plus chers du monde.|Marché de l'art
+art|Caravage|Le clair-obscur violent|Caravage oppose des zones de lumière vive et d'ombre profonde. Ce contraste dramatique influence toute la peinture européenne.|Histoire de l'art
+art|Caravage|Des saints du peuple|Il peint des saints avec les traits de gens de la rue, pieds sales compris. Certaines églises refusent ses tableaux.|Histoire de l'art
+art|Caravage|Un peintre bagarreur|Caravage est souvent arrêté pour des bagarres. En 1606, il tue un homme et doit fuir Rome.|Biographie du Caravage
+art|Caravage|David et Goliath|Dans un de ses derniers tableaux, Caravage donne son propre visage à la tête tranchée de Goliath.|Galerie Borghèse
+art|Caravage|Les caravagesques|Après sa mort en 1610, des peintres de toute l'Europe imitent son style. On les appelle les caravagesques.|Histoire de l'art
+art|Goya|Peintre de la cour|Francisco de Goya devient le peintre du roi d'Espagne. Ses portraits de la famille royale sont pourtant sans flatterie.|Musée du Prado
+art|Goya|Tres de mayo|Goya peint l'exécution de civils espagnols par les soldats de Napoléon en 1808. Un homme en chemise blanche lève les bras face aux fusils.|Musée du Prado
+art|Goya|Les Désastres de la guerre|Dans ses gravures, Goya montre les atrocités de la guerre sans héroïsme. Elles ne sont publiées qu'après sa mort.|Goya
+art|Goya|Les Peintures noires|Vieux et sourd, Goya peint sur les murs de sa maison des scènes sombres, comme Saturne dévorant son fils.|Musée du Prado
+art|Goya|Le sommeil de la raison|« Le sommeil de la raison engendre des monstres. » Cette gravure montre un homme endormi entouré de chauves-souris et de hiboux.|Los Caprichos, 1799
+art|Frida Kahlo|Un accident|À 18 ans, Frida Kahlo est gravement blessée dans un accident de bus. Alitée, elle commence à peindre avec un miroir au-dessus de son lit.|Biographie de Frida Kahlo
+art|Frida Kahlo|Les autoportraits|Sur environ 150 œuvres, une cinquantaine sont des autoportraits. « Je me peins moi-même parce que je suis le sujet que je connais le mieux. »|F. Kahlo
+art|Frida Kahlo|Diego Rivera|Elle épouse le grand muraliste mexicain Diego Rivera. Leur relation passionnée et tumultueuse nourrit son œuvre.|Biographie de Frida Kahlo
+art|Frida Kahlo|La culture mexicaine|Frida porte des robes traditionnelles et peint des symboles mexicains. Elle revendique la culture indigène de son pays.|Musée Frida Kahlo
+art|Frida Kahlo|Une icône mondiale|Peu connue de son vivant en dehors du Mexique, Frida Kahlo est devenue après sa mort une icône de l'art et du féminisme.|Histoire de l'art
+art|Klimt et l'Art nouveau|L'Art nouveau|Vers 1900, l'Art nouveau s'inspire des formes de la nature : tiges, fleurs, courbes. Il touche l'architecture, les meubles et les affiches.|Histoire de l'art
+art|Klimt et l'Art nouveau|Le Baiser|Gustav Klimt peint en 1908 un couple enlacé dans un manteau d'or. Il utilise de vraies feuilles d'or.|Belvédère, Vienne
+art|Klimt et l'Art nouveau|La Sécession viennoise|En 1897, Klimt et d'autres artistes quittent l'académie de Vienne pour créer un art nouveau. Leur devise : « À chaque époque son art. »|Sécession viennoise
+art|Klimt et l'Art nouveau|Les affiches de Mucha|À Paris, l'artiste tchèque Alfons Mucha dessine des affiches pour l'actrice Sarah Bernhardt, avec des femmes aux longs cheveux en volutes.|A. Mucha
+art|Klimt et l'Art nouveau|Les entrées du métro|Les entrées du métro de Paris, dessinées par Hector Guimard, sont l'un des exemples les plus connus de l'Art nouveau.|H. Guimard
+art|L'expressionnisme|Exprimer plutôt que représenter|Au début du XXe siècle, les expressionnistes déforment les formes et exagèrent les couleurs pour exprimer des émotions intenses.|Histoire de l'art
+art|L'expressionnisme|Le Cri|En 1893, Edvard Munch peint une figure hurlant sous un ciel rouge. Il dit avoir ressenti « un cri infini traversant la nature ».|E. Munch
+art|L'expressionnisme|Die Brücke|En 1905, à Dresde, de jeunes artistes fondent « Le Pont ». Ils peignent avec des couleurs violentes et des traits anguleux.|Histoire de l'art
+art|L'expressionnisme|L'art dégénéré|En 1937, les nazis organisent une exposition pour ridiculiser l'art moderne, qualifié de « dégénéré ». Des milliers d'œuvres sont confisquées.|Histoire de l'art
+art|L'expressionnisme|Au cinéma|L'expressionnisme influence le cinéma allemand des années 1920, avec ses décors tordus et ses ombres inquiétantes.|Le Cabinet du docteur Caligari, 1920
+art|L'art abstrait|Ne rien représenter|L'art abstrait ne cherche pas à représenter le monde visible. Il joue avec les formes, les couleurs et les lignes pour elles-mêmes.|Histoire de l'art
+art|L'art abstrait|Kandinsky|Wassily Kandinsky est l'un des pionniers de l'abstraction. Il associait les couleurs à des sons, comme une musique visuelle.|W. Kandinsky, 1911
+art|L'art abstrait|Hilma af Klint|Avant Kandinsky, la Suédoise Hilma af Klint peint des toiles abstraites dès 1906. Elle demande qu'elles restent cachées vingt ans après sa mort.|H. af Klint
+art|L'art abstrait|Mondrian|Piet Mondrian réduit la peinture à des lignes noires et des carrés de couleurs primaires. Son style a inspiré la mode et le design.|P. Mondrian
+art|L'art abstrait|Le carré noir|En 1915, Kasimir Malevitch expose un simple carré noir sur fond blanc. Pour lui, c'est le point zéro de la peinture.|K. Malevitch, 1915
+art|Le fauvisme|Des fauves au Salon|En 1905, un critique voit une statue classique au milieu de toiles aux couleurs violentes : « Donatello parmi les fauves ! » Le nom reste.|L. Vauxcelles, 1905
+art|Le fauvisme|La couleur libérée|Les fauves peignent un visage en vert ou un arbre en rouge. La couleur n'imite plus la réalité, elle exprime une sensation.|Histoire de l'art
+art|Le fauvisme|Matisse|Henri Matisse est la figure principale du fauvisme. Il cherchait un art « d'équilibre, de pureté et de tranquillité ».|H. Matisse
+art|Le fauvisme|Les papiers découpés|À la fin de sa vie, malade, Matisse découpe des formes dans du papier peint à la gouache. Il dit « dessiner avec des ciseaux ».|H. Matisse
+art|Le fauvisme|Collioure|À l'été 1905, Matisse et Derain peignent ensemble à Collioure, petit port catalan. La lumière du Sud les pousse vers des couleurs éclatantes.|Histoire de l'art
+art|Les mosaïques|Des milliers de petits cubes|Une mosaïque assemble de petits morceaux de pierre, de verre ou de céramique, les tesselles, pour former une image.|Techniques artistiques
+art|Les mosaïques|Les mosaïques de Pompéi|Les maisons romaines de Pompéi étaient ornées de mosaïques. La plus célèbre montre Alexandre le Grand au combat.|Musée archéologique de Naples
+art|Les mosaïques|Ravenne|En Italie, les églises de Ravenne conservent des mosaïques byzantines du VIe siècle, aux fonds d'or étincelants.|Unesco
+art|Les mosaïques|Les tesselles dorées|Pour les fonds d'or, on prend une feuille d'or entre deux couches de verre. Légèrement inclinées, les tesselles scintillent à la lumière des bougies.|Techniques artistiques
+art|Les mosaïques|La maison Picassiette|À Chartres, Raymond Isidore, dit Picassiette, couvre sa maison de mosaïques faites de vaisselle cassée, de 1938 à 1964.|Maison Picassiette
+art|La tapisserie|La tapisserie de l'Apocalypse|À Angers, cette tenture du XIVe siècle, longue de plus de 100 mètres à l'origine, illustre le dernier livre de la Bible. C'est la plus grande du Moyen Âge conservée.|Château d'Angers
+art|La tapisserie|La Dame à la licorne|Ces six tapisseries de la fin du Moyen Âge représentent les cinq sens, et une sixième, mystérieuse, intitulée « À mon seul désir ».|Musée de Cluny
+art|La tapisserie|Les Gobelins|Au XVIIe siècle, Louis XIV crée la manufacture royale des Gobelins, à Paris, pour fabriquer tapisseries et meubles de luxe.|Mobilier national
+art|La tapisserie|Le chauffage des châteaux|Les tapisseries ne servaient pas qu'à décorer : elles isolaient les murs froids des châteaux et se transportaient d'une résidence à l'autre.|Histoire médiévale
+art|La tapisserie|Aubusson|La tapisserie d'Aubusson, dans la Creuse, est inscrite au patrimoine culturel immatériel de l'Unesco depuis 2009.|Unesco, 2009
+art|L'art aborigène|L'un des plus anciens arts vivants|Les Aborigènes d'Australie peignent sur la roche depuis des dizaines de milliers d'années. Leur tradition artistique est l'une des plus anciennes encore pratiquées.|Archéologie australienne
+art|L'art aborigène|Les récits du Temps du rêve|Les peintures racontent souvent le « Temps du rêve », les récits de la création du monde par les êtres ancestraux.|Culture aborigène
+art|L'art aborigène|Les points|La peinture à points, très connue, se développe dans les années 1970 à Papunya, quand des aînés transposent sur toile des motifs sacrés.|Papunya Tula
+art|L'art aborigène|Des cartes du territoire|Beaucoup d'œuvres sont aussi des cartes : elles représentent points d'eau, chemins et lieux sacrés.|Culture aborigène
+art|L'art aborigène|Le style rayons X|En Terre d'Arnhem, des peintures montrent les animaux avec leurs os et leurs organes visibles, comme vus aux rayons X.|Art rupestre
+art|Les jardins|Le jardin à la française|À Versailles, André Le Nôtre dessine des jardins géométriques, avec des allées droites et des bassins. La nature y est maîtrisée.|A. Le Nôtre
+art|Les jardins|Le jardin à l'anglaise|Au XVIIIe siècle, les Anglais imitent une nature sauvage : chemins sinueux, prairies, fausses ruines. Tout y est pourtant calculé.|Histoire des jardins
+art|Les jardins|Le jardin zen|Au Japon, certains jardins sont faits de gravier ratissé et de quelques rochers. Ils invitent à la méditation.|Ryōan-ji
+art|Les jardins|Les jardins persans|Le jardin persan est divisé en quatre par des canaux d'eau. Il représente le paradis, mot qui vient d'ailleurs du persan.|Unesco
+art|Les jardins|Les jardins suspendus modernes|Des architectes couvrent aujourd'hui murs et toits de végétation. Le botaniste Patrick Blanc a inventé le mur végétal moderne.|P. Blanc
+art|Les faussaires|Van Meegeren|Dans les années 1940, Han van Meegeren vend de faux Vermeer, dont un au nazi Göring. Accusé de collaboration, il prouve son innocence en peignant un faux devant témoins.|Histoire de l'art
+art|Les faussaires|Démasquer un faux|Les experts analysent les pigments, la toile et les couches de peinture. Un pigment inventé après la date supposée trahit le faussaire.|Science de la conservation
+art|Les faussaires|Wolfgang Beltracchi|Ce faussaire allemand a inventé des tableaux « inédits » de grands peintres. Il est démasqué en 2010 à cause d'un blanc de titane anachronique.|Affaire Beltracchi
+art|Les faussaires|Les copies légales|Copier un tableau n'est pas interdit. Au Louvre, des copistes travaillent devant les œuvres, mais leur toile doit avoir une taille différente.|Musée du Louvre
+art|Les faussaires|Des faux dans les musées|Des experts estiment qu'une part importante des œuvres en circulation sur le marché pourrait être fausse ou mal attribuée.|Marché de l'art
+art|La restauration des œuvres|Nettoyer sans abîmer|Les restaurateurs retirent les vernis jaunis et la saleté, avec des solvants doux et des cotons, centimètre par centimètre.|Centre de recherche et de restauration des musées de France
+art|La restauration des œuvres|Une intervention réversible|La règle d'or : tout ce que le restaurateur ajoute doit pouvoir être retiré plus tard sans dommage pour l'œuvre.|Charte de Venise, 1964
+art|La restauration des œuvres|La chapelle Sixtine nettoyée|La restauration de la Sixtine, dans les années 1980-1990, révèle des couleurs vives sous des siècles de fumée de bougie. Certains la trouvent trop radicale.|Musées du Vatican
+art|La restauration des œuvres|L'Ecce Homo de Borja|En 2012, une paroissienne âgée tente de restaurer une fresque en Espagne. Le résultat, très maladroit, fait le tour du monde et attire des touristes.|Borja, 2012
+art|La restauration des œuvres|La renaissance de Notre-Dame|Après l'incendie de 2019, des centaines d'artisans ont restauré la cathédrale, rouverte en décembre 2024.|Établissement public Notre-Dame

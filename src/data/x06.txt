@@ -1,0 +1,85 @@
+psycho|Les phobies|Une peur démesurée|Une phobie est une peur intense et irrationnelle face à un objet ou une situation précise, qui pousse à l'éviter à tout prix.|Psychiatrie
+psycho|Les phobies|Les plus fréquentes|Les araignées, le vide, les serpents, l'avion, les piqûres : les phobies spécifiques touchent environ une personne sur dix au cours de sa vie.|OMS
+psycho|Les phobies|Une peur héritée ?|Nous développons plus facilement la peur des serpents que celle des prises électriques, pourtant plus dangereuses aujourd'hui. L'évolution nous aurait préparés à certaines peurs.|M. Seligman, 1971
+psycho|Les phobies|L'évitement entretient la peur|Éviter ce qui fait peur soulage sur le moment, mais empêche d'apprendre que la situation n'est pas dangereuse. La peur se renforce.|Thérapies comportementales
+psycho|Les phobies|L'exposition progressive|Le traitement le plus efficace consiste à s'exposer petit à petit à ce qui fait peur, en commençant par des situations faciles.|Thérapies comportementales
+psycho|La jalousie|Une émotion à trois|La jalousie implique trois personnes : soi, un proche et un rival. On craint de perdre une relation importante au profit d'un autre.|Psychologie des émotions
+psycho|La jalousie|Jalousie et envie|L'envie, c'est vouloir ce que l'autre possède. La jalousie, c'est craindre de perdre ce qu'on a. Les deux mots sont souvent confondus.|Psychologie des émotions
+psycho|La jalousie|Chez les bébés aussi|Des bébés de quelques mois réagissent quand leur mère s'occupe d'une poupée qui ressemble à un bébé. La jalousie apparaît très tôt.|Hart et Carrington, 2002
+psycho|La jalousie|Quand elle devient toxique|Surveiller le téléphone de l'autre ou l'isoler de ses amis n'est pas une preuve d'amour mais une forme de contrôle.|Prévention des violences conjugales
+psycho|La jalousie|Apprivoiser sa jalousie|Reconnaître la peur qui se cache derrière, en parler calmement et vérifier ses interprétations aide à ne pas se laisser envahir.|Thérapies cognitives
+psycho|La honte et la culpabilité|Deux émotions différentes|La culpabilité dit « j'ai fait quelque chose de mal ». La honte dit « je suis mauvais ». La première porte sur un acte, la seconde sur soi.|J. Tangney, 2002
+psycho|La honte et la culpabilité|La culpabilité utile|La culpabilité pousse souvent à réparer : s'excuser, corriger son erreur. Elle aide à maintenir les relations.|J. Tangney, 2002
+psycho|La honte et la culpabilité|La honte qui cache|La honte donne envie de disparaître ou de se cacher. Elle pousse parfois à la colère ou au repli plutôt qu'à réparer.|Psychologie des émotions
+psycho|La honte et la culpabilité|Le rougissement|Rougir quand on a honte montre aux autres qu'on reconnaît sa faute. Cela incite souvent à l'indulgence.|Dijk et al., 2011
+psycho|La honte et la culpabilité|Parler apaise|La honte se nourrit du secret. En parler à une personne bienveillante réduit souvent son poids.|B. Brown
+psycho|L'empathie|Se mettre à la place de l'autre|L'empathie consiste à comprendre et partager ce que ressent une autre personne, tout en sachant que ce n'est pas soi.|Psychologie sociale
+psycho|L'empathie|Deux empathies|L'empathie cognitive, c'est comprendre ce que l'autre pense. L'empathie affective, c'est ressentir avec lui. On peut avoir l'une sans l'autre.|Psychologie sociale
+psycho|L'empathie|La contagion des pleurs|Dans une maternité, quand un nourrisson pleure, d'autres se mettent à pleurer. C'est peut-être une forme primitive d'empathie.|Sagi et Hoffman, 1976
+psycho|L'empathie|Les limites de l'empathie|Nous ressentons plus d'empathie pour une victime identifiée que pour des milliers de victimes anonymes. L'empathie est partiale.|P. Bloom, 2016
+psycho|L'empathie|La fatigue de compassion|Les soignants exposés en permanence à la souffrance peuvent s'épuiser émotionnellement. Prendre soin de soi les aide à continuer à aider.|Psychologie du travail
+psycho|Les addictions|Qu'est-ce qu'une addiction ?|L'addiction, c'est la perte de contrôle face à un produit ou un comportement, malgré ses conséquences négatives.|OMS
+psycho|Les addictions|Le circuit de la récompense|Les drogues et certains comportements activent fortement un circuit du cerveau qui libère de la dopamine, lié à la motivation et au désir.|Neurosciences
+psycho|Les addictions|La tolérance et le manque|Avec le temps, il faut des doses plus fortes pour le même effet. À l'arrêt, des symptômes de manque apparaissent.|Addictologie
+psycho|Les addictions|Le parc à rats|Des rats isolés en cage consomment beaucoup d'eau droguée. Dans un « parc » plein de compagnons et de jeux, ils en prennent bien moins.|B. Alexander, 1981
+psycho|Les addictions|Les addictions sans drogue|Les jeux d'argent peuvent provoquer une véritable addiction. L'OMS reconnaît aussi le trouble du jeu vidéo depuis 2019.|OMS, 2019
+psycho|L'ennui|Une émotion méconnue|L'ennui survient quand on ne parvient pas à s'engager dans une activité. C'est un signal qu'il faut changer quelque chose.|Psychologie des émotions
+psycho|L'ennui|Plutôt un choc que l'ennui|Dans une expérience, beaucoup de participants laissés seuls 15 minutes préfèrent s'infliger une légère décharge électrique plutôt que de rester avec leurs pensées.|Wilson et al., 2014
+psycho|L'ennui|L'ennui créatif|Après une tâche ennuyeuse, des participants trouvent plus d'idées originales. L'ennui laisse l'esprit vagabonder.|Mann et Cadman, 2014
+psycho|L'ennui|Les écrans contre l'ennui|Le téléphone permet de ne jamais s'ennuyer. Certains chercheurs s'inquiètent que nous perdions ces moments où l'esprit se repose et rêvasse.|Psychologie
+psycho|L'ennui|L'ennui au travail|Un travail trop facile ou trop répétitif peut être aussi épuisant qu'un travail trop dur. On parle parfois de « bore-out ».|Psychologie du travail
+psycho|La nostalgie|Une maladie de soldats|Le mot « nostalgie » est inventé en 1688 par un médecin suisse pour décrire le mal du pays des soldats loin de chez eux. On la croyait mortelle.|J. Hofer, 1688
+psycho|La nostalgie|Une émotion douce-amère|La nostalgie mêle tristesse de ce qui est passé et plaisir du souvenir. Elle est éprouvée dans toutes les cultures.|Psychologie des émotions
+psycho|La nostalgie|Elle réconforte|Penser à de bons souvenirs augmente le sentiment d'être aimé et donne un sens à sa vie. La nostalgie aide en période de solitude.|C. Sedikides
+psycho|La nostalgie|Le pic de réminiscence|Nous nous souvenons surtout des événements vécus entre 10 et 30 ans. Ce sont souvent les musiques de cette période qui nous émeuvent le plus.|Psychologie de la mémoire
+psycho|La nostalgie|Le marketing nostalgique|Les marques rééditent des produits rétro et les studios des suites de vieux films. Elles savent que la nostalgie donne envie d'acheter.|Marketing
+psycho|Le syndrome de l'imposteur|Se sentir un imposteur|Malgré leurs réussites, certaines personnes pensent ne pas mériter leur place et craignent d'être « démasquées ».|Clance et Imes, 1978
+psycho|Le syndrome de l'imposteur|Très répandu|Une grande majorité de personnes ressentent ce sentiment à un moment de leur vie, y compris des personnes très reconnues.|Psychologie
+psycho|Le syndrome de l'imposteur|La chance comme explication|La personne attribue ses succès à la chance ou aux autres, et ses échecs à son incompétence.|Clance et Imes, 1978
+psycho|Le syndrome de l'imposteur|L'effet Dunning-Kruger inversé|Les débutants surestiment parfois leurs compétences, tandis que les plus compétents les sous-estiment, car ils voient ce qu'ils ignorent encore.|Kruger et Dunning, 1999
+psycho|Le syndrome de l'imposteur|Le dépasser|Noter ses réussites, en parler, et accepter qu'on n'a pas besoin de tout savoir pour être légitime aident à réduire ce sentiment.|Psychologie
+psycho|La résilience|Rebondir|La résilience désigne la capacité à se reconstruire après une épreuve. Le mot vient de la physique, où il décrit la résistance d'un matériau aux chocs.|B. Cyrulnik
+psycho|La résilience|Les enfants de Kauai|Une étude a suivi tous les enfants nés en 1955 sur une île d'Hawaï. Un tiers des enfants à risque sont devenus des adultes épanouis.|E. Werner, 1955-1995
+psycho|La résilience|Le tuteur de résilience|Pour Boris Cyrulnik, une personne bienveillante, un enseignant, un voisin, peut suffire à aider un enfant blessé à se reconstruire.|B. Cyrulnik
+psycho|La résilience|Pas un super-pouvoir|La résilience n'est pas une qualité qu'on a ou pas. Elle dépend beaucoup de l'entourage, des ressources et du contexte.|Psychologie
+psycho|La résilience|Grandir après un traumatisme|Certaines personnes disent avoir changé positivement après une épreuve : nouvelles priorités, liens plus forts. On parle de croissance post-traumatique.|Tedeschi et Calhoun, 1996
+psycho|Les stéréotypes|Des raccourcis mentaux|Un stéréotype est une croyance simplifiée sur un groupe. Il aide à trier l'information, mais déforme notre perception des individus.|Psychologie sociale
+psycho|Les stéréotypes|La menace du stéréotype|Rappeler à des personnes un stéréotype négatif sur leur groupe, juste avant un test, peut faire baisser leurs résultats.|Steele et Aronson, 1995
+psycho|Les stéréotypes|Les associations implicites|Des tests de temps de réaction montrent que nous associons parfois des groupes à des qualités, même sans le vouloir consciemment.|Greenwald et al., 1998
+psycho|Les stéréotypes|L'effet Golem|À l'inverse de l'effet Pygmalion, des attentes négatives envers quelqu'un peuvent faire baisser ses performances, par de petits signaux de découragement.|Babad et al., 1982
+psycho|Les stéréotypes|Le contact réduit les préjugés|Fréquenter des membres d'autres groupes, à égalité et autour d'un objectif commun, réduit souvent les préjugés.|G. Allport, 1954
+psycho|La timidité|Timide ou introverti ?|Un timide aimerait aller vers les autres mais a peur du jugement. Un introverti apprécie simplement le calme et la solitude.|Psychologie de la personnalité
+psycho|La timidité|L'effet projecteur|Nous croyons que les autres remarquent nos maladresses bien plus qu'ils ne le font réellement.|Gilovich et al., 2000
+psycho|La timidité|La timidité chez l'enfant|Certains bébés réagissent plus fortement à la nouveauté. Ce tempérament prédit en partie une timidité plus tard.|J. Kagan
+psycho|La timidité|L'anxiété sociale|Quand la peur du regard des autres devient handicapante au quotidien, on parle d'anxiété sociale. Elle se soigne bien.|Psychiatrie
+psycho|La timidité|De petits défis|Poser une question en public, saluer un voisin : multiplier les petits défis réduit peu à peu l'appréhension.|Thérapies comportementales
+psycho|Le rire|Plus vieux que l'humour|Les grands singes rient quand on les chatouille ou qu'ils jouent. Le rire existait avant le langage.|Davila-Ross et al., 2009
+psycho|Le rire|Un signal social|Nous rions jusqu'à 30 fois plus quand nous sommes avec d'autres que seuls. Le rire sert surtout à créer du lien.|R. Provine, 2000
+psycho|Le rire|On ne se chatouille pas soi-même|Le cerveau prévoit les sensations de nos propres mouvements et les atténue. La chatouille perd sa surprise.|Blakemore et al., 1998
+psycho|Le rire|La contagion|Entendre rire donne envie de rire. Les rires enregistrés des séries comiques exploitent ce phénomène.|Psychologie sociale
+psycho|Le rire|L'épidémie de rire|En 1962, en Tanzanie, une crise de rire collective se répand dans des écoles. Certaines doivent fermer pendant des semaines.|Épidémie de rire du Tanganyika, 1962
+psycho|La psychologie des foules|Gustave Le Bon|En 1895, Le Bon décrit la foule comme irrationnelle et contagieuse. Ses idées ont influencé les dirigeants, mais ont beaucoup été critiquées.|G. Le Bon, 1895
+psycho|La psychologie des foules|Le mythe de la panique|Lors des catastrophes, les foules paniquent rarement. Les gens s'entraident souvent et évacuent de façon ordonnée.|J. Drury
+psycho|La psychologie des foules|L'effet du témoin|Plus il y a de témoins d'une urgence, moins chacun se sent responsable d'agir. Chacun attend que quelqu'un d'autre intervienne.|Darley et Latané, 1968
+psycho|La psychologie des foules|Les mouvements de foule|Dans une foule très dense, les drames viennent rarement de la panique. Ils viennent de la pression physique : on ne peut plus bouger.|Physique des foules
+psycho|La psychologie des foules|La sagesse des foules|En 1906, Francis Galton remarque que la moyenne des estimations du poids d'un bœuf par 800 personnes est presque exacte.|F. Galton, 1907
+psycho|Le mensonge|Tout le monde ment|Selon certaines études, la plupart des gens disent un ou deux petits mensonges par jour, souvent pour ne pas blesser.|DePaulo et al., 1996
+psycho|Le mensonge|Les enfants apprennent à mentir|Vers 3 ou 4 ans, les enfants commencent à mentir. C'est un signe qu'ils comprennent que les autres ont des pensées différentes.|K. Lee
+psycho|Le mensonge|Un regard fuyant ?|On croit que les menteurs évitent le regard. C'est faux : les indices du mensonge sont faibles, et la plupart des gens ne font guère mieux que le hasard.|Bond et DePaulo, 2006
+psycho|Le mensonge|Le détecteur de mensonge|Le polygraphe mesure le stress, pas le mensonge. Un innocent anxieux peut échouer, un menteur calme peut réussir.|National Research Council, 2003
+psycho|Le mensonge|Mentir fatigue|Mentir demande d'inventer, de se souvenir et de surveiller l'autre. Poser des questions inattendues met les menteurs en difficulté.|A. Vrij
+psycho|Le jeu chez l'enfant|Jouer, c'est apprendre|Par le jeu, l'enfant explore, imagine, apprend les règles sociales et maîtrise ses émotions. Ce n'est pas une perte de temps.|Psychologie du développement
+psycho|Le jeu chez l'enfant|Le jeu symbolique|Vers 2 ans, l'enfant fait « comme si » : un bâton devient un cheval. Cette capacité est liée au langage et à l'imagination.|J. Piaget
+psycho|Le jeu chez l'enfant|L'ami imaginaire|Beaucoup d'enfants ont un ami imaginaire. Ce n'est pas un signe de trouble : ces enfants sont souvent sociables et imaginatifs.|M. Taylor, 1999
+psycho|Le jeu chez l'enfant|Le jeu libre|Les jeux sans adultes ni règles imposées apprennent à négocier, à résoudre des conflits et à prendre des risques mesurés.|P. Gray
+psycho|Le jeu chez l'enfant|Le jeu chez les animaux|Les jeunes mammifères jouent à se battre ou à se poursuivre. Le jeu prépare aux compétences de l'âge adulte.|Éthologie
+psycho|Les faux souvenirs|Un souvenir n'est pas un film|Se souvenir n'est pas rejouer un film : le cerveau reconstruit le souvenir à chaque fois, et peut le modifier.|F. Bartlett, 1932
+psycho|Les faux souvenirs|Perdu au centre commercial|Elizabeth Loftus a réussi à faire croire à des adultes qu'ils s'étaient perdus enfants dans un magasin, un événement inventé.|Loftus et Pickrell, 1995
+psycho|Les faux souvenirs|Les mots changent le souvenir|Après avoir vu un accident, les témoins estiment une vitesse plus élevée si on leur parle de voitures qui se sont « écrasées » plutôt que « touchées ».|Loftus et Palmer, 1974
+psycho|Les faux souvenirs|Les témoins oculaires|De nombreuses erreurs judiciaires, révélées par l'ADN, reposaient sur des témoins sincères mais qui se trompaient.|Innocence Project
+psycho|Les faux souvenirs|Les souvenirs flash|On croit se souvenir parfaitement de l'annonce d'un grand événement. Pourtant, ces souvenirs changent beaucoup avec le temps, malgré notre certitude.|Neisser et Harsch, 1992
+psycho|Le deuil|Pas d'étapes obligatoires|Les « cinq étapes du deuil » sont célèbres, mais elles ne suivent pas un ordre fixe. Chacun vit le deuil à sa manière.|E. Kübler-Ross, 1969
+psycho|Le deuil|Le double mouvement|Les personnes en deuil alternent entre moments tournés vers la perte et moments tournés vers la vie quotidienne. Cette alternance est saine.|Stroebe et Schut, 1999
+psycho|Le deuil|Le lien continue|Beaucoup de personnes gardent un lien intérieur avec le défunt : lui parler, penser à ce qu'il dirait. Ce n'est pas un refus du deuil.|Klass et al., 1996
+psycho|Le deuil|Le deuil des enfants|Les enfants comprennent peu à peu que la mort est définitive, vers 6 à 8 ans environ. Il vaut mieux leur parler avec des mots simples et vrais.|Psychologie du développement
+psycho|Le deuil|Le deuil prolongé|Quand le chagrin reste intense et empêche de vivre plus d'un an après la perte, on parle de deuil prolongé. Une aide professionnelle peut soulager.|OMS, CIM-11

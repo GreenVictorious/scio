@@ -1,0 +1,85 @@
+jdr|Les classes de personnages|Qu'est-ce qu'une classe ?|Dans beaucoup de jeux, la classe définit le rôle du personnage : guerrier, magicien, voleur, prêtre. Elle détermine ses capacités principales.|Donjons et Dragons
+jdr|Les classes de personnages|Le quatuor classique|Le guerrier encaisse, le magicien lance des sorts puissants, le voleur se faufile et le prêtre soigne. Chacun complète les autres.|Donjons et Dragons, 1974
+jdr|Les classes de personnages|Sortir du cliché|Un guerrier peut être timide, un voleur honnête envers ses amis. Les meilleures histoires naissent quand on joue avec les attentes.|Conseils de joueur
+jdr|Les classes de personnages|Les jeux sans classe|Certains jeux laissent choisir librement ses compétences, sans classe. On gagne en liberté ce qu'on perd en simplicité.|Mécaniques de jeu
+jdr|Les classes de personnages|Chacun son moment|Un bon groupe donne à chaque classe des moments où elle brille : un combat pour le guerrier, une serrure pour le voleur, une énigme pour le mage.|Conseils de meneur
+jdr|Les peuples imaginaires|Les elfes|Grands, gracieux et souvent immortels, les elfes du jeu de rôle descendent en grande partie de ceux de Tolkien, eux-mêmes inspirés des légendes nordiques.|J. R. R. Tolkien
+jdr|Les peuples imaginaires|Les nains|Petits, robustes, mineurs et forgerons, les nains vivent sous les montagnes. Leur goût de l'or et leur rancune sont devenus des traits classiques.|Mythologie nordique
+jdr|Les peuples imaginaires|Les orques|Longtemps simples monstres, les orques sont devenus jouables. De nombreux jeux leur donnent aujourd'hui une culture riche et nuancée.|Jeux de rôle
+jdr|Les peuples imaginaires|Les halfelins|Inspirés des hobbits, les halfelins sont petits, discrets et chanceux. Le nom a été changé pour des raisons de droits d'auteur.|Donjons et Dragons
+jdr|Les peuples imaginaires|Éviter les clichés|Les peuples imaginaires ne doivent pas tous penser pareil. Donner des opinions variées à leurs membres les rend plus vivants et évite les stéréotypes.|Conseils de meneur
+jdr|Les systèmes de magie|Magie dure, magie douce|Une magie « dure » a des règles précises que les joueurs connaissent. Une magie « douce » reste mystérieuse et imprévisible.|B. Sanderson
+jdr|Les systèmes de magie|Les emplacements de sorts|Dans Donjons et Dragons, le magicien prépare ses sorts et les « oublie » une fois lancés. Ce système vient des romans de Jack Vance.|J. Vance
+jdr|Les systèmes de magie|Les points de magie|Beaucoup de jeux donnent une réserve de points qui se vide à chaque sort et se remplit avec le repos. C'est simple et flexible.|Mécaniques de jeu
+jdr|Les systèmes de magie|La magie a un prix|Faire payer la magie, par de la fatigue, de la folie ou un risque d'échec catastrophique, rend chaque sort plus dramatique.|Conseils de meneur
+jdr|Les systèmes de magie|La magie libre|Certains jeux laissent décrire librement l'effet voulu, puis fixent la difficulté selon l'ampleur. Créatif, mais exigeant pour le meneur.|Ars Magica, 1987
+jdr|Les monstres|Le bestiaire|Les jeux de rôle proposent des recueils de monstres avec leurs caractéristiques. Le premier « Monster Manual » paraît en 1977.|TSR, 1977
+jdr|Les monstres|Le dragon|Créature la plus emblématique, le dragon est intelligent, ancien et avide de trésors. L'affronter est souvent le sommet d'une campagne.|Jeux de rôle
+jdr|Les monstres|Les monstres ont des envies|Un monstre devient intéressant quand il a un but : protéger ses petits, chasser pour survivre, obéir à un maître. On peut alors négocier.|Conseils de meneur
+jdr|Les monstres|Le mimique|Ce coffre au trésor qui mord quand on l'ouvre est devenu un classique de l'humour rôliste. Il apprend aux joueurs la prudence.|Donjons et Dragons
+jdr|Les monstres|Montrer plutôt que nommer|Décrire « une créature au souffle brûlant et aux écailles noires » fait plus d'effet que d'annoncer « un dragon noir ».|Conseils de meneur
+jdr|Les pièges et les énigmes|Des pièges justes|Un bon piège laisse des indices : une dalle plus propre, des os au sol, un courant d'air. Les joueurs attentifs doivent pouvoir le deviner.|Conseils de meneur
+jdr|Les pièges et les énigmes|La Tombe des horreurs|Ce module de 1978 est célèbre pour ses pièges mortels. Il a été conçu pour mettre à l'épreuve les joueurs les plus expérimentés.|G. Gygax, 1978
+jdr|Les pièges et les énigmes|L'énigme bloquante|Si toute l'aventure dépend d'une énigme, un groupe bloqué s'ennuie. Prévoir d'autres chemins ou des indices supplémentaires évite l'impasse.|Conseils de meneur
+jdr|Les pièges et les énigmes|Énigmes de joueurs ou de personnages|Faut-il que les joueurs résolvent l'énigme eux-mêmes, ou que les dés du personnage intelligent aident ? Beaucoup de tables mélangent les deux.|Conseils de meneur
+jdr|Les pièges et les énigmes|Le piège qui raconte|Un piège peut dire quelque chose sur le lieu : qui l'a construit, que protégeait-il ? Il enrichit alors l'histoire.|Conseils de meneur
+jdr|Le jeu de rôle en France|L'arrivée dans les années 1980|Le jeu de rôle arrive en France au début des années 1980, porté par des magazines comme Casus Belli, fondé en 1980.|Casus Belli
+jdr|Le jeu de rôle en France|Chroniques Oubliées|Né dans les pages de Casus Belli, Chroniques Oubliées propose une fantasy aux règles simples, pensée pour débuter. Il est publié par Black Book Éditions.|Black Book Éditions
+jdr|Le jeu de rôle en France|Des auteurs créatifs|Des éditeurs français publient des jeux originaux et traduisent les grands titres étrangers. La scène francophone est l'une des plus actives d'Europe.|Communauté rôliste
+jdr|Le jeu de rôle en France|Le financement participatif|Depuis les années 2010, de nombreux jeux de rôle français naissent grâce au financement participatif : les joueurs paient d'avance le livre qu'ils veulent voir exister.|Édition ludique
+jdr|Le jeu de rôle en France|Les conventions|Des festivals réunissent joueurs et auteurs, pour jouer, découvrir des nouveautés et rencontrer d'autres rôlistes.|Communauté rôliste
+jdr|Gérer une table difficile|Le joueur qui monopolise|Quand un joueur prend toute la place, le meneur peut se tourner vers les autres : « Et toi, que fait ton personnage pendant ce temps ? »|Conseils de meneur
+jdr|Gérer une table difficile|Le joueur silencieux|Certains joueurs aiment observer. On peut leur proposer des moments à eux, sans les forcer à parler devant tout le monde.|Conseils de meneur
+jdr|Gérer une table difficile|Les téléphones|Les distractions cassent l'ambiance. Beaucoup de tables conviennent de ranger les téléphones pendant les moments importants.|Conseils de meneur
+jdr|Gérer une table difficile|Le conflit entre joueurs|Si deux joueurs se disputent pour de vrai, mieux vaut faire une pause et en parler hors du jeu plutôt que de laisser la tension monter.|Conseils de meneur
+jdr|Gérer une table difficile|Le joueur qui conteste les règles|Discuter des règles prend du temps. Le meneur peut trancher sur le moment et proposer d'en reparler après la séance.|Conseils de meneur
+jdr|S'inspirer des livres et des films|Voler aux meilleurs|Beaucoup de meneurs adaptent des intrigues de films ou de romans. Les joueurs reconnaissent rarement la source s'ils changent le décor.|Conseils de meneur
+jdr|S'inspirer des livres et des films|L'Appendice N|Dans son guide de 1979, Gary Gygax liste les romans qui l'ont inspiré, comme ceux de Tolkien, Howard ou Leiber. Une mine pour les meneurs.|G. Gygax, 1979
+jdr|S'inspirer des livres et des films|Les séries télévisées|Les séries, avec leurs épisodes et leurs arcs, sont un bon modèle de campagne : chaque séance raconte une histoire et fait avancer l'intrigue principale.|Conseils de meneur
+jdr|S'inspirer des livres et des films|Les documentaires|Un documentaire sur les pirates, les mines ou les monastères donne des détails concrets qui rendent un monde crédible.|Conseils de meneur
+jdr|S'inspirer des livres et des films|Les jeux vidéo|Des mondes de jeux vidéo inspirent les tables, et inversement : beaucoup de jeux vidéo reprennent des règles de jeu de rôle sur table.|Culture ludique
+jdr|Le one-shot|Une histoire en une séance|Un one-shot est une aventure complète jouée en une seule séance. Idéal pour découvrir un jeu ou dépanner une soirée.|Conseils de meneur
+jdr|Le one-shot|Commencer dans l'action|En one-shot, pas le temps de s'installer : on commence souvent au milieu de l'action, avec un objectif clair.|Conseils de meneur
+jdr|Le one-shot|Des personnages prétirés|Fournir des personnages déjà créés, avec des liens entre eux, fait gagner un temps précieux.|Conseils de meneur
+jdr|Le one-shot|Une fin qui marque|Un one-shot peut se permettre une fin tragique ou surprenante, puisque les personnages ne reviendront pas.|Conseils de meneur
+jdr|Le one-shot|Gérer le temps|Prévoir des scènes qu'on peut sauter si le temps manque permet de finir l'histoire à l'heure.|Conseils de meneur
+jdr|La musique et l'ambiance|Une bande-son discrète|Une musique de fond adaptée, sans paroles, renforce l'ambiance. Elle doit rester assez basse pour ne pas couvrir les voix.|Conseils de meneur
+jdr|La musique et l'ambiance|Les bruitages|Une porte qui grince ou un orage soudain, au bon moment, peut faire sursauter toute la table.|Conseils de meneur
+jdr|La musique et l'ambiance|La lumière|Baisser la lumière et allumer quelques bougies pour une partie d'horreur change complètement l'atmosphère.|Conseils de meneur
+jdr|La musique et l'ambiance|Des objets à toucher|Une lettre vieillie, une carte froissée ou un objet à toucher rendent l'histoire tangible.|Conseils de meneur
+jdr|La musique et l'ambiance|Décrire avec les cinq sens|Parler de l'odeur d'humidité, du froid de la pierre ou du goût de la poussière immerge bien plus qu'une description visuelle seule.|Conseils de meneur
+jdr|Le matériel du rôliste|Le minimum|Pour jouer, il suffit souvent de quelques dés, de papier, de crayons et d'imagination. Le reste est optionnel.|Conseils de joueur
+jdr|Le matériel du rôliste|La fiche au crayon|Elle rassemble les caractéristiques, compétences et équipement du personnage. Écrire au crayon permet de mettre à jour facilement.|Conseils de joueur
+jdr|Le matériel du rôliste|L'écran du meneur|Ce paravent cache les notes et les dés du meneur, et rassemble les tables de règles les plus utiles.|Conseils de meneur
+jdr|Le matériel du rôliste|Les cartes de référence|Des cartes avec les sorts ou les objets aident les joueurs à retrouver vite leurs options, sans fouiller le livre.|Conseils de joueur
+jdr|Le matériel du rôliste|Le carnet de campagne|Noter les noms, les lieux et les promesses faites aux personnages non joueurs évite d'oublier des détails d'une séance à l'autre.|Conseils de meneur
+jdr|Le cyberpunk|High tech, low life|Le cyberpunk mêle technologie avancée et société en déclin : mégacorporations, implants, rues sombres et marginaux.|Littérature cyberpunk
+jdr|Le cyberpunk|Neuromancien|Le genre naît dans la littérature avec « Neuromancien » de William Gibson en 1984. Le jeu « Cyberpunk » paraît dès 1988.|W. Gibson, 1984
+jdr|Le cyberpunk|Les implants|Les personnages améliorent leur corps avec des implants : yeux zoom, bras renforcés, puces dans le cerveau. Mais à quel prix pour leur humanité ?|Cyberpunk, 1988
+jdr|Le cyberpunk|Shadowrun|Ce jeu de 1989 mélange cyberpunk et fantasy : des elfes pirates informatiques côtoient des dragons à la tête de multinationales.|FASA, 1989
+jdr|Le cyberpunk|Les missions|Une partie cyberpunk ressemble souvent à un film de casse : un client, un objectif, un plan, et tout qui dérape.|Conseils de meneur
+jdr|Le jeu de rôle historique|Jouer le passé|Certains jeux se déroulent dans des époques réelles : Moyen Âge, Rome antique, Far West, Japon féodal.|Jeux de rôle
+jdr|Le jeu de rôle historique|Exactitude ou aventure ?|Faut-il respecter l'histoire à la lettre ? La plupart des tables préfèrent une ambiance crédible à une précision parfaite.|Conseils de meneur
+jdr|Le jeu de rôle historique|Le fantastique historique|Beaucoup de jeux ajoutent une touche de surnaturel à l'histoire : sorcellerie à la Renaissance, monstres dans les années 1920.|Jeux de rôle
+jdr|Le jeu de rôle historique|Un outil pédagogique|Incarner un personnage du passé aide à comprendre les mentalités et les contraintes d'une époque.|Pédagogie
+jdr|Le jeu de rôle historique|Les sujets sensibles|L'histoire contient de la violence et des injustices. Mieux vaut décider ensemble comment les aborder avant de jouer.|Conseils de meneur
+jdr|Les dilemmes moraux en partie|Pas de bonne réponse|Un bon dilemme oppose deux choix défendables : sauver le village ou poursuivre le méchant. Il révèle qui sont vraiment les personnages.|Conseils de meneur
+jdr|Les dilemmes moraux en partie|Le prisonnier|Que faire d'un ennemi capturé ? Le relâcher, l'emmener, l'exécuter ? Cette situation classique fait souvent débattre la table.|Conseils de meneur
+jdr|Les dilemmes moraux en partie|Les conséquences|Un dilemme marque vraiment quand ses conséquences reviennent plus tard dans l'histoire.|Conseils de meneur
+jdr|Les dilemmes moraux en partie|Les alignements|Donjons et Dragons classe les personnages de loyal à chaotique et de bon à mauvais. Ce système est souvent discuté et assoupli.|Donjons et Dragons
+jdr|Les dilemmes moraux en partie|Respecter la table|Les dilemmes trop durs peuvent mettre mal à l'aise. On en parle avant, et chacun peut demander de passer.|Conseils de meneur
+jdr|Les villes|Une ville vivante|Une ville de jeu de rôle se rend vivante avec quelques lieux marquants, des personnages récurrents et des rumeurs qui circulent.|Conseils de meneur
+jdr|Les villes|Les quartiers|Découper une ville en quartiers, chacun avec son ambiance et son problème, la rend plus facile à gérer et à explorer.|Conseils de meneur
+jdr|Les villes|L'auberge|Le cliché de l'aventure qui commence à l'auberge est si répandu qu'il en devient une plaisanterie entre rôlistes.|Culture rôliste
+jdr|Les villes|Les intrigues urbaines|En ville, les dangers sont souvent sociaux : guildes, politique, crimes, réputation. L'épée sert moins que la parole.|Conseils de meneur
+jdr|Les villes|Un nom, un détail|Pour chaque personnage croisé, un nom et un détail suffisent : un boulanger borgne, une garde qui siffle. Les joueurs s'en souviennent.|Conseils de meneur
+jdr|La mort du personnage|Un moment fort|La mort d'un personnage peut être frustrante ou devenir l'un des moments les plus mémorables d'une campagne.|Conseils de meneur
+jdr|La mort du personnage|Une mort qui a du sens|Mourir en se sacrifiant pour les autres marque davantage qu'un mauvais jet de dés contre un rat géant.|Conseils de meneur
+jdr|La mort du personnage|Les jeux mortels|Certains jeux, comme l'Appel de Cthulhu, assument une forte mortalité. Les joueurs savent que leurs personnages sont fragiles.|Chaosium, 1981
+jdr|La mort du personnage|Revenir dans l'histoire|Le nouveau personnage peut être lié à l'ancien : un frère, un ami, quelqu'un qui reprend sa quête.|Conseils de meneur
+jdr|La mort du personnage|En parler avant|Décider ensemble si la mort est possible, et à quelles conditions, évite les mauvaises surprises.|Conseils de meneur
+jdr|Les prophéties et le destin|Une prophétie floue|Une bonne prophétie peut s'interpréter de plusieurs façons. Les joueurs la découvrent peu à peu en la vivant.|Conseils de meneur
+jdr|Les prophéties et le destin|L'élu|Le cliché du héros élu par le destin peut être détourné : et si la prophétie désignait quelqu'un d'autre ?|Conseils de meneur
+jdr|Les prophéties et le destin|Les visions|Faire vivre des visions aux personnages permet d'annoncer des événements futurs et de créer de l'attente.|Conseils de meneur
+jdr|Les prophéties et le destin|Laisser le choix|Le destin ne doit pas enfermer les joueurs. Une prophétie qui peut être déjouée laisse aux joueurs le sentiment d'agir.|Conseils de meneur
+jdr|Les prophéties et le destin|Œdipe à la table|Comme dans le mythe d'Œdipe, chercher à fuir une prophétie peut être exactement ce qui la réalise.|Mythologie grecque
