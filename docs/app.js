@@ -270,14 +270,16 @@ const chips=()=>{const f=S.follows,o=TIDS.filter(t=>!f.includes(t)),c=t=>`<butto
  $('chips').innerHTML=`<button class="chip" data-chip="pour-toi" aria-pressed="${S.cur==='pour-toi'}">Pour toi</button>`+f.map(c).join('')+(f.length&&o.length?'<span class="sep"></span>':'')+o.map(c).join('')};
 
 /* personalised feed: followed themes first, a dose of discovery, unseen before seen; mostly single micas, now and then a whole series */
-let UNITS=null,POOL={},queue=[],last=null;
+let UNITS=null,POOL={},queue=[],last=null;const BOOT=Date.now();
 let SPOOL={};const SERP=.12;
 const units=()=>{if(UNITS)return UNITS;UNITS={};for(const t of TIDS)UNITS[t]=[];for(const k of all())UNITS[k.t].push([k]);return UNITS};
 const nextSeries=t=>{if(!SPOOL[t])SPOOL[t]=shuffle(Object.keys(SER).filter(g=>SER[g][0].t===t&&SER[g].every(k=>!S.seen[k.id])));return SER[SPOOL[t].shift()]};
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const nextUnit=t=>{if(Math.random()<SERP){const s=nextSeries(t);if(s)return s}if(!POOL[t]||!POOL[t].length){const u=units()[t],un=u.filter(x=>x.some(k=>!S.seen[k.id]));POOL[t]=shuffle(un).concat(shuffle(u.filter(x=>!un.includes(x))))}return POOL[t].shift()};
+const nextUnit=t=>{if(Math.random()<SERP){const s=nextSeries(t);if(s){if(POOL[t])POOL[t]=POOL[t].filter(u=>!s.includes(u[0]));return s}}fill(t);return POOL[t].shift()};
+const fill=t=>{if(!POOL[t]||!POOL[t].length){const u=units()[t],un=u.filter(x=>x.some(k=>!S.seen[k.id]));POOL[t]=shuffle(un).concat(shuffle(u.filter(x=>!un.includes(x))))}};
+const fresh=t=>{fill(t);const u=POOL[t][0];return !!u&&u.some(k=>!S.seen[k.id])};
 const counts=m=>{const c={};for(const id in m){const k=byId(id);if(k)c[k.t]=(c[k.t]||0)+1}return c};
-const weigh=(ts,lk)=>ts.map(t=>[t,Math.min(4,Math.max(.3,1+.12*(S.aff[t]||0)+.25*(lk[t]||0)))]);
+const weigh=(ts,lk)=>ts.map(t=>[t,Math.min(4,Math.max(.3,1+.12*(S.aff[t]||0)+.25*(lk[t]||0)))*(fresh(t)?1:.03)]);
 const draw=w=>{let s=w.reduce((a,x)=>a+x[1],0)*Math.random();for(const [t,v] of w)if((s-=v)<=0)return t;return w[w.length-1][0]};
 const pick=()=>{const out=[];
  if(S.cur!=='pour-toi'){for(let i=0;i<10;i++){const u=nextUnit(S.cur);if(!u)break;out.push({u,d:0})}return out}
@@ -286,7 +288,7 @@ const pick=()=>{const out=[];
  return out};
 /* one unit per screen: scroll down for another topic, swipe sideways (or tap) to go deeper in the same series */
 const unitHTML=(u,d,key)=>u.length>1?`<section class="unit"><div class="lane">${u.map(k=>cardHTML(k,key,d)).join('')}</div></section>`:`<section class="unit">${cardHTML(u[0],key,d,null)}</section>`;
-const openSerie=c=>{const k=byId(c.dataset.id);if(!k||!k.serie)return;const u=c.closest('.unit'),key=c.dataset.key;u.querySelectorAll('.card').forEach(x=>io.unobserve(x));u.outerHTML=unitHTML(SER[k.t+'|'+k.serie],0,key);const f=$('v-feed'),n=[...f.children].find(x=>x.querySelector(`.card[data-id="${CSS.escape(k.id)}"]`));if(!n)return;n.dataset.at=1;arm(f);const r=n.querySelector('.lane');if(r)r.scrollLeft=r.children[k.n-1].offsetLeft};
+const openSerie=(c,dir)=>{const k=byId(c.dataset.id);if(!k||!k.serie)return;const u=c.closest('.unit'),key=c.dataset.key;u.querySelectorAll('.card').forEach(x=>io.unobserve(x));u.outerHTML=unitHTML(SER[k.t+'|'+k.serie],0,key);const f=$('v-feed'),n=[...f.children].find(x=>x.querySelector(`.card[data-id="${CSS.escape(k.id)}"]`));if(!n)return;n.dataset.at=1;arm(f);const r=n.querySelector('.lane');if(!r)return;r.scrollLeft=r.children[k.n-1].offsetLeft;const to=r.children[k.n-1+(dir||0)];if(dir&&to)requestAnimationFrame(()=>r.scrollTo({left:to.offsetLeft,behavior:'smooth'}))};
 const arm=f=>f.querySelectorAll('.unit:not([data-o])').forEach(x=>{x.dataset.o=1;x.querySelectorAll('.card').forEach(c=>io.observe(c));const r=x.querySelector('.lane');if(r&&!x.dataset.at&&r.querySelector('.ser')?.textContent.startsWith('Série')){const cs=[...r.children],i=cs.findIndex(c=>!S.seen[c.dataset.id]);if(i>0&&i<cs.length)r.scrollLeft=cs[i].offsetLeft}});
 const more=()=>{const f=$('v-feed');
  if(!queue.length)queue=pick();if(!queue.length)return;
@@ -490,6 +492,8 @@ document.addEventListener('change',e=>{if(e.target.id==='p-file'){imp(e.target.f
 $('v-feed').addEventListener('dblclick',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button'))return;like(c.dataset.id,true);c.insertAdjacentHTML('beforeend','<svg class="burst" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg>');setTimeout(()=>c.querySelector('.burst')?.remove(),750)});
 let tapT=0,tapAt=0;$('v-feed').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button,a,.up,.kick'))return;const n=Date.now();clearTimeout(tapT);if(n-tapAt<300){tapAt=0;return}tapAt=n;if(String(getSelection())){return}tapT=setTimeout(()=>step(c,1),260)});
 $('v-feed').addEventListener('dblclick',()=>clearTimeout(tapT));
+let sx=0,sy=0;$('v-feed').addEventListener('touchstart',e=>{const t=e.touches[0];sx=t.clientX;sy=t.clientY},{passive:true});
+$('v-feed').addEventListener('touchend',e=>{const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy,c=e.target.closest('.card');if(!c||c.closest('.lane')||Math.abs(dx)<60||Math.abs(dx)<1.5*Math.abs(dy))return;const k=byId(c.dataset.id);if(k&&k.serie){if(dx<0&&k.n<k.of)openSerie(c,1);else if(dx>0&&k.n>1)openSerie(c,-1);else if(dx<0)nextUnitEl(c)}else if(dx<0)nextUnitEl(c)});
 let lastTap=0;$('v-feed').addEventListener('touchend',e=>{if(e.target.closest('button'))return;const n=Date.now();if(n-lastTap<300){e.preventDefault();e.target.dispatchEvent(new MouseEvent('dblclick',{bubbles:true}))}lastTap=n});
 document.addEventListener('keydown',e=>{if(S.view!=='feed'||!$('onb').hidden||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;const f=$('v-feed');if(['ArrowDown','j'].includes(e.key)){e.preventDefault();f.scrollBy({top:f.clientHeight,behavior:'smooth'})}if(['ArrowUp','k'].includes(e.key)){e.preventDefault();f.scrollBy({top:-f.clientHeight,behavior:'smooth'})}const c=f.querySelector('.card.on');if(c&&['ArrowRight','l'].includes(e.key)){e.preventDefault();step(c,1)}if(c&&['ArrowLeft','h'].includes(e.key)){e.preventDefault();step(c,-1)}});
 addEventListener('visibilitychange',()=>{if(document.hidden){leave();save()}else if(S.view==='feed'){const c=document.querySelector('#v-feed .card.on');if(c){curId=c.dataset.id;curT0=Date.now()}}});
@@ -497,7 +501,9 @@ new ResizeObserver(()=>document.documentElement.style.setProperty('--hh',$('hdr'
 
 head();chips();show(S.view==='create'?'me':S.view);feed();if(!S.onb)picker(true);
 fetch('micas.json').then(r=>r.json()).then(a=>{a.forEach((r,i)=>{if(!Array.isArray(r)||!has(r[0])||typeof r[1]!=='string'||typeof r[2]!=='string')return;const k={id:'m'+i,t:r[0],h:r[1],b:r[2],s:typeof r[3]==='string'?r[3]:''};if(typeof r[4]==='string'&&r[4]){k.serie=r[4];const g=k.t+'|'+k.serie;(SER[g]=SER[g]||[]).push(k);k.n=SER[g].length}K.push(k)});for(const g in SER)SER[g].forEach(k=>k.of=SER[g].length);IDX=null;UNITS=null;NX=null;POOL={};SPOOL={};queue=[];
- if(S.view==='feed'){const f=$('v-feed'),c=f.querySelector('.card.on')||f.firstElementChild;if(!c||c.classList.contains('empty')||f.children.length<4)feed()}
+ if(S.view==='feed'){const f=$('v-feed'),c=f.querySelector('.card.on')||f.firstElementChild,u=c&&c.closest('.unit');
+  if(!u||c.classList.contains('empty')||f.children.length<4||(u===f.firstElementChild&&!u.dataset.at&&(S.seen[c.dataset.id]||0)<BOOT))feed();
+  else{while(u.nextElementSibling){u.nextElementSibling.querySelectorAll('.card').forEach(x=>io.unobserve(x));u.nextElementSibling.remove()}more()}}
  if(S.view==='explore')themes();if(S.view==='saved')saved();if(S.view==='me')me();if(S.view==='potes')potes();badge();openShared();openAmi();syncInbox(1)}).catch(()=>{});
 }
 if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;let rl=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!rl){rl=1;location.reload()}});addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{r.update();document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update()})}).catch(()=>{}))}
