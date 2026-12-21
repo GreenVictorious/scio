@@ -48,10 +48,10 @@ header{padding:calc(env(safe-area-inset-top,0px) + 10px) 16px 10px;background:va
 .fv main{grid-row:1/3}
 header{grid-row:1}main{position:relative;min-height:0;grid-row:2}nav{grid-row:3}
 .view{position:absolute;inset:0;overflow-y:auto;overscroll-behavior:contain}
-.feed{overflow-anchor:none;scroll-snap-type:y mandatory;scrollbar-width:none}
+.feed{overflow-anchor:none;touch-action:pan-y;scroll-snap-type:y mandatory;scrollbar-width:none}
 .feed::-webkit-scrollbar{display:none}
 .unit{height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative}
-.lane{height:100%;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.lane{height:100%;display:flex;overflow:hidden;touch-action:pan-y;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
 .lane::-webkit-scrollbar{display:none}
 .lane>.card{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}
 .unit>.card{height:100%}
