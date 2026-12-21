@@ -23,7 +23,9 @@ const TH={
  inventions:{n:'Inventions',c:'#0e7490',f:'#fff'},
  chimie:{n:'Chimie',c:'#10b981',f:'#04261b',dk:1},
  archi:{n:'Architecture',c:'#9a3412',f:'#fff'},
- jeuxvideo:{n:'Jeux vidéo',c:'#7c3aed',f:'#fff'}
+ jeuxvideo:{n:'Jeux vidéo',c:'#7c3aed',f:'#fff'},
+ mode:{n:'Mode',c:'#d4a373',f:'#2b1a0a',dk:1},
+ etiquette:{n:'Étiquette',c:'#a78bfa',f:'#1e1035',dk:1}
 };
 const K=[
 ['histoire','Cléopâtre est plus proche de nous que des pyramides','La grande pyramide date d\'environ 2560 av. J.-C. ; Cléopâtre meurt en 30 av. J.-C. Entre elles, 2 500 ans, plus qu\'entre Cléopâtre et nous. Pourquoi ça surprend : l\'Égypte des pharaons a duré 3 000 ans, et on range toute l\'Antiquité dans la même boîte. Pour Cléopâtre, les pyramides étaient déjà des ruines antiques.','Chronologie de l\'Égypte ancienne'],
@@ -202,6 +204,8 @@ const ART={
  chimie:sv('<ellipse cx="100" cy="184" rx="58" ry="7" fill="var(--m3)"/><path d="M82 24h36v10h-6v44l44 82c5 10-2 20-13 20H57c-11 0-18-10-13-20l44-82V34h-6z" fill="var(--m1)"/><path d="M66 128h68l22 34c4 8-1 14-9 14H53c-8 0-13-6-9-14z" fill="var(--m3)"/><g fill="var(--m2)"><circle cx="92" cy="150" r="7"/><circle cx="112" cy="160" r="5"/><circle cx="104" cy="104" r="5"/><circle cx="98" cy="78" r="4"/></g>'),
  archi:sv('<ellipse cx="100" cy="184" rx="70" ry="7" fill="var(--m3)"/><path d="M28 70L100 26l72 44z" fill="var(--m1)"/><rect x="32" y="74" width="136" height="10" fill="var(--m1)"/><g fill="var(--m1)"><rect x="42" y="90" width="16" height="70"/><rect x="74" y="90" width="16" height="70"/><rect x="110" y="90" width="16" height="70"/><rect x="142" y="90" width="16" height="70"/></g><rect x="26" y="162" width="148" height="14" rx="2" fill="var(--m1)"/><path d="M100 40l26 16H74z" fill="var(--m3)"/>'),
  jeuxvideo:sv('<ellipse cx="100" cy="176" rx="66" ry="7" fill="var(--m3)"/><path d="M62 62h76c26 0 40 30 44 62 3 24-14 34-28 22l-20-18H66l-20 18c-14 12-31 2-28-22 4-32 18-62 44-62z" fill="var(--m1)"/><g fill="var(--m3)"><rect x="52" y="86" width="10" height="30" rx="2"/><rect x="42" y="96" width="30" height="10" rx="2"/></g><g fill="var(--m2)"><circle cx="138" cy="88" r="7"/><circle cx="152" cy="102" r="7"/><circle cx="124" cy="102" r="7"/><circle cx="138" cy="116" r="7"/></g>'),
+ mode:sv('<ellipse cx="100" cy="184" rx="52" ry="7" fill="var(--m3)"/><path d="M92 30a10 10 0 1 1 14 9c-4 2-6 5-6 9v6" stroke="var(--m1)" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M100 54L34 84h132z" stroke="var(--m1)" stroke-width="6" fill="none" stroke-linejoin="round"/><path d="M82 84h36l-4 24 38 68H48l38-68z" fill="var(--m1)"/><path d="M86 108h28" stroke="var(--m3)" stroke-width="6"/><path d="M100 108l-10 68h20z" fill="var(--m2)"/>'),
+ etiquette:sv('<ellipse cx="100" cy="184" rx="62" ry="7" fill="var(--m3)"/><ellipse cx="100" cy="162" rx="74" ry="14" fill="var(--m2)"/><path d="M44 84h112v18c0 34-25 56-56 56S44 136 44 102z" fill="var(--m1)"/><path d="M155 96c24 0 28 36 0 40" stroke="var(--m1)" stroke-width="9" fill="none"/><ellipse cx="100" cy="84" rx="56" ry="10" fill="var(--m3)"/><path d="M84 66c-6-10 6-16 0-28M108 66c-6-10 6-16 0-28" stroke="var(--m2)" stroke-width="5" fill="none" stroke-linecap="round"/>'),
 };
 
 const $=id=>document.getElementById(id);
