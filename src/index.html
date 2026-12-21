@@ -794,8 +794,6 @@ document.addEventListener('click',e=>{
 document.addEventListener('input',e=>{if(e.target.id==='q')search();if(e.target.id==='p-name'){S.name=e.target.value.slice(0,24);save();if(PALS&&S.fr){clearTimeout(nameT);nameT=setTimeout(()=>{if(S.name.trim())api('/v1/name',{m:'POST',b:{n:S.name}}).catch(()=>{})},1500)}const av=document.querySelector('.av');if(av)av.textContent=(S.name.trim()[0]||'?').toUpperCase()}});
 document.addEventListener('change',e=>{if(e.target.id==='p-file'){imp(e.target.files[0]);e.target.value=''}});
 $('v-feed').addEventListener('dblclick',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button'))return;like(c.dataset.id,true);c.insertAdjacentHTML('beforeend','<svg class="burst" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg>');setTimeout(()=>c.querySelector('.burst')?.remove(),750)});
-let tapT=0,tapAt=0;$('v-feed').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button,a,.up,.kick'))return;const n=Date.now();clearTimeout(tapT);if(n-tapAt<300){tapAt=0;return}tapAt=n;if(String(getSelection())){return}tapT=setTimeout(()=>step(c,1),260)});
-$('v-feed').addEventListener('dblclick',()=>clearTimeout(tapT));
 /* sideways gesture: the card follows the finger; release past a third of the width (or a quick flick) to act, else it springs back */
 let G=null;const peek=$('peek');
 const spring=(el,x)=>{if(!el)return;el.style.transition=x?'none':'transform .28s cubic-bezier(.2,.9,.3,1.2)';el.style.transform=x?`translateX(${x}px)`:'';if(!x)setTimeout(()=>{el.style.transition=''},300)};
