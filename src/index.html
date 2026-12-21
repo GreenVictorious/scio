@@ -41,7 +41,7 @@ header{grid-row:1}main{position:relative;min-height:0;grid-row:2}nav{grid-row:3}
 .view{position:absolute;inset:0;overflow-y:auto;overscroll-behavior:contain}
 .feed{overflow-anchor:none;touch-action:pan-y;scroll-snap-type:y mandatory;scrollbar-width:none}
 .feed::-webkit-scrollbar{display:none}
-.unit{height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative}
+.unit{height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;background:#111113}
 .lane{height:100%;display:flex;overflow:hidden;touch-action:pan-y;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
 .lane::-webkit-scrollbar{display:none}
 .lane>.card{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}
@@ -224,6 +224,8 @@ form.addp{grid-template-columns:minmax(0,1fr) auto;gap:8px}
 .pk[aria-pressed=true] .ck{display:grid}
 .onb .ft{padding:12px 16px calc(env(safe-area-inset-bottom,0px) + 14px);border-top:1px solid var(--line);display:grid;gap:6px}
 .skip{min-height:40px;color:var(--mut);font-weight:600}
+#peek{position:fixed;top:50%;z-index:30;max-width:62vw;padding:10px 14px;border-radius:12px;background:#fff;color:#141416;box-shadow:0 4px 18px rgba(0,0,0,.35);font-size:14px;font-weight:700;line-height:1.25;opacity:.82;pointer-events:none;transform:translateY(-50%);transition:transform .15s,opacity .15s}
+#peek.stop{opacity:.7;font-weight:600}#peek.r{right:12px}#peek.l{left:12px}#peek.go{opacity:1;transform:translateY(-50%) scale(1.08)}
 .toast{position:fixed;left:50%;bottom:calc(170px + env(safe-area-inset-bottom,0px));max-width:calc(100vw - 32px);text-align:center;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:99px;font-weight:600;font-size:15px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:30;max-width:calc(100% - 32px);text-align:center}
 .toast.on{opacity:1}
 @media(max-height:760px){.art{padding-top:4px}}
@@ -298,6 +300,7 @@ form.addp{grid-template-columns:minmax(0,1fr) auto;gap:8px}
   </div>
 </div>
 <div class="toast" id="toast" role="status"></div>
+<div id="peek" hidden aria-hidden="true"></div>
 <script>
 {
 const TH={
@@ -608,7 +611,7 @@ const io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)c
  if(curId!==id){leave();curId=id;curT0=Date.now()}
  if(!S.seen[id]){S.seen[id]=Date.now();const d=today();S.hist[d]=(S.hist[d]||0)+1;
   save();head()}
- if($('onb').hidden&&c.closest('.lane')&&!c.previousElementSibling&&!localStorage.getItem('scio-tip')){localStorage.setItem('scio-tip','1');toast('Glisse → pour approfondir · ↓ pour changer de sujet',4200)}
+ if($('onb').hidden&&c.closest('.lane')&&!c.previousElementSibling&&!localStorage.getItem('scio-tip')){localStorage.setItem('scio-tip','1');toast('Glisse vers la gauche pour la suite de la série · vers le haut pour changer de sujet',4600)}
  const cs=$('v-feed').children,u=c.closest('.unit');if(u===cs[cs.length-3]||u===cs[cs.length-1])more()}},{root:$('v-feed'),threshold:.6});
 const feed=firstId=>{const f=$('v-feed');io.disconnect();f.innerHTML='';queue=[];
  const k=firstId&&byId(firstId);
@@ -793,8 +796,22 @@ document.addEventListener('change',e=>{if(e.target.id==='p-file'){imp(e.target.f
 $('v-feed').addEventListener('dblclick',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button'))return;like(c.dataset.id,true);c.insertAdjacentHTML('beforeend','<svg class="burst" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg>');setTimeout(()=>c.querySelector('.burst')?.remove(),750)});
 let tapT=0,tapAt=0;$('v-feed').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('button,a,.up,.kick'))return;const n=Date.now();clearTimeout(tapT);if(n-tapAt<300){tapAt=0;return}tapAt=n;if(String(getSelection())){return}tapT=setTimeout(()=>step(c,1),260)});
 $('v-feed').addEventListener('dblclick',()=>clearTimeout(tapT));
-let sx=0,sy=0;$('v-feed').addEventListener('touchstart',e=>{const t=e.touches[0];sx=t.clientX;sy=t.clientY},{passive:true});
-$('v-feed').addEventListener('touchend',e=>{const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy,c=e.target.closest('.card');if(!c||Math.abs(dx)<50||Math.abs(dx)<1.2*Math.abs(dy))return;if(c.closest('.lane')){step(c,dx<0?1:-1);return}const k=byId(c.dataset.id);if(k&&k.serie){if(dx<0&&k.n<k.of)openSerie(c,1);else if(dx>0&&k.n>1)openSerie(c,-1);else if(dx<0)nextUnitEl(c)}else if(dx<0)nextUnitEl(c)});
+/* sideways gesture: the card follows the finger; release past a third of the width (or a quick flick) to act, else it springs back */
+let G=null;const peek=$('peek');
+const spring=(el,x)=>{if(!el)return;el.style.transition=x?'none':'transform .28s cubic-bezier(.2,.9,.3,1.2)';el.style.transform=x?`translateX(${x}px)`:'';if(!x)setTimeout(()=>{el.style.transition=''},300)};
+const peekOff=()=>{peek.className='';peek.hidden=true};
+$('v-feed').addEventListener('touchstart',e=>{const t=e.touches[0],c=e.target.closest('.card');G=c&&e.touches.length===1?{x:t.clientX,y:t.clientY,t:Date.now(),c,ax:null,r:c.closest('.lane'),k:byId(c.dataset.id),w:c.offsetWidth}:null},{passive:true});
+$('v-feed').addEventListener('touchmove',e=>{if(!G)return;const t=e.touches[0],dx=t.clientX-G.x,dy=t.clientY-G.y;
+ if(!G.ax){if(Math.abs(dx)<9&&Math.abs(dy)<9)return;G.ax=Math.abs(dx)>Math.abs(dy)*1.1?'x':'y';if(G.ax==='x'&&G.r){G.r.style.scrollSnapType='none';G.base=G.c.offsetLeft}}
+ if(G.ax!=='x')return;e.preventDefault();const now=performance.now();if(G.lt)G.v=.6*(G.v||0)+.4*(t.clientX-G.lx)/Math.max(1,now-G.lt);G.lx=t.clientX;G.lt=now;G.dx=dx;const {c,r,k,w}=G,go=Math.abs(dx)>w/3;
+ if(r){const n=dx<0?c.nextElementSibling:c.previousElementSibling;if(n){r.scrollLeft=G.base-dx;spring(c,0.0001)}else{r.scrollLeft=G.base;spring(c,dx*.18);showPeek(dx<0?'Fin de la série · glisse vers le haut':'Début de la série',dx<0?'r':'l',0,1)}return}
+ if(k&&k.serie&&(dx<0?k.n<k.of:k.n>1)){spring(c,dx*.45);showPeek(dx<0?`${k.serie} · partie ${k.n+1}/${k.of}`:`${k.serie} · partie ${k.n-1}/${k.of}`,dx<0?'r':'l',go)}
+ else{spring(c,dx*.15);showPeek(k&&k.serie?(dx<0?'Fin de la série · glisse vers le haut':'Début de la série'):'Pas de suite · glisse vers le haut',dx<0?'r':'l',0,1)}},{passive:false});
+const showPeek=(txt,side,go,stop)=>{peek.hidden=false;peek.textContent=stop?txt:(side==='l'?'← ':'')+txt+(side==='r'?' →':'');peek.className=side+(go?' go':'')+(stop?' stop':'')};
+const endG=()=>{if(!G)return;const g=G;G=null;peekOff();if(g.ax!=='x')return;const {c,r,k,w}=g,dx=g.dx||0,v=g.v||0,pass=Math.abs(dx)>w/3||(Math.abs(dx)>40&&Math.abs(v)>.45&&Math.sign(v)===Math.sign(dx)),dir=dx<0?1:-1;
+ if(r){spring(c,0);const n=dir>0?c.nextElementSibling:c.previousElementSibling,to=pass&&n?n:c;r.scrollTo({left:to.offsetLeft,behavior:'smooth'});setTimeout(()=>{r.style.scrollSnapType=''},450);return}
+ spring(c,0);if(pass&&k&&k.serie&&(dir>0?k.n<k.of:k.n>1))setTimeout(()=>openSerie(c,dir),60)};
+$('v-feed').addEventListener('touchend',endG);$('v-feed').addEventListener('touchcancel',endG);
 let lastTap=0;$('v-feed').addEventListener('touchend',e=>{if(e.target.closest('button'))return;const n=Date.now();if(n-lastTap<300){e.preventDefault();e.target.dispatchEvent(new MouseEvent('dblclick',{bubbles:true}))}lastTap=n});
 document.addEventListener('keydown',e=>{if(S.view!=='feed'||!$('onb').hidden||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;const f=$('v-feed');if(['ArrowDown','j'].includes(e.key)){e.preventDefault();f.scrollBy({top:f.clientHeight,behavior:'smooth'})}if(['ArrowUp','k'].includes(e.key)){e.preventDefault();f.scrollBy({top:-f.clientHeight,behavior:'smooth'})}const c=f.querySelector('.card.on');if(c&&['ArrowRight','l'].includes(e.key)){e.preventDefault();step(c,1)}if(c&&['ArrowLeft','h'].includes(e.key)){e.preventDefault();step(c,-1)}});
 addEventListener('visibilitychange',()=>{if(document.hidden){leave();save()}else if(S.view==='feed'){const c=document.querySelector('#v-feed .card.on');if(c){curId=c.dataset.id;curT0=Date.now()}}});
