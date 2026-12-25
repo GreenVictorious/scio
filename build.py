@@ -95,4 +95,4 @@ self.addEventListener('fetch',e=>{{const u=new URL(e.request.url);
  e.respondWith(fetch(e.request,{{cache:'no-cache'}}).then(r=>{{if(r.ok){{const c=r.clone();caches.open(V).then(x=>x.put(e.request,c))}}return r}}).catch(()=>caches.match(e.request,{{ignoreSearch:true}})));
 }});
 """, encoding='utf8')
-print('built docs/ version', version, '-', len(json.loads((WEB / 'micas.json').read_text())), 'micas in json')
+print('built docs/ version', version, '-', sum(1 for r in json.loads((WEB / 'micas.json').read_text()) if r), 'micas in json')
