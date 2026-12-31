@@ -171,6 +171,7 @@ null,
 ].map((a,i)=>a&&({id:'k'+i,t:a[0],h:a[1],b:a[2],s:a[3]})).filter(Boolean);
 
 const ICON={
+ cmt:'<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>',
  heart:'<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg>',
  save:'<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
  share:'<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
@@ -270,6 +271,7 @@ ${P?`<figure class="art">${pimg(P,1)}${P[1]?`<figcaption>${esc(P[1])}</figcaptio
 <button class="act like" data-a="like" aria-pressed="${!!S.likes[k.id]}"><i>${ICON.heart}</i>J'aime</button>
 <button class="act" data-a="save" aria-pressed="${!!S.saves[k.id]}"><i>${ICON.save}</i>Garder</button>
 <button class="act" data-a="share"><i>${ICON.share}</i>Partager</button>
+${PALS&&!k.mine?`<button class="act" data-a="cmt"><i>${ICON.cmt}</i>Avis</button>`:''}
 <button class="act" data-a="more" aria-label="Plus de ${th.n}"><i>${ICON.more}</i>Thème</button>
 </div>${nextHTML(c)}</article>`};
 
@@ -357,7 +359,7 @@ const findShared=()=>{const m=/^#m=([km]\d{1,6})\.([0-9a-z]{1,5})$/.exec(locatio
 const openShared=()=>{if(!/^#m=/.test(location.hash))return;const k=findShared();try{history.replaceState(null,'',location.pathname+location.search)}catch(x){}if(!k){toast('Cette mica n\'existe plus');return}if(!S.onb){pendingShare=k.id;return}open(k.id);toast('Une mica partagée par un pote',2600)};
 addEventListener('hashchange',()=>{openShared();openAmi()});
 
-/* potes : une boîte aux lettres entre amis (Worker Cloudflare, server/worker.js) ; seuls des identifiants de micas circulent */
+/* potes : une boîte aux lettres entre amis (Worker Cloudflare, server/worker.js) ; entre potes, seuls des identifiants de micas circulent (les avis publics sont à part, filtrés) */
 const API='https://scio.loron.workers.dev';
 const PALS=!!API&&self===top;
 const CODE=/^[23456789A-HJKMNP-Z]{8}$/;
@@ -411,6 +413,56 @@ const openSheet=k=>{SHK=k;SEL=new Set();$('toast').classList.remove('on');$('sh-
 const closeSheet=()=>{$('sheet').hidden=true;SHK=null};
 const sendNow=()=>{const k=SHK,to=[...SEL];if(!k||!to.length)return;const b=$('sh-go');b.disabled=true;b.textContent='Envoi…';
  api('/v1/send',{m:'POST',b:{to,m:k.id}}).then(x=>{closeSheet();const n=+x.sent||0;if(!n){toast('Pas envoyée : vous n\'êtes plus potes ?');palsLoad();return}const p=S.pals.find(p=>p.id===to[0]);toast(n>1?'Envoyée à '+n+' potes':'Envoyée à '+(p?p.n:'ton pote'))}).catch(e=>{toast(errMsg(e));goBtn()})};
+/* avis : commentaires publics sous une mica. Filtre recopié de server/worker.js (le serveur fait foi). */
+const badText=(()=>{
+const BAN_SUB = ['connard', 'connass', 'encule', 'salope', 'salaud', 'putain', 'enfoire', 'fils de pute',
+  'couille', 'tarlouze', 'bougnoul', 'youpin', 'chinetoque', 'bamboula', 'negre', 'nigger', 'nigga', 'faggot',
+  'motherfuck', 'fuck', 'bitch', 'asshole', 'whore', 'porno', 'branlette', 'branleur', 'sieg heil', 'heil hitler',
+  'ta gueule', 'nique ta', 'niquer', 'tue toi', 'suicide toi', 'creve sale', 'sale arabe', 'sale juif', 'sale noir',
+  'sale blanc', 'sale pd', 'je vais te tuer', 'merdeux'];
+const BAN_WORD = ['pute', 'putes', 'pd', 'pds', 'pede', 'pedes', 'pedale', 'tapette', 'gouine', 'gouines', 'travelo',
+  'fdp', 'ntm', 'tg', 'nique', 'bite', 'bites', 'chatte', 'baiseur', 'suce', 'sucer', 'merde', 'merdes', 'abruti',
+  'abrutie', 'debile', 'debiles', 'conne', 'connes', 'bicot', 'bicots', 'negro', 'negros', 'cunt', 'shit', 'fag', 'fags',
+  'slut', 'porn', 'kys'];
+const LEET = { '0': 'o', '1': 'i', '3': 'e', '4': 'a', '5': 's', '7': 't', '@': 'a', '$': 's', '€': 'e', '!': 'i' };
+const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+  .replace(/[013457@$€!]/g, (c) => LEET[c]).replace(/(.)\1{2,}/g, '$1');
+const LINK_RE = /(https?:|www\.|\b[a-z0-9-]{2,}\s*(\.|\(point\)|\[dot\])\s*(com|fr|net|org|io|be|ch|ca|ly|gg|me|xyz|info|co)\b)/i;
+const MAIL_RE = /[a-z0-9._%+-]+\s*(@|\(at\)|\[at\])\s*[a-z0-9-]+\s*\.\s*[a-z]{2,}/i;
+const PHONE_RE = /(?:\+|\b0)\d(?:[\s.\-]?\d){7,}/;
+function badText(raw) {
+  if (LINK_RE.test(raw)) return 'liens interdits';
+  if (MAIL_RE.test(raw) || PHONE_RE.test(raw)) return 'pas de coordonnées';
+  const n = norm(raw), words = n.split(/[^a-z]+/).filter(Boolean), set = new Set(words);
+  const runs = [];
+  let cur = '';
+  for (const w of words) { if (w.length === 1) cur += w; else { if (cur.length > 2) runs.push(cur); cur = ''; } }
+  if (cur.length > 2) runs.push(cur);
+  for (const r of runs) set.add(r);
+  const flat = ' ' + words.join(' ') + ' ' + runs.join(' ') + ' ';
+  for (const w of BAN_WORD) if (set.has(w)) return 'mot interdit';
+  for (const b of BAN_SUB) if (flat.includes(b)) return 'mot interdit';
+  return '';
+}
+return badText})();
+const CMAX=280;let CSK=null,CSL=[];
+const cAgo=t=>{const m=Math.max(0,Math.round((Date.now()-t)/60000));return m<1?'à l\'instant':m<60?'il y a '+m+' min':m<1440?'il y a '+Math.round(m/60)+' h':m<43200?'il y a '+Math.round(m/1440)+' j':new Date(t).toLocaleDateString('fr-FR')};
+const cmtList=(msg)=>{const l=$('cs-l');if(msg){l.innerHTML=`<p class="hint">${msg}</p>`;return}
+ l.innerHTML=CSL.length?CSL.map(c=>`<div class="cm">${c.mine?`<button class="cm-a" data-cdel="${esc(c.id)}">Supprimer</button>`:S.fr?`<button class="cm-a" data-crep="${esc(c.id)}">Signaler</button>`:''}<b>${esc(c.n)}</b><time>${cAgo(+c.t)}</time><p>${esc(c.x)}</p></div>`).join(''):'<p class="hint">Pas encore d\'avis. Lance-toi !</p>'};
+const cmtForm=()=>{const f=$('cs-f');
+ if(!S.fr){f.innerHTML='<p class="hint" style="margin:0">Pour donner ton avis, active d\'abord les potes (un pseudo suffit).</p><button class="ghost" data-v="potes">Activer les potes</button>';return}
+ f.innerHTML=`<textarea id="cs-x" maxlength="${CMAX}" placeholder="Ton avis sur cette mica…" aria-label="Ton avis"></textarea><div class="cs-row"><span id="cs-n">0/${CMAX}</span><span>Visible par tous, signé « ${esc(S.name.trim()||'Un pote')} »</span></div><button class="btn" id="cs-go" disabled>Publier</button>`};
+const openCmt=k=>{CSK=k;CSL=[];$('toast').classList.remove('on');$('cs-s').textContent=k.h;cmtForm();cmtList('Chargement…');$('csheet').hidden=false;
+ api('/v1/c/'+k.id).then(a=>{if(CSK!==k)return;CSL=Array.isArray(a)?a.filter(c=>c&&typeof c.x==='string').slice(0,60):[];cmtList()}).catch(e=>{if(CSK!==k)return;cmtList(e.st===404||e.st===401?'Les avis arrivent bientôt.':errMsg(e))})};
+const closeCmt=()=>{$('csheet').hidden=true;CSK=null};
+const postCmt=()=>{const k=CSK,t=$('cs-x'),b=$('cs-go');if(!k||!t)return;const x=t.value.replace(/\n{3,}/g,'\n\n').trim();
+ if(x.length<2)return;const why=badText(x);if(why){toast(why==='mot interdit'?'Avis refusé : un mot n\'est pas autorisé':'Avis refusé : '+why,2600);return}
+ b.disabled=true;b.textContent='Envoi…';
+ api('/v1/c/'+k.id,{m:'POST',b:{x}}).then(c=>{if(CSK!==k)return;CSL.unshift(c);t.value='';$('cs-n').textContent='0/'+CMAX;cmtList();toast('Avis publié')}).catch(e=>toast(e.st===422?'Avis refusé par le filtre':e.st===409?'Déjà publié':e.st===404?'Les avis arrivent bientôt':errMsg(e),2600)).finally(()=>{b.textContent='Publier';b.disabled=!t.value.trim()})};
+const delCmt=id=>{if(!confirm('Supprimer ton avis ?'))return;api('/v1/comment/'+encodeURIComponent(id),{m:'DELETE'}).then(()=>{CSL=CSL.filter(c=>c.id!==id);cmtList()}).catch(e=>toast(errMsg(e)))};
+const repCmt=id=>{if(!confirm('Signaler cet avis comme inapproprié ?'))return;api('/v1/comment/'+encodeURIComponent(id)+'/report',{m:'POST'}).then(()=>{CSL=CSL.filter(c=>c.id!==id);cmtList();toast('Merci, c\'est signalé')}).catch(e=>toast(errMsg(e)))};
+document.addEventListener('input',e=>{if(e.target.id==='cs-x'){const n=e.target.value.length;$('cs-n').textContent=n+'/'+CMAX;$('cs-go').disabled=e.target.value.trim().length<2}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('csheet').hidden)closeCmt()});
 if(PALS){document.querySelector('nav').classList.add('n5');document.querySelector('nav [data-v=potes]').hidden=false}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncInbox()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('sheet').hidden)closeSheet()});
@@ -449,7 +501,7 @@ const me=()=>{const sc=score(),top=sc[0][1]>0?sc[0][0]:(S.follows[0]||'astro'),t
 <h2 class="sh">Tes thèmes</h2>${S.follows.length?`<div class="tags">${S.follows.map(t=>`<span style="${vars(t)}">${TH[t].n}</span>`).join('')}</div>`:'<p class="hint">Aucun thème suivi : ton fil pioche dans tout.</p>'}<button class="ghost" id="p-themes">Modifier mes thèmes</button>
 <h2 class="sh">Découverte</h2><div class="segc" role="group" aria-label="Part de découverte dans le fil">${['Concentré','Équilibré','Curieux'].map((l,i)=>`<button data-disc="${i}" aria-pressed="${S.disc===i}">${l}</button>`).join('')}</div><p class="hint">${['Presque uniquement tes thèmes.','Environ une mica sur cinq vient d\'un thème que tu ne suis pas.','Beaucoup de surprises venues d\'autres thèmes.'][S.disc]}</p>
 <h2 class="sh">Tes micas</h2><p class="hint" style="margin:0 0 10px">${S.mine.length?pl(S.mine.length,'mica écrite','micas écrites')+' par toi.':'Partage un fait qui t\'a marqué.'}</p><button class="btn" data-v="create">Écrire une mica</button>
-<h2 class="sh">Tes données</h2><p class="hint" style="margin:0 0 10px">${S.fr?'Tout reste sur cet appareil, sauf ton pseudo, ta liste de potes et les micas que vous vous envoyez.':'Tout reste sur cet appareil : rien n\'est envoyé nulle part.'} ${self===top?'Fais une sauvegarde pour changer de téléphone.':'La sauvegarde se fait depuis l\'app installée.'}</p><div class="acts2">${self===top?'<button class="ghost" id="p-exp">Sauvegarder</button>':''}<button class="ghost" id="p-imp">Restaurer</button><button class="ghost" id="p-del">Tout effacer</button></div><input type="file" id="p-file" accept="application/json,.json" hidden>
+<h2 class="sh">Tes données</h2><p class="hint" style="margin:0 0 10px">${S.fr?'Tout reste sur cet appareil, sauf ton pseudo, ta liste de potes, les micas que vous vous envoyez et les avis que tu publies (visibles par tous, avec ton pseudo).':'Tout reste sur cet appareil : rien n\'est envoyé nulle part.'} ${self===top?'Fais une sauvegarde pour changer de téléphone.':'La sauvegarde se fait depuis l\'app installée.'}</p><div class="acts2">${self===top?'<button class="ghost" id="p-exp">Sauvegarder</button>':''}<button class="ghost" id="p-imp">Restaurer</button><button class="ghost" id="p-del">Tout effacer</button></div><input type="file" id="p-file" accept="application/json,.json" hidden>
 <p class="note">Les images viennent de Wikimedia Commons : œuvres et photos du domaine public. Une mica n'affiche une image que si elle en parle.</p>
 </div>`};
 
@@ -473,7 +525,7 @@ const imp=f=>{if(!f)return;if(f.size>5e6){toast('Fichier trop lourd');return}f.t
 /* events */
 document.addEventListener('click',e=>{
  const b=e.target.closest('button,[data-a]');if(!b)return;
- if(b.dataset.v){closeSheet();show(b.dataset.v);if(b.dataset.v==='feed'&&!$('v-feed').querySelector('.card'))feed();return}
+ if(b.dataset.v){closeSheet();if(typeof closeCmt==="function")closeCmt();show(b.dataset.v);if(b.dataset.v==='feed'&&!$('v-feed').querySelector('.card'))feed();return}
  if(b.dataset.chip){goTheme(b.dataset.chip);b.scrollIntoView({inline:'center',block:'nearest'});return}
  if(b.dataset.go){goTheme(b.dataset.go);return}
  if(b.dataset.follow){follow(b.dataset.follow);return}
@@ -484,6 +536,10 @@ document.addEventListener('click',e=>{
  if(b.id==='onb-go'){S.follows=TIDS.filter(t=>PK.has(t));const first=!S.onb;S.onb=1;save();$('onb').hidden=true;queue=[];if(pendingAmi){show('potes');return}if(pendingShare){const id=pendingShare;pendingShare=null;S.cur='pour-toi';open(id);toast('Voici la mica de ton pote',2600);return}if(first||S.view==='feed'){S.cur='pour-toi';show('feed');feed()}else me();toast(first?'Ton fil est prêt':'Thèmes mis à jour');return}
  if(b.id==='onb-skip'){S.onb=1;save();$('onb').hidden=true;if(pendingAmi){show('potes');return}if(pendingShare){const id=pendingShare;pendingShare=null;open(id)}return}
  if(b.id==='sh-x'){closeSheet();return}
+ if(b.id==='cs-bg'){closeCmt();return}
+ if(b.id==='cs-go'){postCmt();return}
+ if(b.dataset.cdel){delCmt(b.dataset.cdel);return}
+ if(b.dataset.crep){repCmt(b.dataset.crep);return}
  if(b.id==='sh-go'){sendNow();return}
  if(b.id==='sh-link'){const k=SHK;closeSheet();if(k)linkShare(k);return}
  if(b.dataset.to){const id=b.dataset.to;SEL.has(id)?SEL.delete(id):SEL.add(id);b.setAttribute('aria-pressed',SEL.has(id));goBtn();return}
@@ -500,6 +556,7 @@ document.addEventListener('click',e=>{
  if(a==='save')keep(id);
  if(a==='share'){if(k.mine){const txt=k.h+'\n\n'+k.b+(k.s?'\n\nSource : '+k.s:'')+'\n\nÉcrit sur Scio';if(navigator.share)navigator.share({title:k.h,text:txt}).catch(()=>{});else navigator.clipboard.writeText(txt).then(()=>toast('Texte copié')).catch(()=>toast('Copie impossible ici'))}else if(PALS)openSheet(k);else linkShare(k)}
  if(a==='more')goTheme(k.t);
+ if(a==='cmt')openCmt(k);
  if(a==='skip')nextUnitEl(c);
  if(a==='next')step(c,1);
 });

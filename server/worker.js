@@ -1,13 +1,15 @@
 // Scio — boîte aux lettres entre potes (Cloudflare Worker + base D1 liée sous le nom DB).
 // Ne stocke que : un pseudo, la liste de potes, et des identifiants de micas.
-// Aucun texte libre n'est relayé entre utilisateurs. Les tables se créent toutes seules.
+// Commentaires publics sous les micas : texte court, filtré (mots bannis, liens, coordonnées),
+// limité par jour, masqué après 3 signalements. Les tables se créent toutes seules.
 
 const ORIGINS = ['https://greenvictorious.github.io'];
 const ALPHA = '23456789ABCDEFGHJKMNPQRSTUVWXYZ'; // sans 0/O/1/I/L
 const CODE_RE = /^[23456789ABCDEFGHJKMNPQRSTUVWXYZ]{8}$/;
 const MICA_RE = /^[km]\d{1,6}$/;
 const DAY = 86400000;
-const LIM = { hello: 20, add: 30, send: 100, friends: 200, inbox: 200 };
+const LIM = { hello: 20, add: 30, send: 100, friends: 200, inbox: 200, comment: 30, commentMica: 5, report: 50, read: 3000 };
+const C_MIN = 2, C_MAX = 280, C_HIDE = 3, C_PAGE = 60;
 const MSG_TTL = 60 * DAY;
 
 const SCHEMA = [
@@ -16,7 +18,48 @@ const SCHEMA = [
   'CREATE TABLE IF NOT EXISTS inbox (id TEXT PRIMARY KEY, dest TEXT NOT NULL, f TEXT NOT NULL, m TEXT NOT NULL, t INTEGER NOT NULL)',
   'CREATE INDEX IF NOT EXISTS inbox_dest ON inbox (dest, t)',
   'CREATE TABLE IF NOT EXISTS rl (k TEXT PRIMARY KEY, n INTEGER NOT NULL, exp INTEGER NOT NULL)',
+  'CREATE TABLE IF NOT EXISTS comments (id TEXT PRIMARY KEY, m TEXT NOT NULL, u TEXT NOT NULL, x TEXT NOT NULL, t INTEGER NOT NULL, r INTEGER NOT NULL DEFAULT 0)',
+  'CREATE INDEX IF NOT EXISTS comments_m ON comments (m, t)',
+  'CREATE INDEX IF NOT EXISTS comments_u ON comments (u, t)',
+  'CREATE TABLE IF NOT EXISTS creports (c TEXT NOT NULL, u TEXT NOT NULL, PRIMARY KEY (c, u))',
 ];
+
+/* --- modération (même logique que dans l'app, mais c'est celle-ci qui fait foi) --- */
+// Mots et racines bannis, écrits sans accents. BAN_SUB : cherchés partout (même « c.o.n.n.a.r.d ») ;
+// BAN_WORD : seulement comme mot entier (trop courts ou présents dans des mots innocents).
+const BAN_SUB = ['connard', 'connass', 'encule', 'salope', 'salaud', 'putain', 'enfoire', 'fils de pute',
+  'couille', 'tarlouze', 'bougnoul', 'youpin', 'chinetoque', 'bamboula', 'negre', 'nigger', 'nigga', 'faggot',
+  'motherfuck', 'fuck', 'bitch', 'asshole', 'whore', 'porno', 'branlette', 'branleur', 'sieg heil', 'heil hitler',
+  'ta gueule', 'nique ta', 'niquer', 'tue toi', 'suicide toi', 'creve sale', 'sale arabe', 'sale juif', 'sale noir',
+  'sale blanc', 'sale pd', 'je vais te tuer', 'merdeux'];
+const BAN_WORD = ['pute', 'putes', 'pd', 'pds', 'pede', 'pedes', 'pedale', 'tapette', 'gouine', 'gouines', 'travelo',
+  'fdp', 'ntm', 'tg', 'nique', 'bite', 'bites', 'chatte', 'baiseur', 'suce', 'sucer', 'merde', 'merdes', 'abruti',
+  'abrutie', 'debile', 'debiles', 'conne', 'connes', 'bicot', 'bicots', 'negro', 'negros', 'cunt', 'shit', 'fag', 'fags',
+  'slut', 'porn', 'kys'];
+const LEET = { '0': 'o', '1': 'i', '3': 'e', '4': 'a', '5': 's', '7': 't', '@': 'a', '$': 's', '€': 'e', '!': 'i' };
+const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+  .replace(/[013457@$€!]/g, (c) => LEET[c]).replace(/(.)\1{2,}/g, '$1');
+const LINK_RE = /(https?:|www\.|\b[a-z0-9-]{2,}\s*(\.|\(point\)|\[dot\])\s*(com|fr|net|org|io|be|ch|ca|ly|gg|me|xyz|info|co)\b)/i;
+const MAIL_RE = /[a-z0-9._%+-]+\s*(@|\(at\)|\[at\])\s*[a-z0-9-]+\s*\.\s*[a-z]{2,}/i;
+const PHONE_RE = /(?:\+|\b0)\d(?:[\s.\-]?\d){7,}/;
+function badText(raw) {
+  if (LINK_RE.test(raw)) return 'liens interdits';
+  if (MAIL_RE.test(raw) || PHONE_RE.test(raw)) return 'pas de coordonnées';
+  const n = norm(raw), words = n.split(/[^a-z]+/).filter(Boolean), set = new Set(words);
+  // lettres isolées recollées (« c o n n a r d », « p.u.t.e ») ; on ne recolle jamais des mots entiers
+  const runs = [];
+  let cur = '';
+  for (const w of words) { if (w.length === 1) cur += w; else { if (cur.length > 2) runs.push(cur); cur = ''; } }
+  if (cur.length > 2) runs.push(cur);
+  for (const r of runs) set.add(r);
+  const flat = ' ' + words.join(' ') + ' ' + runs.join(' ') + ' ';
+  for (const w of BAN_WORD) if (set.has(w)) return 'mot interdit';
+  for (const b of BAN_SUB) if (flat.includes(b)) return 'mot interdit';
+  return '';
+}
+const cleanComment = (v) => (typeof v === 'string' ? v : '').replace(/[\u0000-\u0009\u000b-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g, '')
+  .replace(/\n{3,}/g, '\n\n').trim();
+const shownName = (n) => (badText(n || '') ? 'Un lecteur' : n || 'Un lecteur');
 let ready = null;
 
 class HttpError extends Error {
@@ -98,7 +141,47 @@ async function route(req, db) {
     throw new HttpError(503, 'réessaie');
   }
 
+  const cm = /^\/v1\/c\/([km]\d{1,6})$/.exec(pathname);
+  if (M === 'GET' && cm) {
+    if (!(await rate(db, 'read', req.headers.get('CF-Connecting-IP') || '?', LIM.read))) throw new HttpError(429, "trop d'essais");
+    let uid = '';
+    if (req.headers.get('Authorization')) { try { uid = (await auth(req, db)).id; } catch { /* lecture anonyme */ } }
+    const r = await db.prepare('SELECT c.id, c.u, c.x, c.t, COALESCE(u.n, \'Un lecteur\') AS n FROM comments c LEFT JOIN users u ON u.id = c.u WHERE c.m = ?1 AND c.r < ?2 ORDER BY c.t DESC LIMIT ?3')
+      .bind(cm[1], C_HIDE, C_PAGE).all();
+    return r.results.map((c) => ({ id: c.id, n: shownName(c.n), x: c.x, t: c.t, mine: c.u === uid }));
+  }
+
   const me = await auth(req, db);
+
+  if (M === 'POST' && cm) {
+    const x = cleanComment((await body(req)).x);
+    if (x.length < C_MIN || x.length > C_MAX) throw new HttpError(400, 'longueur');
+    const why = badText(x);
+    if (why) throw new HttpError(422, why);
+    if (!(await rate(db, 'comment', me.id, LIM.comment))) throw new HttpError(429, "trop de commentaires aujourd'hui");
+    if (!(await rate(db, 'cm', me.id + cm[1], LIM.commentMica))) throw new HttpError(429, 'assez pour cette mica aujourd\'hui');
+    const last = await db.prepare('SELECT x FROM comments WHERE u = ?1 ORDER BY t DESC LIMIT 1').bind(me.id).first();
+    if (last && last.x === x) throw new HttpError(409, 'déjà publié');
+    const id = Date.now().toString(36) + b64u(crypto.getRandomValues(new Uint8Array(6)));
+    const t = Date.now();
+    await db.prepare('INSERT INTO comments (id, m, u, x, t) VALUES (?1, ?2, ?3, ?4, ?5)').bind(id, cm[1], me.id, x, t).run();
+    return { id, n: shownName(me.n), x, t, mine: true };
+  }
+
+  const cid = /^\/v1\/comment\/([0-9a-zA-Z_-]{1,40})(\/report)?$/.exec(pathname);
+  if (M === 'DELETE' && cid && !cid[2]) {
+    await db.prepare('DELETE FROM comments WHERE id = ?1 AND u = ?2').bind(cid[1], me.id).run();
+    return { ok: true };
+  }
+  if (M === 'POST' && cid && cid[2]) {
+    if (!(await rate(db, 'report', me.id, LIM.report))) throw new HttpError(429, "trop de signalements aujourd'hui");
+    const c = await db.prepare('SELECT u FROM comments WHERE id = ?1').bind(cid[1]).first();
+    if (!c) return { ok: true };
+    if (c.u === me.id) throw new HttpError(400, 'soi');
+    const r = await db.prepare('INSERT OR IGNORE INTO creports (c, u) VALUES (?1, ?2)').bind(cid[1], me.id).run();
+    if (r.meta.changes === 1) await db.prepare('UPDATE comments SET r = r + 1 WHERE id = ?1').bind(cid[1]).run();
+    return { ok: true };
+  }
 
   if (M === 'POST' && pathname === '/v1/name') {
     const n = cleanName((await body(req)).n);
@@ -172,6 +255,8 @@ async function route(req, db) {
     await db.batch([
       db.prepare('DELETE FROM friends WHERE a = ?1 OR b = ?1').bind(me.id),
       db.prepare('DELETE FROM inbox WHERE dest = ?1 OR f = ?1').bind(me.id),
+      db.prepare('DELETE FROM creports WHERE u = ?1 OR c IN (SELECT id FROM comments WHERE u = ?1)').bind(me.id),
+      db.prepare('DELETE FROM comments WHERE u = ?1').bind(me.id),
       db.prepare('DELETE FROM users WHERE id = ?1').bind(me.id),
     ]);
     return { ok: true };
@@ -193,6 +278,7 @@ export default {
         ctx.waitUntil(db.batch([
           db.prepare('DELETE FROM rl WHERE exp < ?1').bind(Date.now()),
           db.prepare('DELETE FROM inbox WHERE t < ?1').bind(Date.now() - MSG_TTL),
+          db.prepare('DELETE FROM creports WHERE c NOT IN (SELECT id FROM comments)'),
         ]).catch(() => {}));
       }
       return Response.json(await route(req, db), { headers: h });
