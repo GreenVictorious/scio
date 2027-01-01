@@ -271,7 +271,7 @@ ${P?`<figure class="art">${pimg(P,1)}${P[1]?`<figcaption>${esc(P[1])}</figcaptio
 <button class="act like" data-a="like" aria-pressed="${!!S.likes[k.id]}"><i>${ICON.heart}</i>J'aime</button>
 <button class="act" data-a="save" aria-pressed="${!!S.saves[k.id]}"><i>${ICON.save}</i>Garder</button>
 <button class="act" data-a="share"><i>${ICON.share}</i>Partager</button>
-${PALS&&!k.mine?`<button class="act" data-a="cmt"><i>${ICON.cmt}</i>Avis</button>`:''}
+${PALS&&!k.mine?`<button class="act" data-a="cmt" aria-label="Commentaires"><i>${ICON.cmt}</i></button>`:''}
 <button class="act" data-a="more" aria-label="Plus de ${th.n}"><i>${ICON.more}</i>Thème</button>
 </div>${nextHTML(c)}</article>`};
 
@@ -359,7 +359,7 @@ const findShared=()=>{const m=/^#m=([km]\d{1,6})\.([0-9a-z]{1,5})$/.exec(locatio
 const openShared=()=>{if(!/^#m=/.test(location.hash))return;const k=findShared();try{history.replaceState(null,'',location.pathname+location.search)}catch(x){}if(!k){toast('Cette mica n\'existe plus');return}if(!S.onb){pendingShare=k.id;return}open(k.id);toast('Une mica partagée par un pote',2600)};
 addEventListener('hashchange',()=>{openShared();openAmi()});
 
-/* potes : une boîte aux lettres entre amis (Worker Cloudflare, server/worker.js) ; entre potes, seuls des identifiants de micas circulent (les avis publics sont à part, filtrés) */
+/* potes : une boîte aux lettres entre amis (Worker Cloudflare, server/worker.js) ; entre potes, seuls des identifiants de micas circulent (les commentaires publics sont à part, filtrés) */
 const API='https://scio.loron.workers.dev';
 const PALS=!!API&&self===top;
 const CODE=/^[23456789A-HJKMNP-Z]{8}$/;
@@ -413,7 +413,7 @@ const openSheet=k=>{SHK=k;SEL=new Set();$('toast').classList.remove('on');$('sh-
 const closeSheet=()=>{$('sheet').hidden=true;SHK=null};
 const sendNow=()=>{const k=SHK,to=[...SEL];if(!k||!to.length)return;const b=$('sh-go');b.disabled=true;b.textContent='Envoi…';
  api('/v1/send',{m:'POST',b:{to,m:k.id}}).then(x=>{closeSheet();const n=+x.sent||0;if(!n){toast('Pas envoyée : vous n\'êtes plus potes ?');palsLoad();return}const p=S.pals.find(p=>p.id===to[0]);toast(n>1?'Envoyée à '+n+' potes':'Envoyée à '+(p?p.n:'ton pote'))}).catch(e=>{toast(errMsg(e));goBtn()})};
-/* avis : commentaires publics sous une mica. Filtre recopié de server/worker.js (le serveur fait foi). */
+/* commentaires publics sous une mica. Filtre recopié de server/worker.js (le serveur fait foi). */
 const badText=(()=>{
 const BAN_SUB = ['connard', 'connass', 'encule', 'salope', 'salaud', 'putain', 'enfoire', 'fils de pute',
   'couille', 'tarlouze', 'bougnoul', 'youpin', 'chinetoque', 'bamboula', 'negre', 'nigger', 'nigga', 'faggot',
@@ -448,19 +448,19 @@ return badText})();
 const CMAX=280;let CSK=null,CSL=[];
 const cAgo=t=>{const m=Math.max(0,Math.round((Date.now()-t)/60000));return m<1?'à l\'instant':m<60?'il y a '+m+' min':m<1440?'il y a '+Math.round(m/60)+' h':m<43200?'il y a '+Math.round(m/1440)+' j':new Date(t).toLocaleDateString('fr-FR')};
 const cmtList=(msg)=>{const l=$('cs-l');if(msg){l.innerHTML=`<p class="hint">${msg}</p>`;return}
- l.innerHTML=CSL.length?CSL.map(c=>`<div class="cm">${c.mine?`<button class="cm-a" data-cdel="${esc(c.id)}">Supprimer</button>`:S.fr?`<button class="cm-a" data-crep="${esc(c.id)}">Signaler</button>`:''}<b>${esc(c.n)}</b><time>${cAgo(+c.t)}</time><p>${esc(c.x)}</p></div>`).join(''):'<p class="hint">Pas encore d\'avis. Lance-toi !</p>'};
+ l.innerHTML=CSL.length?CSL.map(c=>`<div class="cm">${c.mine?`<button class="cm-a" data-cdel="${esc(c.id)}">Supprimer</button>`:S.fr?`<button class="cm-a" data-crep="${esc(c.id)}">Signaler</button>`:''}<b>${esc(c.n)}</b><time>${cAgo(+c.t)}</time><p>${esc(c.x)}</p></div>`).join(''):'<p class="hint">Pas encore de commentaire. Lance-toi !</p>'};
 const cmtForm=()=>{const f=$('cs-f');
- if(!S.fr){f.innerHTML='<p class="hint" style="margin:0">Pour donner ton avis, active d\'abord les potes (un pseudo suffit).</p><button class="ghost" data-v="potes">Activer les potes</button>';return}
- f.innerHTML=`<textarea id="cs-x" maxlength="${CMAX}" placeholder="Ton avis sur cette mica…" aria-label="Ton avis"></textarea><div class="cs-row"><span id="cs-n">0/${CMAX}</span><span>Visible par tous, signé « ${esc(S.name.trim()||'Un pote')} »</span></div><button class="btn" id="cs-go" disabled>Publier</button>`};
+ if(!S.fr){f.innerHTML='<p class="hint" style="margin:0">Pour commenter, active d\'abord les potes (un pseudo suffit).</p><button class="ghost" data-v="potes">Activer les potes</button>';return}
+ f.innerHTML=`<textarea id="cs-x" maxlength="${CMAX}" placeholder="Ton commentaire sur cette mica…" aria-label="Ton commentaire"></textarea><div class="cs-row"><span id="cs-n">0/${CMAX}</span><span>Visible par tous, signé « ${esc(S.name.trim()||'Un pote')} »</span></div><button class="btn" id="cs-go" disabled>Publier</button>`};
 const openCmt=k=>{CSK=k;CSL=[];$('toast').classList.remove('on');$('cs-s').textContent=k.h;cmtForm();cmtList('Chargement…');$('csheet').hidden=false;
- api('/v1/c/'+k.id).then(a=>{if(CSK!==k)return;CSL=Array.isArray(a)?a.filter(c=>c&&typeof c.x==='string').slice(0,60):[];cmtList()}).catch(e=>{if(CSK!==k)return;cmtList(e.st===404||e.st===401?'Les avis arrivent bientôt.':errMsg(e))})};
+ api('/v1/c/'+k.id).then(a=>{if(CSK!==k)return;CSL=Array.isArray(a)?a.filter(c=>c&&typeof c.x==='string').slice(0,60):[];cmtList()}).catch(e=>{if(CSK!==k)return;cmtList(e.st===404||e.st===401?'Les commentaires arrivent bientôt.':errMsg(e))})};
 const closeCmt=()=>{$('csheet').hidden=true;CSK=null};
 const postCmt=()=>{const k=CSK,t=$('cs-x'),b=$('cs-go');if(!k||!t)return;const x=t.value.replace(/\n{3,}/g,'\n\n').trim();
- if(x.length<2)return;const why=badText(x);if(why){toast(why==='mot interdit'?'Avis refusé : un mot n\'est pas autorisé':'Avis refusé : '+why,2600);return}
+ if(x.length<2)return;const why=badText(x);if(why){toast(why==='mot interdit'?'Commentaire refusé : un mot n\'est pas autorisé':'Commentaire refusé : '+why,2600);return}
  b.disabled=true;b.textContent='Envoi…';
- api('/v1/c/'+k.id,{m:'POST',b:{x}}).then(c=>{if(CSK!==k)return;CSL.unshift(c);t.value='';$('cs-n').textContent='0/'+CMAX;cmtList();toast('Avis publié')}).catch(e=>toast(e.st===422?'Avis refusé par le filtre':e.st===409?'Déjà publié':e.st===404?'Les avis arrivent bientôt':errMsg(e),2600)).finally(()=>{b.textContent='Publier';b.disabled=!t.value.trim()})};
-const delCmt=id=>{if(!confirm('Supprimer ton avis ?'))return;api('/v1/comment/'+encodeURIComponent(id),{m:'DELETE'}).then(()=>{CSL=CSL.filter(c=>c.id!==id);cmtList()}).catch(e=>toast(errMsg(e)))};
-const repCmt=id=>{if(!confirm('Signaler cet avis comme inapproprié ?'))return;api('/v1/comment/'+encodeURIComponent(id)+'/report',{m:'POST'}).then(()=>{CSL=CSL.filter(c=>c.id!==id);cmtList();toast('Merci, c\'est signalé')}).catch(e=>toast(errMsg(e)))};
+ api('/v1/c/'+k.id,{m:'POST',b:{x}}).then(c=>{if(CSK!==k)return;CSL.unshift(c);t.value='';$('cs-n').textContent='0/'+CMAX;cmtList();toast('Commentaire publié')}).catch(e=>toast(e.st===422?'Commentaire refusé par le filtre':e.st===409?'Déjà publié':e.st===404?'Les commentaires arrivent bientôt':errMsg(e),2600)).finally(()=>{b.textContent='Publier';b.disabled=!t.value.trim()})};
+const delCmt=id=>{if(!confirm('Supprimer ton commentaire ?'))return;api('/v1/comment/'+encodeURIComponent(id),{m:'DELETE'}).then(()=>{CSL=CSL.filter(c=>c.id!==id);cmtList()}).catch(e=>toast(errMsg(e)))};
+const repCmt=id=>{if(!confirm('Signaler ce commentaire comme inapproprié ?'))return;api('/v1/comment/'+encodeURIComponent(id)+'/report',{m:'POST'}).then(()=>{CSL=CSL.filter(c=>c.id!==id);cmtList();toast('Merci, c\'est signalé')}).catch(e=>toast(errMsg(e)))};
 document.addEventListener('input',e=>{if(e.target.id==='cs-x'){const n=e.target.value.length;$('cs-n').textContent=n+'/'+CMAX;$('cs-go').disabled=e.target.value.trim().length<2}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('csheet').hidden)closeCmt()});
 if(PALS){document.querySelector('nav').classList.add('n5');document.querySelector('nav [data-v=potes]').hidden=false}
@@ -501,7 +501,7 @@ const me=()=>{const sc=score(),top=sc[0][1]>0?sc[0][0]:(S.follows[0]||'astro'),t
 <h2 class="sh">Tes thèmes</h2>${S.follows.length?`<div class="tags">${S.follows.map(t=>`<span style="${vars(t)}">${TH[t].n}</span>`).join('')}</div>`:'<p class="hint">Aucun thème suivi : ton fil pioche dans tout.</p>'}<button class="ghost" id="p-themes">Modifier mes thèmes</button>
 <h2 class="sh">Découverte</h2><div class="segc" role="group" aria-label="Part de découverte dans le fil">${['Concentré','Équilibré','Curieux'].map((l,i)=>`<button data-disc="${i}" aria-pressed="${S.disc===i}">${l}</button>`).join('')}</div><p class="hint">${['Presque uniquement tes thèmes.','Environ une mica sur cinq vient d\'un thème que tu ne suis pas.','Beaucoup de surprises venues d\'autres thèmes.'][S.disc]}</p>
 <h2 class="sh">Tes micas</h2><p class="hint" style="margin:0 0 10px">${S.mine.length?pl(S.mine.length,'mica écrite','micas écrites')+' par toi.':'Partage un fait qui t\'a marqué.'}</p><button class="btn" data-v="create">Écrire une mica</button>
-<h2 class="sh">Tes données</h2><p class="hint" style="margin:0 0 10px">${S.fr?'Tout reste sur cet appareil, sauf ton pseudo, ta liste de potes, les micas que vous vous envoyez et les avis que tu publies (visibles par tous, avec ton pseudo).':'Tout reste sur cet appareil : rien n\'est envoyé nulle part.'} ${self===top?'Fais une sauvegarde pour changer de téléphone.':'La sauvegarde se fait depuis l\'app installée.'}</p><div class="acts2">${self===top?'<button class="ghost" id="p-exp">Sauvegarder</button>':''}<button class="ghost" id="p-imp">Restaurer</button><button class="ghost" id="p-del">Tout effacer</button></div><input type="file" id="p-file" accept="application/json,.json" hidden>
+<h2 class="sh">Tes données</h2><p class="hint" style="margin:0 0 10px">${S.fr?'Tout reste sur cet appareil, sauf ton pseudo, ta liste de potes, les micas que vous vous envoyez et les commentaires que tu publies (visibles par tous, avec ton pseudo).':'Tout reste sur cet appareil : rien n\'est envoyé nulle part.'} ${self===top?'Fais une sauvegarde pour changer de téléphone.':'La sauvegarde se fait depuis l\'app installée.'}</p><div class="acts2">${self===top?'<button class="ghost" id="p-exp">Sauvegarder</button>':''}<button class="ghost" id="p-imp">Restaurer</button><button class="ghost" id="p-del">Tout effacer</button></div><input type="file" id="p-file" accept="application/json,.json" hidden>
 <p class="note">Les images viennent de Wikimedia Commons : œuvres et photos du domaine public. Une mica n'affiche une image que si elle en parle.</p>
 </div>`};
 
